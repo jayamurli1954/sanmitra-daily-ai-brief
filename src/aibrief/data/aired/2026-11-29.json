@@ -1,0 +1,440 @@
+{
+  "weekly": true,
+  "date": "2026-11-29",
+  "formattedDate": "29 November 2026",
+  "title": "This Week in AI | MeitY's AI consultation paper is | Character.AI’s plan to auction off | Anthropic’s Dario Amodei calls | Weekly Round-up 29 November 2026",
+  "intro": {
+    "durationSeconds": 20,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "This week in AI, the stories you may have missed: MeitY's AI consultation paper is in its final stages. From the SanMitra Newsroom, this is the Weekly AI Round-up for the week ending 29 November 2026: important developments that did not make our daily briefs.",
+    "headlines": [
+      "MeitY's AI consultation paper is in its final stages",
+      "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "China says its AI core industry passed 750 billion yuan in the first half",
+      "Japan's JERA in talks to put US hyperscaler data centres beside Tokyo power plants",
+      "Indian companies adopt AI faster than they can measure or govern it",
+      "UN Security Council told AI is shrinking the time to head off escalation",
+      "OpenAI says GPT-6 models can design proteins without specialist tools",
+      "Cognition releases SWE-2.1, a coding agent model built on Kimi K3",
+      "Japan sets out to be the leading AI nation after the US and China"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_meity_s_ai_consultation_paper_is",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "MeitY's AI consultation paper is in its final stages",
+      "subheadline": "Source: Storyboard18",
+      "importanceScore": 99,
+      "durationSeconds": 30,
+      "source": "Storyboard18",
+      "sourceUrl": "https://is.gd/y32Hn5",
+      "researchDesk": "",
+      "script": "Our lead story today. India's Ministry of Electronics and IT has nearly finished its consultation paper on artificial intelligence, according to Storyboard18, citing the ministry's secretary. The paper is expected shortly. It will serve as the starting point for talks with stakeholders on how India should regulate AI, and the government does not intend to hurry into rules. In October, IT minister Ashwini Vaishnaw said the paper would concentrate on deepfakes and safety.",
+      "whyThisMatters": "India's Ministry of Electronics and IT has nearly finished its consultation paper on artificial intelligence, according to Storyboard18, citing the ministry's secretary.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "MeitY's AI consultation paper is in its final stages",
+        "Storyboard18"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s1_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_character_ai_s_plan_to_auction_o",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 52,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/HaE4Fd",
+      "researchDesk": "",
+      "script": "Turning to the United States. Forty-two state attorneys general have joined Character.ai's bankruptcy case in a bid to stop the chatbot maker from auctioning off sensitive user data, TechCrunch reports. That data includes the private conversations of millions of people. In press releases issued separately, the attorneys general said the material contains chat histories from over 21 million accounts in the US, with over 2.1 million of those belonging to minors. Other personal details, such as IP addresses, would also be part of the sale. The statements say Character.ai, which entered Chapter 11 bankruptcy in October, had previously promised consumers it would not sell their personal information. In a blog post, the company told users that its privacy policy will continue to protect their data.",
+      "whyThisMatters": "Forty-two state attorneys general have joined Character.ai's bankruptcy case in a bid to stop the chatbot maker from auctioning off sensitive user data, TechCrunch reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s2_cut1.jpg",
+          "badge": "CHARACTER.AI • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_anthropic_s_dario_amodei_calls_a",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 58,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/UGceNi",
+      "researchDesk": "",
+      "script": "In other news. Anthropic chief executive Dario Amodei has dismissed claims that his company believes people should give up their free will to artificial intelligence, according to TechCrunch. In a long post on X on Wednesday, Amodei called the idea \"absurd.\" He argued that legitimacy and self-determination must never be sacrificed for the sake of efficiency or security. He wrote that turning governance over to AI would be a mistake, and that nobody reading his writing or interviews carefully could reasonably conclude anything else. The remarks come as a growing number of Anthropic's competitors warn that building AI irresponsibly could endanger human agency. Sam Altman, OpenAI's chief executive, said this month that he wants people to retain agency over what comes next. Meta's chief AI officer Alexandr Wang posted on X that society should reject any handover to AI.",
+      "whyThisMatters": "Anthropic chief executive Dario Amodei has dismissed claims that his company believes people should give up their free will to artificial intelligence, according to TechCrunch.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s3_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_china_says_its_ai_core_industry",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "China says its AI core industry passed 750 billion yuan in the first half",
+      "subheadline": "Source: Bastille Post",
+      "importanceScore": 90,
+      "durationSeconds": 36,
+      "source": "Bastille Post",
+      "sourceUrl": "https://is.gd/uFtAqT",
+      "researchDesk": "",
+      "script": "In China. China's core artificial intelligence industry was expected to top 750 billion yuan, or about 112.5 billion US dollars, in the first half of 2026, according to official figures reported by Bastille Post. At a Beijing press conference on AI standards, Yao Jia of the Ministry of Industry and Information Technology said the sector has more than 6,600 core companies. The market regulator, SAMR, said China has led the development of 78 international AI standards, 29 of them foundational, in fields that include data governance and security.",
+      "whyThisMatters": "China's core artificial intelligence industry was expected to top 750 billion yuan, or about 112.5 billion US dollars, in the first half of 2026, according to official figures reported by Bastille Post.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "China says its AI core industry passed 750 billion yuan in the first half",
+        "Bastille Post"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s4_cut1.jpg",
+          "badge": "BASTILLE POST • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_japan_s_jera_in_talks_to_put_us",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Japan's JERA in talks to put US hyperscaler data centres beside Tokyo power plants",
+      "subheadline": "Source: DCD",
+      "importanceScore": 90,
+      "durationSeconds": 26,
+      "source": "DCD",
+      "sourceUrl": "https://is.gd/SVuLKE",
+      "researchDesk": "",
+      "script": "In Asia. JERA, Japan's biggest power company, is negotiating with Meta, Anthropic, Amazon, Google and Microsoft over data centres that would take electricity straight from its thermal power plants near Tokyo, according to DCD. Placing the facilities beside the plants would avoid lengthy waits to connect to the grid. The discussions are still at an early stage, and no agreements have been announced.",
+      "whyThisMatters": "JERA, Japan's biggest power company, is negotiating with Meta, Anthropic, Amazon, Google and Microsoft over data centres that would take electricity straight from its thermal power plants near Tokyo, according to DCD.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Japan's JERA in talks to put US hyperscaler data centres beside Tokyo power plan",
+        "DCD"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s5_cut1.jpg",
+          "badge": "JERA • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_indian_companies_adopt_ai_faster",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Indian companies adopt AI faster than they can measure or govern it",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 34,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136221444.cms",
+      "researchDesk": "",
+      "script": "Turning to India. Indian companies are taking up artificial intelligence more quickly than they can track its impact or put proper oversight in place, The Economic Times reports. The finding comes from interim results of the ET AI Adoption Index, run with Zinnov and FICCI. The survey of over 250 senior leaders found clear productivity gains. So far, though, there is little evidence of cost savings or new revenue. Many of the companies also have no rules for how AI is used.",
+      "whyThisMatters": "Indian companies are taking up artificial intelligence more quickly than they can track its impact or put proper oversight in place, The Economic Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Indian companies adopt AI faster than they can measure or govern it",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s6_cut1.jpg",
+          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_un_security_council_told_ai_is_s",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "UN Security Council told AI is shrinking the time to head off escalation",
+      "subheadline": "Source: UN Meetings Coverage",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "UN Meetings Coverage",
+      "sourceUrl": "https://press.un.org/en/2026/sc16518.doc.htm",
+      "researchDesk": "",
+      "script": "Around the world. Artificial intelligence is shrinking the window for checking events and stopping conflicts from escalating, the UN Security Council has heard. At an open debate on emerging technology and conflict, according to UN Meetings Coverage, Microsoft corporate vice president Frederick Humphries cited the company's 2026 Digital Defense Report. It found that the median gap between discovering a new software flaw and a working attack has fallen below 24 hours. He said AI speeds up attackers and defenders alike. Many speakers called for military AI to stay under human control, with legal oversight. Speaking for India, Ambassador Harish Parvathaneni said humans must always bear responsibility for any use of lethal autonomous weapons. He also criticised export controls and licensing used for what he called \"strategic one-upmanship,\" which he said treats the Global South purely as buyers of the technology.",
+      "whyThisMatters": "Artificial intelligence is shrinking the window for checking events and stopping conflicts from escalating, the UN Security Council has heard.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "UN Security Council told AI is shrinking the time to head off escalation",
+        "UN Meetings Coverage"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s7_cut1.jpg",
+          "badge": "UNITED NATIONS SECURITY COUNCIL • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_openai_says_gpt_6_models_can_des",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "OpenAI says GPT-6 models can design proteins without specialist tools",
+      "subheadline": "Source: OpenAI",
+      "importanceScore": 90,
+      "durationSeconds": 34,
+      "source": "OpenAI",
+      "sourceUrl": "https://is.gd/2iTo9u",
+      "researchDesk": "",
+      "script": "Turning to the United States. OpenAI says its GPT-6 family of models can come up with new protein structures and sequences using nothing but reasoning and code. In laboratory tests with Onava, proteins based on GPT-6.2 designs showed hints of binding across five targets. The company acknowledges that specialised models still helped by supplying sequences and choosing candidates. The results come from OpenAI and a preprint and have not been peer reviewed. Any drug developed this way is still a long way off.",
+      "whyThisMatters": "OpenAI says its GPT-6 family of models can come up with new protein structures and sequences using nothing but reasoning and code.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "OpenAI says GPT-6 models can design proteins without specialist tools",
+        "OpenAI"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s8_cut1.jpg",
+          "badge": "MISSION BAY • OPENAI HEADQUARTERS",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_cognition_releases_swe_2_1_a_cod",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Cognition releases SWE-2.1, a coding agent model built on Kimi K3",
+      "subheadline": "Source: Cognition",
+      "importanceScore": 90,
+      "durationSeconds": 26,
+      "source": "Cognition",
+      "sourceUrl": "https://cognition.com/blog/swe-2-1",
+      "researchDesk": "",
+      "script": "Elsewhere. Cognition has announced SWE-2.1, a coding agent model trained entirely through reinforcement learning on top of Moonshot's open Kimi K3 model. On the company's own benchmarks, it scores about twice as high as SWE-2, posting 50.0 against 24.2 on Terminal-Bench 4.1. However, it still lags the leading frontier models on several tests. No one outside the company has verified these figures.",
+      "whyThisMatters": "Cognition has announced SWE-2.1, a coding agent model trained entirely through reinforcement learning on top of Moonshot's open Kimi K3 model.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cognition releases SWE-2.1, a coding agent model built on Kimi K3",
+        "Cognition"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s9_cut1.jpg",
+          "badge": "COGNITION AI • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_japan_sets_out_to_be_the_leading",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Japan sets out to be the leading AI nation after the US and China",
+      "subheadline": "Source: The Japan Times",
+      "importanceScore": 90,
+      "durationSeconds": 29,
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/news/2026/11/25/japan/ai-nation-aim/",
+      "researchDesk": "",
+      "script": "In Asia. The Japan Times, citing the Jiji news agency, reports that the goal will be written into the country's three revised national security documents later this year. The outline seeks to reduce Japan's dependence on other countries for AI. It also calls for major investment in automated driving and physical AI, meaning AI that operates robots and machines. The ruling Liberal Democratic Party broadly approved the outline on Wednesday.",
+      "whyThisMatters": "Japan aims to become the leading AI nation after the United States and China.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Japan sets out to be the leading AI nation after the US and China",
+        "The Japan Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s10_cut1.jpg",
+          "badge": "THE JAPAN TIMES • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_os_omni_benchmarking_generalist",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "subheadline": "Source: arXiv",
+      "importanceScore": 90,
+      "durationSeconds": 121,
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2611.34232",
+      "researchDesk": "Research of the Week",
+      "script": "And now, our research story of the week. Can a single AI agent run a computer and a phone well enough to finish a long, multi-step job? That question drives a new paper posted on arXiv, titled \"OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms.\" Computer-using agents are AI systems that click, type and move through software for a person. The researchers say existing tests usually look at web, mobile or desktop settings one at a time. That leaves it unclear whether one agent can handle long tasks that cross operating systems and depend on information that persists inside apps. Their answer is OS-Omni, a live testing environment covering Windows, Ubuntu, macOS, iOS, Android and the Web. It will be released in numbered batches of 300 tasks. The first version, v1, has 48 tasks for each platform, plus 12 workflows that link a desktop computer to an Android phone. The system starts each task the same way every time, records every action the agent takes, and automatically checks how the software ended up. It also includes controlled services that hold things like accounts, shopping carts, budgets, calendars and messages. In trials with people, an OS-Omni task took 67.54 steps on average, compared with 15.0 steps in the earlier OSWorld benchmark. The best agent tested, Claude Opus 5.5, succeeded 68.5 percent of the time, 8.8 points below the human result of 77.3 percent. Results varied by platform. Leading models did better than people on Linux but fell behind them by a margin exceeding 25 points on both iOS and macOS. The researchers conclude that today's agents are still far from dependable at long computer tasks, especially those that require keeping careful track of state and leaving lasting changes behind.",
+      "whyThisMatters": "Can a single AI agent run a computer and a phone well enough to finish a long, multi-step job?",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows",
+        "arXiv"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-11-29/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap this week's top stories. MeitY's AI consultation paper is in its final stages. Character.AI’s plan to auction off users’ private chats challenged by state AGs. Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’. China says its AI core industry passed 750 billion yuan in the first half. Japan's JERA in talks to put US hyperscaler data centres beside Tokyo power plants. Indian companies adopt AI faster than they can measure or govern it.",
+    "items": [
+      "✓ MeitY's AI consultation paper is in its final st",
+      "✓ Character.AI’s plan to auction off users’ privat",
+      "✓ Anthropic’s Dario Amodei calls accusations of su",
+      "✓ China says its AI core industry passed 750 billi",
+      "✓ Japan's JERA in talks to put US hyperscaler data",
+      "✓ Indian companies adopt AI faster than they can m",
+      "✓ UN Security Council told AI is shrinking the tim"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were the week's important developments beyond the daily headlines. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "MeitY's AI consultation paper is in its final",
+    "Character.AI’s plan to auction off users’ pri",
+    "Anthropic’s Dario Amodei calls accusations of",
+    "China says its AI core industry passed 750 bi",
+    "Japan's JERA in talks to put US hyperscaler d",
+    "Indian companies adopt AI faster than they ca",
+    "UN Security Council told AI is shrinking the ",
+    "OpenAI says GPT-6 models can design proteins ",
+    "Cognition releases SWE-2.1, a coding agent mo",
+    "Japan sets out to be the leading AI nation af",
+    "OS-Omni: Benchmarking Generalist Computer-Usi"
+  ],
+  "thumbnail": {
+    "date": "29 NOVEMBER 2026",
+    "headline": "MEITY'S AI CONSULTATION PAPER IS IN ITS",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "MEITY'S AI CONSULTATION PAPER IS IN",
+      "CHARACTER.AI’S PLAN TO AUCTION OFF",
+      "ANTHROPIC’S DARIO AMODEI CALLS",
+      "CHINA SAYS ITS AI CORE INDUSTRY"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "This Week in AI | MeitY's AI consultation paper is | Character.AI’s plan to auction off | Anthropic’s Dario Amodei calls | Weekly Round-up 29 November 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 29 November 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
