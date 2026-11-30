@@ -1,1327 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-30",
   "stories": [
-    {
-      "story_id": "story_20261110_australia_to_introduce_mandatory_re",
-      "story_chain_id": "chain_global_australia_to_introdu",
-      "headline": "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/nov/10/australia-manadatory-reporting-openai-medicare-hack"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261110_ant_group_s_robbyant_open_sources_t",
-      "story_chain_id": "chain_global_ant_group_s_robbyant",
-      "headline": "Ant Group’s Robbyant open-sources tactile AI model for robot hands",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/11/10/ant-groups-robbyant-open-sources-tactile-ai-model-for-robot-hands/"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 93
-    },
-    {
-      "story_id": "story_20261110_mandatory_ai_safety_and_security_pr",
-      "story_chain_id": "chain_global_mandatory_ai_safety_",
-      "headline": "Mandatory AI safety and security protections announced after OpenAI breach of Medicare – video",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.theguardian.com/australia-news/video/2026/nov/10/mandatory-ai-safety-and-security-protections-announced-after-openai-breach-of-medicare-video"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 75
-    },
-    {
-      "story_id": "story_20261110_cyberattacks_threaten_to_make_open_",
-      "story_chain_id": "chain_global_cyberattacks_threate",
-      "headline": "Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 75
-    },
-    {
-      "story_id": "story_20261110_qantas_to_cut_850_australian_jobs_a",
-      "story_chain_id": "chain_global_qantas_to_cut_850_au",
-      "headline": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://www.theguardian.com/business/2026/nov/10/qantas-850-job-cuts-outsource-work-to-india-ai-overhaul"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261110_the_race_is_on_to_sue_nvidia",
-      "story_chain_id": "chain_global_the_race_is_on_to_su",
-      "headline": "The race is on to sue Nvidia",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261110_teenager_who_planned_terror_attack_",
-      "story_chain_id": "chain_global_teenager_who_planned",
-      "headline": "Teenager who planned terror attack in Sydney tells court he was radicalised online and used AI to strategise",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/australia-news/2026/nov/10/teen-planned-sydney-terror-attack-using-chatgpt-radicalised-tiktok-ntwnfb"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261110_the_french_fridge_hacks_were_relati",
-      "story_chain_id": "chain_global_the_french_fridge_ha",
-      "headline": "The French fridge hacks were relatively unsophisticated. An AI-enabled attack would raise the stakes",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/nov/09/cyber-attack-french-supermarket-freezers-iran-europe"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261110_red_hat_launches_openshift_5_with_a",
-      "story_chain_id": "chain_global_red_hat_launches_ope",
-      "headline": "Red Hat launches OpenShift 5 with AI troubleshooting tools",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.techinasia.com/news/red-hat-launches-openshift-5-ai-troubleshooting-tools"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 70
-    },
-    {
-      "story_id": "story_20261110_hygon_launches_14xx_industrial_cont",
-      "story_chain_id": "chain_global_hygon_launches_14xx_",
-      "headline": "Hygon Launches 14XX Industrial-Control CPU With 10W TDP and a -40°C to 105°C Operating Range",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/hygon-14xx-industrial-control-cpu-10w-wide-temperature"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261110_sarvam_ropes_in_google_cloud_india_",
-      "story_chain_id": "chain_global_sarvam_ropes_in_goog",
-      "headline": "Sarvam Ropes In Google Cloud India MD Sashikumar Sreedharan As President & CBO",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://inc42.com/buzz/sarvam-ropes-in-google-cloud-india-md-sashikumar-sreedharan-as-president-cbo/"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 67
-    },
-    {
-      "story_id": "story_20261110_mandatory_ai_safety_and_security_pr",
-      "story_chain_id": "chain_global_mandatory_ai_safety_",
-      "headline": "Mandatory AI safety and security protections announced after OpenAI breach of Medicare video",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.theguardian.com/australia-news/video/2026/nov/10/mandatory-ai-safety-and-security-protections-announced-after-openai-breach-of-medicare-video"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261110_learning_heterogeneous_tactile_repr",
-      "story_chain_id": "chain_global_learning_heterogeneo",
-      "headline": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.12806"
-      ],
-      "first_covered": "2026-11-10",
-      "last_major_update": "2026-11-10",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_huawei_details_how_kirin_9050_runs_",
-      "story_chain_id": "chain_global_huawei_details_how_k",
-      "headline": "Huawei details how Kirin 9050 runs a 30-billion-parameter model on device",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/11/11/huawei-details-how-kirin-9050-runs-a-30-billion-parameter-model-on-device/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 89
-    },
-    {
-      "story_id": "story_20261111_tsmc_to_invest_up_to_usd_1_billion_",
-      "story_chain_id": "chain_global_tsmc_to_invest_up_to",
-      "headline": "TSMC to invest up to USD 1 billion in Anthropic, OpenAI",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/tsmc-to-invest-up-to-usd-1-billion-in-anthropic-openai/articleshow/135726655.cms"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261111_us_and_china_should_stay_clear_eyed",
-      "story_chain_id": "chain_global_us_and_china_should_",
-      "headline": "US and China should stay clear-eyed on AI cooperation and competition, Scott Bessent says",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-and-china-should-stay-clear-eyed-on-ai-cooperation-and-competition-scott-bessent-says/articleshow/135723633.cms"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261111_oura_to_acquire_ai_native_primary_c",
-      "story_chain_id": "chain_global_oura_to_acquire_ai_n",
-      "headline": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 79
-    },
-    {
-      "story_id": "story_20261111_ai_training_startup_mercor_valued_a",
-      "story_chain_id": "chain_global_ai_training_startup_",
-      "headline": "AI training startup Mercor valued at $20 billion in latest funding round",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/funding/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round/articleshow/135715625.cms"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 75
-    },
-    {
-      "story_id": "story_20261111_ai_has_made_it_close_to_impossible_",
-      "story_chain_id": "chain_global_ai_has_made_it_close",
-      "headline": "AI has made it ‘close to impossible’ to assess university coursework, regulator says",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/education/2026/nov/11/ai-close-to-impossible-assess-university-coursework-regulator"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261111_diygod_open_sources_pinky_an_mcp_la",
-      "story_chain_id": "chain_global_diygod_open_sources_",
-      "headline": "DIYgod Open-Sources Pinky, an MCP Layer That Lets AI Agents Operate Real iPhones and Android Phones",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/diygod-pinky-open-source-mcp-ai-agents-control-iphone-android"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261111_deepmind_s_alphaproof_code_formally",
-      "story_chain_id": "chain_global_deepmind_s_alphaproo",
-      "headline": "DeepMind's AlphaProof Code formally verifies parts of Signal's encryption",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://deepmind.google/blog/introducing-alphaproof-code/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261111_google_makes_gemini_4_carbon_widely",
-      "story_chain_id": "chain_global_google_makes_gemini_",
-      "headline": "Google makes Gemini 4 Carbon widely available",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261111_openai_opens_chatgpt_to_business_pr",
-      "story_chain_id": "chain_global_openai_opens_chatgpt",
-      "headline": "OpenAI opens ChatGPT to business profiles and business agents",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://openai.com/index/introducing-businesses-chatgpt/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261111_alibaba_opens_a_preview_of_qwen4_ma",
-      "story_chain_id": "chain_global_alibaba_opens_a_prev",
-      "headline": "Alibaba opens a preview of Qwen4-Max",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/11/11/alibaba-opens-qwen4-max-preview-with-a-million-token-context-window/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_dassault_systemes_to_set_up_an_asea",
-      "story_chain_id": "chain_global_dassault_systemes_to",
-      "headline": "Dassault Systemes to set up an ASEAN industrial AI lab in Singapore",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://technode.global/2026/11/11/frances-dassault-systemes-to-set-up-asean-industrial-ai-virtual-twin-lab-in-singapore/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_andhra_pradesh_clears_a_rs_31_387_c",
-      "story_chain_id": "chain_global_andhra_pradesh_clear",
-      "headline": "Andhra Pradesh clears a Rs 31,387 crore AI data centre near Visakhapatnam",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://www.newindianexpress.com/states/andhra-pradesh/2026/Nov/11/ap-cabinet-clears-rs-313k-crore-ai-data-centre-at-bhimili"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_hackers_used_ai_agents_to_steal_taj",
-      "story_chain_id": "chain_global_hackers_used_ai_agen",
-      "headline": "Hackers used AI agents to steal Tajik government documents, researchers say",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.reuters.com/legal/government/kazakhstan-linked-hackers-used-ai-steal-tajik-government-documents-researchers-2026-11-11/"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_adobe_brings_ai_agents_into_creativ",
-      "story_chain_id": "chain_global_adobe_brings_ai_agen",
-      "headline": "Adobe brings AI agents into creative workflows",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_fireworks_ai_details_a_security_inc",
-      "story_chain_id": "chain_global_fireworks_ai_details",
-      "headline": "Fireworks AI details a security incident that reached secrets and model weights",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://fireworks.ai/security/bulletins/october-2026-security-incident-update"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_south_korea_jumps_to_10th_in_imd_s_",
-      "story_chain_id": "chain_global_south_korea_jumps_to",
-      "headline": "South Korea jumps to 10th in IMD's digital and AI competitiveness ranking",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://en.yna.co.kr/view/AEN20261111002200320"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261111_world_in_context_learning_for_agent",
-      "story_chain_id": "chain_global_world_in_context_lea",
-      "headline": "World In-Context Learning for Agentic Robot Manipulation",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.12885"
-      ],
-      "first_covered": "2026-11-11",
-      "last_major_update": "2026-11-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_alphabet_s_debut_hong_kong_singapor",
-      "story_chain_id": "chain_global_alphabet_s_debut_hon",
-      "headline": "Alphabet's debut Hong Kong, Singapore bond sales draw about $5 billion in early orders",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/alphabets-debut-hong-kong-singapore-bond-sales-draw-about-5-billion-in-early-orders/articleshow/135759335.cms"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261112_zimbabwean_author_simbarashe_kundiz",
-      "story_chain_id": "chain_global_zimbabwean_author_si",
-      "headline": "Zimbabwean author Simbarashe Kundizeza cleared of using AI to write prize-winning story",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/books/2026/nov/12/zimbabwean-author-simbarashe-kundizeza-cleared-ai-caine-prize-winning-story"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261112_fewer_hours_and_higher_wages_or_mor",
-      "story_chain_id": "chain_global_fewer_hours_and_high",
-      "headline": "Fewer hours and higher wages – or more burnout and surveillance: employers told to prepare for AI",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/nov/12/fewer-hours-and-higher-wages-or-more-burnout-and-surveillance-employers-told-to-prepare-for-ai"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261112_nhs_england_deletes_misleading_clai",
-      "story_chain_id": "chain_global_nhs_england_deletes_",
-      "headline": "NHS England deletes ‘misleading’ claim 137 trusts benefiting from Palantir AI tools",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/nov/12/nhs-england-deletes-misleading-claim-137-trusts-benefiting-from-palantir-ai-tools"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261112_ai_helped_uk_defy_expectations_but_",
-      "story_chain_id": "chain_global_ai_helped_uk_defy_ex",
-      "headline": "AI helped UK defy expectations – but will economy’s resilience fizzle out?",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/business/2026/nov/12/ai-uk-economy-john-healey"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261112_agibot_open_sources_life_a_lifelong",
-      "story_chain_id": "chain_global_agibot_open_sources_",
-      "headline": "AgiBot Open-Sources LIFE, a Lifelong Embodied AI Framework Built Around RoboBeats Models",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/agibot-life-lifelong-embodied-intelligence-framework-robobeats-open-source"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261112_tencent_launches_yuanbao_search_a_s",
-      "story_chain_id": "chain_global_tencent_launches_yua",
-      "headline": "Tencent Launches Yuanbao Search, a Standalone AI Search Product at so.qq.com",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/tencent-yuanbao-search-standalone-ai-search-so-qq-com"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261112_moore_threads_sets_mdc_2026_for_dec",
-      "story_chain_id": "chain_global_moore_threads_sets_m",
-      "headline": "Moore Threads Sets MDC 2026 for December 29-30, With S6000 Card and Lushan GPUs Expected",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/moore-threads-mdc-musa-developer-conference-s6000-lushan-huagang"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261112_rights_groups_urge_a_treaty_on_kill",
-      "story_chain_id": "chain_global_rights_groups_urge_a",
-      "headline": "Rights groups urge a treaty on \"killer robots\" before next week's UN talks",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.hrw.org/news/2026/11/12/global-treaty-needed-to-combat-autonomous-weapons-threat"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261112_google_launches_the_gemini_decision",
-      "story_chain_id": "chain_global_google_launches_the_",
-      "headline": "Google launches the Gemini Decisions API for fast yes/no and scoring calls",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261112_deepmind_s_alphagenome_2_predicts_h",
-      "story_chain_id": "chain_global_deepmind_s_alphageno",
-      "headline": "DeepMind's AlphaGenome 2 predicts how DNA changes affect individual cell types",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261112_baidu_launches_ernie_lightning_and_",
-      "story_chain_id": "chain_global_baidu_launches_ernie",
-      "headline": "Baidu launches ERNIE Lightning and a video model at Baidu World 2026",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://tpsreport.news/news/baidu-ernie-lightning-wizshot-me-qianfan"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_japan_weighs_binding_orders_and_pen",
-      "story_chain_id": "chain_global_japan_weighs_binding",
-      "headline": "Japan weighs binding orders and penalties for AI firms after incidents",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://english.kyodonews.net/articles/-/91104"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_openai_now_processes_api_requests_i",
-      "story_chain_id": "chain_global_openai_now_processes",
-      "headline": "OpenAI now processes API requests inside India",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://www.theweek.in/wire-updates/business/2026/11/12/openai-to-process-ai-requests-within-india-for-businesses-with-data-localisation-needs.html"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_databricks_launches_an_always_on_ge",
-      "story_chain_id": "chain_global_databricks_launches_",
-      "headline": "Databricks launches an always-on Genie agent for enterprise work",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-new-always-genie-autonomous-ai-complex"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_united_airlines_restricts_third_par",
-      "story_chain_id": "chain_global_united_airlines_rest",
-      "headline": "United Airlines restricts third-party AI agents from booking flights",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://united.mediaroom.com/news-releases?item=125496"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_google_releases_a2ui_1_0_an_open_st",
-      "story_chain_id": "chain_global_google_releases_a2ui",
-      "headline": "Google releases A2UI 1.0, an open standard for AI-generated screens",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_beijing_plans_capacity_for_200_000_",
-      "story_chain_id": "chain_global_beijing_plans_capaci",
-      "headline": "Beijing plans capacity for 200,000 robots a year by 2028",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://eastfrontier.com/2026/11/12/beijings-embodied-ai-plan-targets-200-000-robots-a-year-and-200-firms/"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261112_scaling_mathematical_proof_supervis",
-      "story_chain_id": "chain_global_scaling_mathematical",
-      "headline": "Scaling Mathematical Proof Supervision from Structured Textbooks",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2610.40394"
-      ],
-      "first_covered": "2026-11-12",
-      "last_major_update": "2026-11-12",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_south_korea_s_hyundai_card_launches",
-      "story_chain_id": "chain_global_south_korea_s_hyunda",
-      "headline": "South Korea’s Hyundai Card launches AI tools for partners",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.techinasia.com/news/south-koreas-hyundai-card-launches-ai-tools-for-partners"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 82
-    },
-    {
-      "story_id": "story_20261113_nebius_tests_the_neocloud_playbook_",
-      "story_chain_id": "chain_global_nebius_tests_the_neo",
-      "headline": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 79
-    },
-    {
-      "story_id": "story_20261113_softbank_s_billion_dollar_loss_may_",
-      "story_chain_id": "chain_global_softbank_s_billion_d",
-      "headline": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 79
-    },
-    {
-      "story_id": "story_20261113_the_rise_of_housefishing",
-      "story_chain_id": "chain_global_the_rise_of_housefis",
-      "headline": "The rise of 'housefishing'",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 73
-    },
-    {
-      "story_id": "story_20261113_nectar_launches_an_ai_agent_to_auto",
-      "story_chain_id": "chain_global_nectar_launches_an_a",
-      "headline": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261113_hugging_face_ceo_vows_to_keep_fight",
-      "story_chain_id": "chain_global_hugging_face_ceo_vow",
-      "headline": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261113_huawei_cloud_sets_november_16_launc",
-      "story_chain_id": "chain_global_huawei_cloud_sets_no",
-      "headline": "Huawei Cloud Sets November 16 Launch for CloudRobo-WM1.2, Its First Ascend-Native World Model",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/huawei-cloud-cloudrobo-wm1-2-ascend-native-embodied-world-model-launch-preview"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261113_former_cainiao_cto_s_robot_startup_",
-      "story_chain_id": "chain_global_former_cainiao_cto_s",
-      "headline": "Former Cainiao CTO's Robot Startup Joins Double 11 Warehouse Work, Reports Nearly 5,000 Unit Orders",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/quantum-dynamics-li-qiang-embodied-robots-cainiao-double-11-warehouse-orders"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261113_sg_physical_ai_startup_ropedia_expa",
-      "story_chain_id": "chain_global_sg_physical_ai_start",
-      "headline": "SG physical AI startup Ropedia expands robotics training data",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.techinasia.com/news/sg-physical-ai-startup-ropedia-expands-robotics-training-data"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 67
-    },
-    {
-      "story_id": "story_20261113_report_uk_defence_ministry_wants_ta",
-      "story_chain_id": "chain_global_report_uk_defence_mi",
-      "headline": "Report: UK defence ministry wants targeting that is \"autonomous by default\"",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.thebureauinvestigates.com/stories/2026-11-13/revealed-mod-aiming-to-remove-humans-from-military-targeting-decisions"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261113_jensen_huang_resigns_as_nvidia_ceo_",
-      "story_chain_id": "chain_global_jensen_huang_resigns",
-      "headline": "Jensen Huang resigns as Nvidia CEO; Colette Kress named interim chief",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.npr.org/2026/11/12/nx-s1-6037833/jensen-huang-nvidia-board-fired"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261113_nonprofits_sue_five_ai_labs_to_free",
-      "story_chain_id": "chain_global_nonprofits_sue_five_",
-      "headline": "Nonprofits sue five AI labs to freeze more capable models",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261113_china_telecom_releases_a_model_trai",
-      "story_chain_id": "chain_global_china_telecom_releas",
-      "headline": "China Telecom releases a model trained entirely on Huawei Ascend chips",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://www.thenextgentechinsider.com/pulse/china-telecom-launches-xing40-29b-a4b-mixture-of-experts-model"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_korea_aerospace_tests_ai_drone_navi",
-      "story_chain_id": "chain_global_korea_aerospace_test",
-      "headline": "Korea Aerospace tests AI drone navigation that works without GPS",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://en.edaily.co.kr/news/eda202611135302/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_meity_questions_platforms_that_film",
-      "story_chain_id": "chain_global_meity_questions_plat",
-      "headline": "MeitY questions platforms that film homes to train robots",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/meity-flags-physical-ai-data-use-us-data-centre-woes-may-benefit-india/articleshow/135786144.cms"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_google_launches_gemini_4_hydrogen_a",
-      "story_chain_id": "chain_global_google_launches_gemi",
-      "headline": "Google launches Gemini 4 Hydrogen, a fast model for coding and agents",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_spacex_plans_more_than_74_billion_d",
-      "story_chain_id": "chain_global_spacex_plans_more_th",
-      "headline": "SpaceX plans more than 74 billion dollars in AI supercomputing campuses",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://thehill.com/policy/technology/6217630-spacex-plans-data-centers-texas-arizona/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_chinese_ai_projects_worth_over_3_bi",
-      "story_chain_id": "chain_global_chinese_ai_projects_",
-      "headline": "Chinese AI projects worth over 3 billion dollars depend on restricted Nvidia chips",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://www.reuters.com/world/china/huang-exit-us-scrutiny-imperil-3-billion-chinese-ai-projects-reliant-nvidia-2026-11-13/"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_cag_to_unveil_an_in_house_audit_llm",
-      "story_chain_id": "chain_global_cag_to_unveil_an_in_",
-      "headline": "CAG to unveil an in-house audit LLM built by IIT Madras",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://www.rediff.com/business/report/cag-to-launch-in-house-llm-20-developed-by-iit-madras-for-enhanced-auditing/20261113.htm"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261113_so_arena_benchmarking_the_capabilit",
-      "story_chain_id": "chain_global_so_arena_benchmarkin",
-      "headline": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.15777"
-      ],
-      "first_covered": "2026-11-13",
-      "last_major_update": "2026-11-13",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261114_microsoft_says_services_fully_resto",
-      "story_chain_id": "chain_global_microsoft_says_servi",
-      "headline": "Microsoft says services fully restored after day-long global outage",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261114_jensen_huang_s_departure_blasts_big",
-      "story_chain_id": "chain_global_jensen_huang_s_depar",
-      "headline": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261114_ai_agent_startup_langchain_hits_3_b",
-      "story_chain_id": "chain_global_ai_agent_startup_lan",
-      "headline": "AI agent startup LangChain hits 3 billion dollars valuation",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261114_export_banned_nvidia_chips_are_behi",
-      "story_chain_id": "chain_global_export_banned_nvidia",
-      "headline": "Export-banned Nvidia chips are behind China’s most powerful AI models uh-oh, Jensen!",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261114_it_s_like_the_wild_west_how_ai_has_",
-      "story_chain_id": "chain_global_it_s_like_the_wild_w",
-      "headline": "‘It’s like the wild west’: how AI has rocked the literary world",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/books/ng-interactive/2026/nov/14/its-like-the-wild-west-how-ai-has-rocked-the-literary-world"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261114_ahead_of_his_time_ai_helps_unlock_d",
-      "story_chain_id": "chain_global_ahead_of_his_time_ai",
-      "headline": "‘Ahead of his time’: AI helps unlock discoveries hidden in notebooks of man who transformed maths",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261114_nvidia_approaches_arm_holdings_ceo_",
-      "story_chain_id": "chain_global_nvidia_approaches_ar",
-      "headline": "Nvidia approaches Arm Holdings CEO Haas to take over Jensen Huang's job, Elon Musk backs Huang's reinstatement",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/nvidia-approaches-arm-holdings-ceo-haas-to-take-over-jensen-huangs-job-elon-musk-backs-huangs-reinstatement/articleshow/135821129.cms"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261114_chatgpt_s_new_wallet_lets_ai_agents",
-      "story_chain_id": "chain_global_chatgpt_s_new_wallet",
-      "headline": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261114_meet_the_seven_co_founders_of_anthr",
-      "story_chain_id": "chain_global_meet_the_seven_co_fo",
-      "headline": "Meet the seven co-founders of Anthropic",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/11/14/meet-the-seven-co-founders-of-anthropic.html"
-      ],
-      "first_covered": "2026-11-14",
-      "last_major_update": "2026-11-14",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261115_confucius4_r2t2_a_stable_prefix_str",
-      "story_chain_id": "chain_global_confucius4_r2t2_a_st",
-      "headline": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.06043"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261115_south_korea_s_top_scorer_in_tax_acc",
-      "story_chain_id": "chain_global_south_korea_s_top_sc",
-      "headline": "South Korea's top scorer in tax accountancy exam admits cheating",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckvg2ezvpe08o?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261115_asian_governments_react_to_nvidia_c",
-      "story_chain_id": "chain_global_asian_governments_re",
-      "headline": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261115_the_ai_graveyard_a_running_list_of_",
-      "story_chain_id": "chain_global_the_ai_graveyard_a_r",
-      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261115_sg_physical_ai_startup_ropedia_expa",
-      "story_chain_id": "chain_global_sg_physical_ai_start",
-      "headline": "SG physical AI startup Ropedia expands robotics training data",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.techinasia.com/news/sg-physical-ai-startup-ropedia-expands-robotics-training-data"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261115_sarvam_ropes_in_google_cloud_india_",
-      "story_chain_id": "chain_global_sarvam_ropes_in_goog",
-      "headline": "Sarvam Ropes In Google Cloud India MD Sashikumar Sreedharan As President & CBO",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://inc42.com/buzz/sarvam-ropes-in-google-cloud-india-md-sashikumar-sreedharan-as-president-cbo/"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261115_the_rise_of_housefishing",
-      "story_chain_id": "chain_global_the_rise_of_housefis",
-      "headline": "The rise of 'housefishing'",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261115_nectar_launches_an_ai_agent_to_auto",
-      "story_chain_id": "chain_global_nectar_launches_an_a",
-      "headline": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261115_south_korea_s_hyundai_card_launches",
-      "story_chain_id": "chain_global_south_korea_s_hyunda",
-      "headline": "South Korea’s Hyundai Card launches AI tools for partners",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.techinasia.com/news/south-koreas-hyundai-card-launches-ai-tools-for-partners"
-      ],
-      "first_covered": "2026-11-15",
-      "last_major_update": "2026-11-15",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261116_sk_hynix_to_spend_1_billion_over_fi",
       "story_chain_id": "chain_global_sk_hynix_to_spend_1_",
@@ -3389,6 +2069,216 @@
       ],
       "first_covered": "2026-11-29",
       "last_major_update": "2026-11-29",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261130_ai_chipmaker_imvision_innovation_ra",
+      "story_chain_id": "chain_global_ai_chipmaker_imvisio",
+      "headline": "AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c/"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 89
+    },
+    {
+      "story_id": "story_20261130_ubtech_unveils_walker_s3_humanoid_w",
+      "story_chain_id": "chain_global_ubtech_unveils_walke",
+      "headline": "UBTech unveils Walker S3 humanoid with eight-hour battery life",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/11/30/ubtech-unveils-walker-s3-humanoid-with-eight-hour-battery-life/"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 89
+    },
+    {
+      "story_id": "story_20261130_amazon_unveils_ai_powered_word_proc",
+      "story_chain_id": "chain_global_amazon_unveils_ai_po",
+      "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 83
+    },
+    {
+      "story_id": "story_20261130_tencent_launches_chatterfly_voice_a",
+      "story_chain_id": "chain_global_tencent_launches_cha",
+      "headline": "Tencent launches Chatterfly voice assistant for writing and editing",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/11/30/tencent-launches-chatterfly-voice-assistant-for-writing-and-editing/"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261130_xpeng_plans_megawatt_charging_rollo",
+      "story_chain_id": "chain_global_xpeng_plans_megawatt",
+      "headline": "Xpeng plans megawatt charging rollout in Germany and Australia",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/11/30/xpeng-plans-megawatt-charging-rollout-in-germany-and-australia/"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261130_manifold_ai_releases_worldscape_pol",
+      "story_chain_id": "chain_global_manifold_ai_releases",
+      "headline": "Manifold AI Releases WorldScape Policy 2.5-Preview, a World-Action Model",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/manifold-ai-worldscape-policy-2-5-preview-world-action-model"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261130_taiwan_s_gigabyte_traces_ai_servers",
+      "story_chain_id": "chain_global_taiwan_s_gigabyte_tr",
+      "headline": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261130_elon_musk_weighs_in_on_ai_cryptogra",
+      "story_chain_id": "chain_global_elon_musk_weighs_in_",
+      "headline": "Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261130_hear_the_eerily_human_ai_bots_cold_",
+      "story_chain_id": "chain_global_hear_the_eerily_huma",
+      "headline": "Hear the eerily human AI bots cold calling Australians about their super",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://is.gd/RExHYT"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261130_burnham_must_change_ai_strategy_to_",
+      "story_chain_id": "chain_global_burnham_must_change_",
+      "headline": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/MzonXT"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261130_blanchett_winslet_and_mckellen_call",
+      "story_chain_id": "chain_global_blanchett_winslet_an",
+      "headline": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/lzgzJo"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261130_whatever_you_do_with_ai_don_t_use_i",
+      "story_chain_id": "chain_global_whatever_you_do_with",
+      "headline": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/y3GnoL"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261130_nvidia_backed_sakana_ai_ceo_says_fo",
+      "story_chain_id": "chain_global_nvidia_backed_sakana",
+      "headline": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/pKlmAh"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261130_eponax_recipes_for_training_and_dep",
+      "story_chain_id": "chain_global_eponax_recipes_for_t",
+      "headline": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.35081"
+      ],
+      "first_covered": "2026-11-30",
+      "last_major_update": "2026-11-30",
       "update_phase": "initial_break",
       "impact_score": 90
     }
