@@ -3,1539 +3,2043 @@
     "index": 1,
     "sceneId": "intro",
     "startFrame": 0,
-    "endFrame": 44,
+    "endFrame": 45,
     "startSeconds": 0.0,
-    "endSeconds": 1.48,
+    "endSeconds": 1.5,
     "text": "From the SanMitra Newsroom,"
   },
   {
     "index": 2,
     "sceneId": "intro",
     "startFrame": 54,
-    "endFrame": 168,
+    "endFrame": 167,
     "startSeconds": 1.8,
-    "endSeconds": 5.6,
-    "text": "this is the Daily AI Brief for 19 November 2026."
+    "endSeconds": 5.56,
+    "text": "this is the Daily AI Brief for 30 November 2026."
   },
   {
     "index": 3,
     "sceneId": "intro",
-    "startFrame": 201,
-    "endFrame": 253,
-    "startSeconds": 6.7,
-    "endSeconds": 8.42,
+    "startFrame": 197,
+    "endFrame": 251,
+    "startSeconds": 6.58,
+    "endSeconds": 8.38,
     "text": "First, today's top headlines:"
   },
   {
     "index": 4,
     "sceneId": "intro",
-    "startFrame": 271,
-    "endFrame": 369,
-    "startSeconds": 9.02,
-    "endSeconds": 12.3,
-    "text": "Microsoft Agent Framework hit by a PyPI supply-chain"
+    "startFrame": 268,
+    "endFrame": 355,
+    "startSeconds": 8.94,
+    "endSeconds": 11.82,
+    "text": "AI chipmaker Imvision Innovation raises over RMB 1"
   },
   {
     "index": 5,
     "sceneId": "intro",
-    "startFrame": 369,
-    "endFrame": 377,
-    "startSeconds": 12.3,
-    "endSeconds": 12.56,
-    "text": "attack."
+    "startFrame": 355,
+    "endFrame": 405,
+    "startSeconds": 11.82,
+    "endSeconds": 13.5,
+    "text": "billion in Series C."
   },
   {
     "index": 6,
     "sceneId": "intro",
-    "startFrame": 410,
-    "endFrame": 495,
-    "startSeconds": 13.68,
-    "endSeconds": 16.5,
-    "text": "Google launches Gemini 4 Neon frontier model."
+    "startFrame": 413,
+    "endFrame": 485,
+    "startSeconds": 13.78,
+    "endSeconds": 16.16,
+    "text": "Amazon unveils AI-powered word processor,"
   },
   {
     "index": 7,
     "sceneId": "intro",
-    "startFrame": 526,
-    "endFrame": 618,
-    "startSeconds": 17.54,
-    "endSeconds": 20.6,
-    "text": "OpenAI deploys frontier models to redesign custom"
+    "startFrame": 498,
+    "endFrame": 556,
+    "startSeconds": 16.6,
+    "endSeconds": 18.54,
+    "text": "spreadsheet apps to challenge Microsoft."
   },
   {
     "index": 8,
     "sceneId": "intro",
-    "startFrame": 618,
-    "endFrame": 653,
-    "startSeconds": 20.6,
-    "endSeconds": 21.78,
-    "text": "semiconductor chips."
+    "startFrame": 588,
+    "endFrame": 671,
+    "startSeconds": 19.6,
+    "endSeconds": 22.38,
+    "text": "Elon Musk Weighs In on AI Cryptography Breakthrough"
   },
   {
     "index": 9,
     "sceneId": "intro",
-    "startFrame": 685,
-    "endFrame": 773,
-    "startSeconds": 22.84,
-    "endSeconds": 25.78,
-    "text": "Tencent releases downloadable weights for Hy4 Flash"
+    "startFrame": 671,
+    "endFrame": 767,
+    "startSeconds": 22.38,
+    "endSeconds": 25.56,
+    "text": "Rumours as 21 Cryptographers Form Review Group."
   },
   {
     "index": 10,
     "sceneId": "intro",
-    "startFrame": 773,
-    "endFrame": 783,
-    "startSeconds": 25.78,
-    "endSeconds": 26.1,
-    "text": "model."
+    "startFrame": 791,
+    "endFrame": 893,
+    "startSeconds": 26.38,
+    "endSeconds": 29.78,
+    "text": "UBTech unveils Walker S3 humanoid with eight-hour"
   },
   {
     "index": 11,
     "sceneId": "intro",
-    "startFrame": 813,
-    "endFrame": 928,
-    "startSeconds": 27.1,
-    "endSeconds": 30.92,
-    "text": "South Korea proposes 4.6 trillion won sovereign AI"
+    "startFrame": 893,
+    "endFrame": 917,
+    "startSeconds": 29.78,
+    "endSeconds": 30.56,
+    "text": "battery life."
   },
   {
     "index": 12,
     "sceneId": "intro",
-    "startFrame": 928,
-    "endFrame": 947,
-    "startSeconds": 30.92,
-    "endSeconds": 31.58,
-    "text": "initiative."
+    "startFrame": 932,
+    "endFrame": 1032,
+    "startSeconds": 31.06,
+    "endSeconds": 34.4,
+    "text": "Hear the eerily human AI bots cold calling Australians"
   },
   {
     "index": 13,
     "sceneId": "intro",
-    "startFrame": 976,
-    "endFrame": 1070,
-    "startSeconds": 32.54,
-    "endSeconds": 35.66,
-    "text": "Sarvam defends Token Factory amid debate over Indian"
+    "startFrame": 1032,
+    "endFrame": 1066,
+    "startSeconds": 34.4,
+    "endSeconds": 35.52,
+    "text": "about their super."
   },
   {
     "index": 14,
     "sceneId": "intro",
-    "startFrame": 1070,
-    "endFrame": 1099,
-    "startSeconds": 35.66,
-    "endSeconds": 36.62,
-    "text": "sovereign AI."
+    "startFrame": 1100,
+    "endFrame": 1179,
+    "startSeconds": 36.66,
+    "endSeconds": 39.3,
+    "text": "Burnham must change AI strategy to protect British"
   },
   {
     "index": 15,
     "sceneId": "intro",
-    "startFrame": 1140,
-    "endFrame": 1217,
-    "startSeconds": 38.0,
-    "endSeconds": 40.56,
-    "text": "Apple releases FastFrames interactive video generation"
+    "startFrame": 1179,
+    "endFrame": 1234,
+    "startSeconds": 39.3,
+    "endSeconds": 41.14,
+    "text": "people and jobs, says Kendall."
   },
   {
     "index": 16,
     "sceneId": "intro",
-    "startFrame": 1217,
-    "endFrame": 1237,
-    "startSeconds": 40.56,
-    "endSeconds": 41.24,
-    "text": "models."
+    "startFrame": 1262,
+    "endFrame": 1361,
+    "startSeconds": 42.06,
+    "endSeconds": 45.38,
+    "text": "Blanchett, Winslet and McKellen call for action against"
   },
   {
     "index": 17,
     "sceneId": "intro",
-    "startFrame": 1266,
-    "endFrame": 1374,
-    "startSeconds": 42.2,
-    "endSeconds": 45.8,
-    "text": "Citibank and US lenders shift financial liability to AI"
+    "startFrame": 1361,
+    "endFrame": 1420,
+    "startSeconds": 45.38,
+    "endSeconds": 47.34,
+    "text": "\u2018malicious\u2019 AI deepfakes."
   },
   {
     "index": 18,
     "sceneId": "intro",
-    "startFrame": 1374,
-    "endFrame": 1401,
-    "startSeconds": 45.8,
-    "endSeconds": 46.7,
-    "text": "agent users."
+    "startFrame": 1439,
+    "endFrame": 1481,
+    "startSeconds": 47.98,
+    "endSeconds": 49.38,
+    "text": "Whatever you do with AI,"
   },
   {
     "index": 19,
     "sceneId": "intro",
-    "startFrame": 1429,
-    "endFrame": 1535,
-    "startSeconds": 47.64,
-    "endSeconds": 51.18,
-    "text": "US commission warns of PLA demand for advanced Nvidia"
+    "startFrame": 1499,
+    "endFrame": 1556,
+    "startSeconds": 49.96,
+    "endSeconds": 51.88,
+    "text": "don\u2019t use it to secretly record your dates."
   },
   {
     "index": 20,
     "sceneId": "intro",
-    "startFrame": 1535,
-    "endFrame": 1549,
-    "startSeconds": 51.18,
-    "endSeconds": 51.64,
-    "text": "compute."
+    "startFrame": 1586,
+    "endFrame": 1710,
+    "startSeconds": 52.88,
+    "endSeconds": 57.0,
+    "text": "Nvidia-backed Sakana AI CEO says foundation models are"
   },
   {
     "index": 21,
     "sceneId": "intro",
-    "startFrame": 1580,
-    "endFrame": 1675,
-    "startSeconds": 52.66,
-    "endSeconds": 55.82,
-    "text": "Siemens deploys Eigen industrial engineering agent in"
+    "startFrame": 1710,
+    "endFrame": 1778,
+    "startSeconds": 57.0,
+    "endSeconds": 59.28,
+    "text": "among history\u2019s fastest-depreciating assets."
   },
   {
     "index": 22,
     "sceneId": "intro",
-    "startFrame": 1675,
-    "endFrame": 1684,
-    "startSeconds": 55.82,
-    "endSeconds": 56.12,
-    "text": "India."
+    "startFrame": 1803,
+    "endFrame": 1896,
+    "startSeconds": 60.1,
+    "endSeconds": 63.2,
+    "text": "Tencent launches Chatterfly voice assistant for writing"
   },
   {
     "index": 23,
     "sceneId": "intro",
-    "startFrame": 1709,
-    "endFrame": 1762,
-    "startSeconds": 56.96,
-    "endSeconds": 58.74,
-    "text": "And now, the news in brief."
+    "startFrame": 1896,
+    "endFrame": 1913,
+    "startSeconds": 63.2,
+    "endSeconds": 63.78,
+    "text": "and editing."
   },
   {
     "index": 24,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 1833,
-    "endFrame": 1871,
-    "startSeconds": 61.1,
-    "endSeconds": 62.36,
-    "text": "Our lead story today."
+    "sceneId": "intro",
+    "startFrame": 1941,
+    "endFrame": 1993,
+    "startSeconds": 64.7,
+    "endSeconds": 66.42,
+    "text": "And now, the news in brief."
   },
   {
     "index": 25,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 1900,
-    "endFrame": 1992,
-    "startSeconds": 63.32,
-    "endSeconds": 66.4,
-    "text": "Security researchers at cloud security firm Wiz have"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2063,
+    "endFrame": 2101,
+    "startSeconds": 68.78,
+    "endSeconds": 70.04,
+    "text": "Our lead story today."
   },
   {
     "index": 26,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 1992,
-    "endFrame": 2078,
-    "startSeconds": 66.4,
-    "endSeconds": 69.26,
-    "text": "discovered two malicious packages uploaded to the Python"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2131,
+    "endFrame": 2228,
+    "startSeconds": 71.02,
+    "endSeconds": 74.26,
+    "text": "Imvision Innovation, a Chinese developer of AI chips,"
   },
   {
     "index": 27,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2078,
-    "endFrame": 2165,
-    "startSeconds": 69.26,
-    "endSeconds": 72.18,
-    "text": "Package Index impersonating Microsoft's open-."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2239,
+    "endFrame": 2323,
+    "startSeconds": 74.64,
+    "endSeconds": 77.44,
+    "text": "has closed a Series C funding round of more than RMB 1"
   },
   {
     "index": 28,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2198,
-    "endFrame": 2366,
-    "startSeconds": 73.28,
-    "endSeconds": 78.86,
-    "text": "Versions 1.26.1 and 1.26.2 contained obfuscated"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2323,
+    "endFrame": 2444,
+    "startSeconds": 77.44,
+    "endSeconds": 81.46,
+    "text": "billion, TechNode reports, lifting its fundraising over"
   },
   {
     "index": 29,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2366,
-    "endFrame": 2442,
-    "startSeconds": 78.86,
-    "endSeconds": 81.4,
-    "text": "credential-harvesting payloads designed to intercept"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2444,
+    "endFrame": 2500,
+    "startSeconds": 81.46,
+    "endSeconds": 83.32,
+    "text": "the last six months above RMB 2 billion."
   },
   {
     "index": 30,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2442,
-    "endFrame": 2539,
-    "startSeconds": 81.4,
-    "endSeconds": 84.62,
-    "text": "Azure, GitHub, and development environment credentials."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2500,
+    "endFrame": 2627,
+    "startSeconds": 83.32,
+    "endSeconds": 87.58,
+    "text": "Chengtong's reform investment fund led the round,"
   },
   {
     "index": 31,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2566,
-    "endFrame": 2679,
-    "startSeconds": 85.52,
-    "endSeconds": 89.3,
-    "text": "Microsoft has since purged the rogue releases from PyPI,"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2639,
+    "endFrame": 2719,
+    "startSeconds": 87.98,
+    "endSeconds": 90.64,
+    "text": "joined by new investors and further support from"
   },
   {
     "index": 32,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2679,
-    "endFrame": 2776,
-    "startSeconds": 89.3,
-    "endSeconds": 92.52,
-    "text": "but security analysts advise organizations utilizing"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2719,
+    "endFrame": 2744,
+    "startSeconds": 90.64,
+    "endSeconds": 91.48,
+    "text": "existing shareholders."
   },
   {
     "index": 33,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2776,
-    "endFrame": 2861,
-    "startSeconds": 92.52,
-    "endSeconds": 95.36,
-    "text": "agentic frameworks to conduct immediate credential"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2784,
+    "endFrame": 2893,
+    "startSeconds": 92.8,
+    "endSeconds": 96.42,
+    "text": "The Wuxi-based company was founded in October 2024 and"
   },
   {
     "index": 34,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2861,
-    "endFrame": 2882,
-    "startSeconds": 95.36,
-    "endSeconds": 96.06,
-    "text": "rotations."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2893,
+    "endFrame": 2986,
+    "startSeconds": 96.42,
+    "endSeconds": 99.54,
+    "text": "makes chips and software that let AI models run directly"
   },
   {
     "index": 35,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2912,
-    "endFrame": 2986,
-    "startSeconds": 97.08,
-    "endSeconds": 99.52,
-    "text": "The incident underscores growing supply-chain"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 2986,
+    "endFrame": 3003,
+    "startSeconds": 99.54,
+    "endSeconds": 100.1,
+    "text": "on devices."
   },
   {
     "index": 36,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 2986,
-    "endFrame": 3079,
-    "startSeconds": 99.52,
-    "endSeconds": 102.64,
-    "text": "vulnerabilities as autonomous AI agents are granted"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3043,
+    "endFrame": 3104,
+    "startSeconds": 101.44,
+    "endSeconds": 103.48,
+    "text": "Its product lines include the A series,"
   },
   {
     "index": 37,
-    "sceneId": "s1_microsoft_agent_framework_hit_by",
-    "startFrame": 3079,
-    "endFrame": 3142,
-    "startSeconds": 102.64,
-    "endSeconds": 104.72,
-    "text": "access to enterprise infrastructure."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3104,
+    "endFrame": 3144,
+    "startSeconds": 103.48,
+    "endSeconds": 104.8,
+    "text": "aimed at AI vision;"
   },
   {
     "index": 38,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3270,
-    "endFrame": 3315,
-    "startSeconds": 109.01,
-    "endSeconds": 110.49,
-    "text": "Turning to the United States."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3158,
+    "endFrame": 3230,
+    "startSeconds": 105.26,
+    "endSeconds": 107.66,
+    "text": "the AG series, for low-power wearables;"
   },
   {
     "index": 39,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3344,
-    "endFrame": 3423,
-    "startSeconds": 111.45,
-    "endSeconds": 114.11,
-    "text": "Google DeepMind has launched Gemini 4 Neon,"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3230,
+    "endFrame": 3266,
+    "startSeconds": 107.66,
+    "endSeconds": 108.86,
+    "text": "and the M series,"
   },
   {
     "index": 40,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3433,
-    "endFrame": 3495,
-    "startSeconds": 114.43,
-    "endSeconds": 116.51,
-    "text": "positioned between its flagship Carbon and"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3266,
+    "endFrame": 3331,
+    "startSeconds": 108.86,
+    "endSeconds": 111.02,
+    "text": "built for inference on large models."
   },
   {
     "index": 41,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3495,
-    "endFrame": 3538,
-    "startSeconds": 116.51,
-    "endSeconds": 117.93,
-    "text": "high-throughput Hydrogen models."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3365,
+    "endFrame": 3394,
+    "startSeconds": 112.16,
+    "endSeconds": 113.12,
+    "text": "It is targeting smartphones,"
   },
   {
     "index": 42,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3568,
-    "endFrame": 3640,
-    "startSeconds": 118.93,
-    "endSeconds": 121.35,
-    "text": "Featuring a one-million-token context window,"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3416,
+    "endFrame": 3479,
+    "startSeconds": 113.86,
+    "endSeconds": 115.98,
+    "text": "cameras, smart glasses and robots."
   },
   {
     "index": 43,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3655,
-    "endFrame": 3725,
-    "startSeconds": 121.83,
-    "endSeconds": 124.17,
-    "text": "Neon is engineered specifically for software"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3515,
+    "endFrame": 3615,
+    "startSeconds": 117.16,
+    "endSeconds": 120.5,
+    "text": "Imvision says it shipped tens of millions of AI chips in"
   },
   {
     "index": 44,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3725,
-    "endFrame": 3823,
-    "startSeconds": 124.17,
-    "endSeconds": 127.43,
-    "text": "engineering, quantitative research, and complex legal"
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3615,
+    "endFrame": 3724,
+    "startSeconds": 120.5,
+    "endSeconds": 124.14,
+    "text": "2026, and its products have entered mass production in"
   },
   {
     "index": 45,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3823,
-    "endFrame": 3837,
-    "startSeconds": 127.43,
-    "endSeconds": 127.91,
-    "text": "automation."
+    "sceneId": "s1_ai_chipmaker_imvision_innovation",
+    "startFrame": 3724,
+    "endFrame": 3780,
+    "startSeconds": 124.14,
+    "endSeconds": 126.0,
+    "text": "flagship devices from major customers."
   },
   {
     "index": 46,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3874,
-    "endFrame": 3962,
-    "startSeconds": 129.15,
-    "endSeconds": 132.07,
-    "text": "Google reports substantial benchmark gains in multi-turn"
-  },
-  {
-    "index": 47,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 3962,
-    "endFrame": 4038,
-    "startSeconds": 132.07,
-    "endSeconds": 134.59,
-    "text": "reasoning while pricing inputs at three dollars and"
-  },
-  {
-    "index": 48,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 4038,
-    "endFrame": 4108,
-    "startSeconds": 134.59,
-    "endSeconds": 136.95,
-    "text": "outputs at fifteen dollars per million tokens."
-  },
-  {
-    "index": 49,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 4108,
-    "endFrame": 4224,
-    "startSeconds": 136.95,
-    "endSeconds": 140.81,
-    "text": "The model is rolling out across Google AI Studio,"
-  },
-  {
-    "index": 50,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 4240,
-    "endFrame": 4310,
-    "startSeconds": 141.35,
-    "endSeconds": 143.65,
-    "text": "the Gemini API, Antigravity,"
-  },
-  {
-    "index": 51,
-    "sceneId": "s2_google_launches_gemini_4_neon_fr",
-    "startFrame": 4324,
-    "endFrame": 4365,
-    "startSeconds": 144.13,
-    "endSeconds": 145.49,
-    "text": "and enterprise subscriptions."
-  },
-  {
-    "index": 52,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4431,
-    "endFrame": 4456,
-    "startSeconds": 147.7,
-    "endSeconds": 148.52,
-    "text": "In other news."
-  },
-  {
-    "index": 53,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4480,
-    "endFrame": 4579,
-    "startSeconds": 149.34,
-    "endSeconds": 152.62,
-    "text": "OpenAI has revealed that its frontier models are now"
-  },
-  {
-    "index": 54,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4579,
-    "endFrame": 4662,
-    "startSeconds": 152.62,
-    "endSeconds": 155.4,
-    "text": "actively optimizing internal semiconductor design,"
-  },
-  {
-    "index": 55,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4675,
-    "endFrame": 4762,
-    "startSeconds": 155.84,
-    "endSeconds": 158.72,
-    "text": "including revisions to its custom Jalape\u00f1o inference"
-  },
-  {
-    "index": 56,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4762,
-    "endFrame": 4810,
-    "startSeconds": 158.72,
-    "endSeconds": 160.34,
-    "text": "silicon and partner hardware."
-  },
-  {
-    "index": 57,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4838,
-    "endFrame": 4950,
-    "startSeconds": 161.26,
-    "endSeconds": 165.0,
-    "text": "In silicon-proven tests, AI-assisted modifications to"
-  },
-  {
-    "index": 58,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 4950,
-    "endFrame": 5041,
-    "startSeconds": 165.0,
-    "endSeconds": 168.02,
-    "text": "arithmetic multiplier circuits reduced cell area by"
-  },
-  {
-    "index": 59,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 5041,
-    "endFrame": 5120,
-    "startSeconds": 168.02,
-    "endSeconds": 170.66,
-    "text": "fifteen percent while compressing calculation latency"
-  },
-  {
-    "index": 60,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 5120,
-    "endFrame": 5186,
-    "startSeconds": 170.66,
-    "endSeconds": 172.88,
-    "text": "from two clock cycles down to one."
-  },
-  {
-    "index": 61,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 5212,
-    "endFrame": 5306,
-    "startSeconds": 173.72,
-    "endSeconds": 176.86,
-    "text": "OpenAI also announced an ongoing partnership with"
-  },
-  {
-    "index": 62,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 5306,
-    "endFrame": 5389,
-    "startSeconds": 176.86,
-    "endSeconds": 179.64,
-    "text": "electronic design automation leader Synopsys to"
-  },
-  {
-    "index": 63,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 5389,
-    "endFrame": 5469,
-    "startSeconds": 179.64,
-    "endSeconds": 182.3,
-    "text": "integrate specialized models directly into commercial"
-  },
-  {
-    "index": 64,
-    "sceneId": "s3_openai_deploys_frontier_models_t",
-    "startFrame": 5469,
-    "endFrame": 5509,
-    "startSeconds": 182.3,
-    "endSeconds": 183.62,
-    "text": "chip synthesis pipelines."
-  },
-  {
-    "index": 65,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 5645,
-    "endFrame": 5661,
-    "startSeconds": 188.17,
-    "endSeconds": 188.71,
-    "text": "In China."
-  },
-  {
-    "index": 66,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 5690,
-    "endFrame": 5776,
-    "startSeconds": 189.65,
-    "endSeconds": 192.53,
-    "text": "Chinese technology conglomerate Tencent has publicly"
-  },
-  {
-    "index": 67,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 5776,
-    "endFrame": 5846,
-    "startSeconds": 192.53,
-    "endSeconds": 194.85,
-    "text": "released the model weights for Hy4 Flash,"
-  },
-  {
-    "index": 68,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 5857,
-    "endFrame": 5919,
-    "startSeconds": 195.23,
-    "endSeconds": 197.31,
-    "text": "offering full precision, FP8,"
-  },
-  {
-    "index": 69,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 5928,
-    "endFrame": 5989,
-    "startSeconds": 197.61,
-    "endSeconds": 199.63,
-    "text": "and base model checkpoints for open developer"
-  },
-  {
-    "index": 70,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 5989,
-    "endFrame": 6017,
-    "startSeconds": 199.63,
-    "endSeconds": 200.57,
-    "text": "fine-tuning."
-  },
-  {
-    "index": 71,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6042,
-    "endFrame": 6104,
-    "startSeconds": 201.39,
-    "endSeconds": 203.477,
-    "text": "The mixture-of-experts model contains two-hundred and"
-  },
-  {
-    "index": 72,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6104,
-    "endFrame": 6161,
-    "startSeconds": 203.477,
-    "endSeconds": 205.37,
-    "text": "twenty billion total parameters,"
-  },
-  {
-    "index": 73,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6177,
-    "endFrame": 6259,
-    "startSeconds": 205.89,
-    "endSeconds": 208.63,
-    "text": "activating twelve billion parameters per token across"
-  },
-  {
-    "index": 74,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6259,
-    "endFrame": 6342,
-    "startSeconds": 208.63,
-    "endSeconds": 211.39,
-    "text": "multimodal inputs with a one-million-token context"
-  },
-  {
-    "index": 75,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6342,
-    "endFrame": 6357,
-    "startSeconds": 211.39,
-    "endSeconds": 211.89,
-    "text": "length."
-  },
-  {
-    "index": 76,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6379,
-    "endFrame": 6468,
-    "startSeconds": 212.63,
-    "endSeconds": 215.61,
-    "text": "The release intensifies open-weight competition across"
-  },
-  {
-    "index": 77,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6468,
-    "endFrame": 6558,
-    "startSeconds": 215.61,
-    "endSeconds": 218.59,
-    "text": "Asian enterprise ecosystems under Tencent's proprietary"
-  },
-  {
-    "index": 78,
-    "sceneId": "s4_tencent_releases_downloadable_we",
-    "startFrame": 6558,
-    "endFrame": 6591,
-    "startSeconds": 218.59,
-    "endSeconds": 219.71,
-    "text": "community license."
-  },
-  {
-    "index": 79,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 6724,
-    "endFrame": 6744,
-    "startSeconds": 224.15,
-    "endSeconds": 224.81,
-    "text": "In Asia."
-  },
-  {
-    "index": 80,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 6770,
-    "endFrame": 6882,
-    "startSeconds": 225.65,
-    "endSeconds": 229.41,
-    "text": "South Korea's Ministry of Science and ICT has outlined a"
-  },
-  {
-    "index": 81,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 6882,
-    "endFrame": 6962,
-    "startSeconds": 229.41,
-    "endSeconds": 232.07,
-    "text": "four-point-six trillion won initiative in its upcoming"
-  },
-  {
-    "index": 82,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 6962,
-    "endFrame": 7048,
-    "startSeconds": 232.07,
-    "endSeconds": 234.95,
-    "text": "fiscal budget to construct sovereign frontier AI"
-  },
-  {
-    "index": 83,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7048,
-    "endFrame": 7066,
-    "startSeconds": 234.95,
-    "endSeconds": 235.53,
-    "text": "infrastructure."
-  },
-  {
-    "index": 84,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7104,
-    "endFrame": 7191,
-    "startSeconds": 236.79,
-    "endSeconds": 239.71,
-    "text": "Over three-point-eight trillion won is allocated toward"
-  },
-  {
-    "index": 85,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7191,
-    "endFrame": 7286,
-    "startSeconds": 239.71,
-    "endSeconds": 242.85,
-    "text": "high-performance computing, targeting the deployment of"
-  },
-  {
-    "index": 86,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7286,
-    "endFrame": 7367,
-    "startSeconds": 242.85,
-    "endSeconds": 245.57,
-    "text": "ten thousand Nvidia Vera Rubin accelerators."
-  },
-  {
-    "index": 87,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7386,
-    "endFrame": 7470,
-    "startSeconds": 246.21,
-    "endSeconds": 249.01,
-    "text": "The national compute cluster will be shared across"
-  },
-  {
-    "index": 88,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7470,
-    "endFrame": 7530,
-    "startSeconds": 249.01,
-    "endSeconds": 250.99,
-    "text": "consortiums of major enterprises,"
-  },
-  {
-    "index": 89,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7544,
-    "endFrame": 7618,
-    "startSeconds": 251.47,
-    "endSeconds": 253.95,
-    "text": "research labs, and academic institutions,"
-  },
-  {
-    "index": 90,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7618,
-    "endFrame": 7719,
-    "startSeconds": 253.95,
-    "endSeconds": 257.31,
-    "text": "prioritizing scientific discovery, cybersecurity,"
-  },
-  {
-    "index": 91,
-    "sceneId": "s5_south_korea_proposes_4_6_trillio",
-    "startFrame": 7719,
-    "endFrame": 7772,
-    "startSeconds": 257.31,
-    "endSeconds": 259.07,
-    "text": "and national defense."
-  },
-  {
-    "index": 92,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 7904,
-    "endFrame": 7932,
-    "startSeconds": 263.47,
-    "endSeconds": 264.41,
-    "text": "Turning to India."
-  },
-  {
-    "index": 93,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 7948,
-    "endFrame": 8044,
-    "startSeconds": 264.95,
-    "endSeconds": 268.13,
-    "text": "Bengaluru-based Sarvam AI has addressed industry"
-  },
-  {
-    "index": 94,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8044,
-    "endFrame": 8124,
-    "startSeconds": 268.13,
-    "endSeconds": 270.81,
-    "text": "scrutiny after expanding its Token Factory inference"
-  },
-  {
-    "index": 95,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8124,
-    "endFrame": 8199,
-    "startSeconds": 270.81,
-    "endSeconds": 273.29,
-    "text": "platform to host foreign open-weight architectures"
-  },
-  {
-    "index": 96,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8199,
-    "endFrame": 8259,
-    "startSeconds": 273.29,
-    "endSeconds": 275.29,
-    "text": "alongside proprietary models."
-  },
-  {
-    "index": 97,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8281,
-    "endFrame": 8365,
-    "startSeconds": 276.03,
-    "endSeconds": 278.83,
-    "text": "Leadership clarified that the infrastructure operates"
-  },
-  {
-    "index": 98,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8365,
-    "endFrame": 8440,
-    "startSeconds": 278.83,
-    "endSeconds": 281.35,
-    "text": "entirely on privately procured domestic graphics"
-  },
-  {
-    "index": 99,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8440,
-    "endFrame": 8512,
-    "startSeconds": 281.35,
-    "endSeconds": 283.75,
-    "text": "clusters rather than government-subsidized compute"
-  },
-  {
-    "index": 100,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8512,
-    "endFrame": 8532,
-    "startSeconds": 283.75,
-    "endSeconds": 284.41,
-    "text": "allocations."
-  },
-  {
-    "index": 101,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8565,
-    "endFrame": 8648,
-    "startSeconds": 285.49,
-    "endSeconds": 288.27,
-    "text": "The move has sparked an industry-wide discussion across"
-  },
-  {
-    "index": 102,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8648,
-    "endFrame": 8733,
-    "startSeconds": 288.27,
-    "endSeconds": 291.09,
-    "text": "Indian enterprise circles regarding whether sovereign AI"
-  },
-  {
-    "index": 103,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8733,
-    "endFrame": 8818,
-    "startSeconds": 291.09,
-    "endSeconds": 293.95,
-    "text": "mandates domestic foundational pre-training or sovereign"
-  },
-  {
-    "index": 104,
-    "sceneId": "s6_sarvam_defends_token_factory_ami",
-    "startFrame": 8818,
-    "endFrame": 8846,
-    "startSeconds": 293.95,
-    "endSeconds": 294.85,
-    "text": "data hosting."
-  },
-  {
-    "index": 105,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 8911,
-    "endFrame": 8938,
-    "startSeconds": 297.02,
-    "endSeconds": 297.92,
-    "text": "Around the world."
-  },
-  {
-    "index": 106,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 8967,
-    "endFrame": 9045,
-    "startSeconds": 298.9,
-    "endSeconds": 301.5,
-    "text": "Apple's machine learning research division has released"
-  },
-  {
-    "index": 107,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9045,
-    "endFrame": 9143,
-    "startSeconds": 301.5,
-    "endSeconds": 304.76,
-    "text": "FastFrames, a family of open weights designed for"
-  },
-  {
-    "index": 108,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9143,
-    "endFrame": 9208,
-    "startSeconds": 304.76,
-    "endSeconds": 306.92,
-    "text": "real-time, interactive video generation."
-  },
-  {
-    "index": 109,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9244,
-    "endFrame": 9323,
-    "startSeconds": 308.12,
-    "endSeconds": 310.76,
-    "text": "The release features a fourteen-billion parameter"
-  },
-  {
-    "index": 110,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9323,
-    "endFrame": 9408,
-    "startSeconds": 310.76,
-    "endSeconds": 313.6,
-    "text": "flagship model and a compact one-point-three billion"
-  },
-  {
-    "index": 111,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9408,
-    "endFrame": 9469,
-    "startSeconds": 313.6,
-    "endSeconds": 315.64,
-    "text": "parameter variant capable of rendering"
-  },
-  {
-    "index": 112,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9469,
-    "endFrame": 9562,
-    "startSeconds": 315.64,
-    "endSeconds": 318.72,
-    "text": "four-hundred-and-eighty-p video with sub-second latency."
-  },
-  {
-    "index": 113,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9584,
-    "endFrame": 9687,
-    "startSeconds": 319.48,
-    "endSeconds": 322.9,
-    "text": "Apple also unveiled an optimized LingBot model for"
-  },
-  {
-    "index": 114,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9687,
-    "endFrame": 9785,
-    "startSeconds": 322.9,
-    "endSeconds": 326.18,
-    "text": "camera-conditioned control, demonstrating a sixteen-fold"
-  },
-  {
-    "index": 115,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9785,
-    "endFrame": 9854,
-    "startSeconds": 326.18,
-    "endSeconds": 328.46,
-    "text": "throughput increase over prior baselines."
-  },
-  {
-    "index": 116,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9854,
-    "endFrame": 9974,
-    "startSeconds": 328.46,
-    "endSeconds": 332.46,
-    "text": "The architecture represents a strategic push by Apple"
-  },
-  {
-    "index": 117,
-    "sceneId": "s7_apple_releases_fastframes_intera",
-    "startFrame": 9974,
-    "endFrame": 10071,
-    "startSeconds": 332.46,
-    "endSeconds": 335.7,
-    "text": "toward on-device, interactive generative creative tools."
-  },
-  {
-    "index": 118,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10200,
-    "endFrame": 10245,
-    "startSeconds": 340.01,
-    "endSeconds": 341.51,
+    "sceneId": "s2_amazon_unveils_ai_powered_word_p",
+    "startFrame": 3917,
+    "endFrame": 3961,
+    "startSeconds": 130.56,
+    "endSeconds": 132.04,
     "text": "Turning to the United States."
   },
   {
-    "index": 119,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10275,
-    "endFrame": 10354,
-    "startSeconds": 342.51,
-    "endSeconds": 345.13,
-    "text": "Citibank has updated its digital banking agreements,"
+    "index": 47,
+    "sceneId": "s2_amazon_unveils_ai_powered_word_p",
+    "startFrame": 3994,
+    "endFrame": 4086,
+    "startSeconds": 133.14,
+    "endSeconds": 136.2,
+    "text": "Amazon Web Services is taking on Microsoft Office with"
   },
   {
-    "index": 120,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10365,
-    "endFrame": 10436,
-    "startSeconds": 345.51,
-    "endSeconds": 347.85,
-    "text": "explicitly establishing that customers who grant"
+    "index": 48,
+    "sceneId": "s2_amazon_unveils_ai_powered_word_p",
+    "startFrame": 4086,
+    "endFrame": 4162,
+    "startSeconds": 136.2,
+    "endSeconds": 138.74,
+    "text": "Quick Docs, Quick Sheets and Quick Slides,"
   },
   {
-    "index": 121,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10436,
-    "endFrame": 10533,
-    "startSeconds": 347.85,
-    "endSeconds": 351.11,
-    "text": "third-party AI agents access to their accounts bear sole"
+    "index": 49,
+    "sceneId": "s2_amazon_unveils_ai_powered_word_p",
+    "startFrame": 4173,
+    "endFrame": 4262,
+    "startSeconds": 139.1,
+    "endSeconds": 142.08,
+    "text": "new apps that build AI agents into everyday work,"
   },
   {
-    "index": 122,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10533,
-    "endFrame": 10618,
-    "startSeconds": 351.11,
-    "endSeconds": 353.93,
-    "text": "legal liability for unauthorized transactions and"
+    "index": 50,
+    "sceneId": "s2_amazon_unveils_ai_powered_word_p",
+    "startFrame": 4274,
+    "endFrame": 4304,
+    "startSeconds": 142.46,
+    "endSeconds": 143.46,
+    "text": "CNBC reports."
   },
   {
-    "index": 123,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10618,
-    "endFrame": 10653,
-    "startSeconds": 353.93,
-    "endSeconds": 355.09,
-    "text": "compromised credentials."
+    "index": 51,
+    "sceneId": "s3_elon_musk_weighs_in_on_ai_crypto",
+    "startFrame": 4377,
+    "endFrame": 4403,
+    "startSeconds": 145.9,
+    "endSeconds": 146.78,
+    "text": "In other news."
   },
   {
-    "index": 124,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10678,
-    "endFrame": 10745,
-    "startSeconds": 355.95,
-    "endSeconds": 358.17,
-    "text": "Reports indicate JPMorgan Chase,"
+    "index": 52,
+    "sceneId": "s3_elon_musk_weighs_in_on_ai_crypto",
+    "startFrame": 4416,
+    "endFrame": 4507,
+    "startSeconds": 147.2,
+    "endSeconds": 150.22,
+    "text": "A practical breakthrough in breaking widely used"
   },
   {
-    "index": 125,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10762,
-    "endFrame": 10860,
-    "startSeconds": 358.73,
-    "endSeconds": 361.99,
-    "text": "Bank of America, and PNC are implementing comparable"
+    "index": 53,
+    "sceneId": "s3_elon_musk_weighs_in_on_ai_crypto",
+    "startFrame": 4507,
+    "endFrame": 4571,
+    "startSeconds": 150.22,
+    "endSeconds": 152.38,
+    "text": "cryptographic systems could have far-reaching"
   },
   {
-    "index": 126,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10860,
-    "endFrame": 10904,
-    "startSeconds": 361.99,
-    "endSeconds": 363.45,
-    "text": "indemnification frameworks."
+    "index": 54,
+    "sceneId": "s3_elon_musk_weighs_in_on_ai_crypto",
+    "startFrame": 4571,
+    "endFrame": 4598,
+    "startSeconds": 152.38,
+    "endSeconds": 153.26,
+    "text": "consequences."
   },
   {
-    "index": 127,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 10923,
-    "endFrame": 11016,
-    "startSeconds": 364.09,
-    "endSeconds": 367.21,
-    "text": "The legal updates arrive as consumers and businesses"
+    "index": 55,
+    "sceneId": "s3_elon_musk_weighs_in_on_ai_crypto",
+    "startFrame": 4633,
+    "endFrame": 4704,
+    "startSeconds": 154.42,
+    "endSeconds": 156.8,
+    "text": "Modern financial transactions, government"
   },
   {
-    "index": 128,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 11016,
-    "endFrame": 11096,
-    "startSeconds": 367.21,
-    "endSeconds": 369.85,
-    "text": "increasingly deploy autonomous agents to execute"
-  },
-  {
-    "index": 129,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 11105,
-    "endFrame": 11180,
-    "startSeconds": 370.17,
-    "endSeconds": 372.65,
-    "text": "payments, highlighting regulatory friction around"
-  },
-  {
-    "index": 130,
-    "sceneId": "s8_citibank_and_us_lenders_shift_fi",
-    "startFrame": 11180,
-    "endFrame": 11227,
-    "startSeconds": 372.65,
-    "endSeconds": 374.23,
-    "text": "autonomous financial agency."
-  },
-  {
-    "index": 131,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11355,
-    "endFrame": 11370,
-    "startSeconds": 378.49,
-    "endSeconds": 379.01,
+    "index": 56,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 4836,
+    "endFrame": 4858,
+    "startSeconds": 161.2,
+    "endSeconds": 161.94,
     "text": "In China."
   },
   {
+    "index": 57,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 4888,
+    "endFrame": 4990,
+    "startSeconds": 162.94,
+    "endSeconds": 166.32,
+    "text": "On Sunday, UBTech introduced the Walker S3 humanoid"
+  },
+  {
+    "index": 58,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 4990,
+    "endFrame": 5070,
+    "startSeconds": 166.32,
+    "endSeconds": 169.0,
+    "text": "robot, giving its industrial range more onboard"
+  },
+  {
+    "index": 59,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5070,
+    "endFrame": 5138,
+    "startSeconds": 169.0,
+    "endSeconds": 171.26,
+    "text": "computing power and longer working time,"
+  },
+  {
+    "index": 60,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5147,
+    "endFrame": 5170,
+    "startSeconds": 171.58,
+    "endSeconds": 172.32,
+    "text": "TechNode reports."
+  },
+  {
+    "index": 61,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5207,
+    "endFrame": 5285,
+    "startSeconds": 173.58,
+    "endSeconds": 176.16,
+    "text": "The company says the robot can operate for up to eight"
+  },
+  {
+    "index": 62,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5285,
+    "endFrame": 5360,
+    "startSeconds": 176.16,
+    "endSeconds": 178.66,
+    "text": "hours per charge, and its two batteries can be"
+  },
+  {
+    "index": 63,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5360,
+    "endFrame": 5443,
+    "startSeconds": 178.66,
+    "endSeconds": 181.44,
+    "text": "hot-swapped, so they can be changed without powering it"
+  },
+  {
+    "index": 64,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5443,
+    "endFrame": 5450,
+    "startSeconds": 181.44,
+    "endSeconds": 181.68,
+    "text": "down."
+  },
+  {
+    "index": 65,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5479,
+    "endFrame": 5572,
+    "startSeconds": 182.62,
+    "endSeconds": 185.74,
+    "text": "Walker S3 is 1.74 meters tall,"
+  },
+  {
+    "index": 66,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5583,
+    "endFrame": 5698,
+    "startSeconds": 186.1,
+    "endSeconds": 189.92,
+    "text": "weighs 59.3 kilograms and has 51 degrees of freedom."
+  },
+  {
+    "index": 67,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5732,
+    "endFrame": 5843,
+    "startSeconds": 191.08,
+    "endSeconds": 194.76,
+    "text": "UBTech says its onboard computing reaches 2,070 TOPS,"
+  },
+  {
+    "index": 68,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5857,
+    "endFrame": 5934,
+    "startSeconds": 195.22,
+    "endSeconds": 197.8,
+    "text": "five to six times the level of the previous model."
+  },
+  {
+    "index": 69,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 5964,
+    "endFrame": 6031,
+    "startSeconds": 198.8,
+    "endSeconds": 201.04,
+    "text": "A vision-language-action model links what the robot"
+  },
+  {
+    "index": 70,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 6031,
+    "endFrame": 6112,
+    "startSeconds": 201.04,
+    "endSeconds": 203.74,
+    "text": "perceives with how it plans and carries out tasks,"
+  },
+  {
+    "index": 71,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 6124,
+    "endFrame": 6206,
+    "startSeconds": 204.14,
+    "endSeconds": 206.86,
+    "text": "while an updated coordination system lets several robots"
+  },
+  {
+    "index": 72,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 6206,
+    "endFrame": 6260,
+    "startSeconds": 206.86,
+    "endSeconds": 208.66,
+    "text": "split up and synchronize their work."
+  },
+  {
+    "index": 73,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 6287,
+    "endFrame": 6336,
+    "startSeconds": 209.58,
+    "endSeconds": 211.2,
+    "text": "The robot is built for sorting,"
+  },
+  {
+    "index": 74,
+    "sceneId": "s4_ubtech_unveils_walker_s3_humanoi",
+    "startFrame": 6346,
+    "endFrame": 6409,
+    "startSeconds": 211.52,
+    "endSeconds": 213.62,
+    "text": "handling, loading machines and inspection."
+  },
+  {
+    "index": 75,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6541,
+    "endFrame": 6559,
+    "startSeconds": 218.04,
+    "endSeconds": 218.64,
+    "text": "In Asia."
+  },
+  {
+    "index": 76,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6595,
+    "endFrame": 6671,
+    "startSeconds": 219.84,
+    "endSeconds": 222.36,
+    "text": "A caller named Alex comes across as an affable"
+  },
+  {
+    "index": 77,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6671,
+    "endFrame": 6719,
+    "startSeconds": 222.36,
+    "endSeconds": 223.98,
+    "text": "Australian call centre employee,"
+  },
+  {
+    "index": 78,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6734,
+    "endFrame": 6818,
+    "startSeconds": 224.48,
+    "endSeconds": 227.26,
+    "text": "the Guardian reports, pausing with an occasional \"uh\""
+  },
+  {
+    "index": 79,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6818,
+    "endFrame": 6893,
+    "startSeconds": 227.26,
+    "endSeconds": 229.78,
+    "text": "and taking audible breaths as he offers a free"
+  },
+  {
+    "index": 80,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6893,
+    "endFrame": 6937,
+    "startSeconds": 229.78,
+    "endSeconds": 231.24,
+    "text": "superannuation health check."
+  },
+  {
+    "index": 81,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 6967,
+    "endFrame": 7023,
+    "startSeconds": 232.22,
+    "endSeconds": 234.1,
+    "text": "Against a backdrop of office chatter,"
+  },
+  {
+    "index": 82,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7039,
+    "endFrame": 7103,
+    "startSeconds": 234.62,
+    "endSeconds": 236.78,
+    "text": "he uses local expressions such as \"gotcha\","
+  },
+  {
+    "index": 83,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7117,
+    "endFrame": 7178,
+    "startSeconds": 237.22,
+    "endSeconds": 239.26,
+    "text": "\"fair enough\" and \"awesome\" to make the call seem"
+  },
+  {
+    "index": 84,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7178,
+    "endFrame": 7202,
+    "startSeconds": 239.26,
+    "endSeconds": 240.06,
+    "text": "unscripted."
+  },
+  {
+    "index": 85,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7220,
+    "endFrame": 7283,
+    "startSeconds": 240.66,
+    "endSeconds": 242.78,
+    "text": "The act works for parts of the conversation,"
+  },
+  {
+    "index": 86,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7301,
+    "endFrame": 7381,
+    "startSeconds": 243.38,
+    "endSeconds": 246.04,
+    "text": "until a question from the person on the line makes Alex"
+  },
+  {
+    "index": 87,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7381,
+    "endFrame": 7465,
+    "startSeconds": 246.04,
+    "endSeconds": 248.82,
+    "text": "repeat a sentence, with identical inflections,"
+  },
+  {
+    "index": 88,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7475,
+    "endFrame": 7526,
+    "startSeconds": 249.16,
+    "endSeconds": 250.88,
+    "text": "fillers and programmed breaths."
+  },
+  {
+    "index": 89,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7555,
+    "endFrame": 7642,
+    "startSeconds": 251.84,
+    "endSeconds": 254.74,
+    "text": "That glitch reveals what the Australian Securities and"
+  },
+  {
+    "index": 90,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7642,
+    "endFrame": 7724,
+    "startSeconds": 254.74,
+    "endSeconds": 257.48,
+    "text": "Investments Commission is urging people to hang up on:"
+  },
+  {
+    "index": 91,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7736,
+    "endFrame": 7837,
+    "startSeconds": 257.86,
+    "endSeconds": 261.22,
+    "text": "a new generation of lifelike AI cold callers designed to"
+  },
+  {
+    "index": 92,
+    "sceneId": "s5_hear_the_eerily_human_ai_bots_co",
+    "startFrame": 7837,
+    "endFrame": 7853,
+    "startSeconds": 261.22,
+    "endSeconds": 261.78,
+    "text": "sound human."
+  },
+  {
+    "index": 93,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 7921,
+    "endFrame": 7950,
+    "startSeconds": 264.02,
+    "endSeconds": 265.0,
+    "text": "Around the world."
+  },
+  {
+    "index": 94,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 7976,
+    "endFrame": 8069,
+    "startSeconds": 265.88,
+    "endSeconds": 268.96,
+    "text": "Former technology secretary Liz Kendall has warned that"
+  },
+  {
+    "index": 95,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8069,
+    "endFrame": 8134,
+    "startSeconds": 268.96,
+    "endSeconds": 271.12,
+    "text": "Andy Burnham's government could lose ground on"
+  },
+  {
+    "index": 96,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8134,
+    "endFrame": 8224,
+    "startSeconds": 271.12,
+    "endSeconds": 274.14,
+    "text": "artificial intelligence, with serious implications for"
+  },
+  {
+    "index": 97,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8224,
+    "endFrame": 8287,
+    "startSeconds": 274.14,
+    "endSeconds": 276.24,
+    "text": "jobs and safety, the Guardian reports."
+  },
+  {
+    "index": 98,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8313,
+    "endFrame": 8393,
+    "startSeconds": 277.1,
+    "endSeconds": 279.78,
+    "text": "Kendall previously ran the Department for Science,"
+  },
+  {
+    "index": 99,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8406,
+    "endFrame": 8485,
+    "startSeconds": 280.2,
+    "endSeconds": 282.82,
+    "text": "Innovation and Technology, which was scrapped when"
+  },
+  {
+    "index": 100,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8485,
+    "endFrame": 8537,
+    "startSeconds": 282.82,
+    "endSeconds": 284.58,
+    "text": "Burnham took over from Keir Starmer."
+  },
+  {
+    "index": 101,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8563,
+    "endFrame": 8649,
+    "startSeconds": 285.44,
+    "endSeconds": 288.3,
+    "text": "She wants an AI minister appointed in every government"
+  },
+  {
+    "index": 102,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8649,
+    "endFrame": 8662,
+    "startSeconds": 288.3,
+    "endSeconds": 288.74,
+    "text": "department."
+  },
+  {
+    "index": 103,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8689,
+    "endFrame": 8779,
+    "startSeconds": 289.62,
+    "endSeconds": 292.62,
+    "text": "Kendall also criticised what she sees as too little"
+  },
+  {
+    "index": 104,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8779,
+    "endFrame": 8832,
+    "startSeconds": 292.62,
+    "endSeconds": 294.4,
+    "text": "investment in British AI start-ups,"
+  },
+  {
+    "index": 105,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8848,
+    "endFrame": 8913,
+    "startSeconds": 294.92,
+    "endSeconds": 297.1,
+    "text": "contrasting it with the billions directed to sectors"
+  },
+  {
+    "index": 106,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8913,
+    "endFrame": 8945,
+    "startSeconds": 297.1,
+    "endSeconds": 298.16,
+    "text": "such as shipbuilding."
+  },
+  {
+    "index": 107,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 8975,
+    "endFrame": 9064,
+    "startSeconds": 299.18,
+    "endSeconds": 302.12,
+    "text": "She urged ministers to think harder about how AI could"
+  },
+  {
+    "index": 108,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 9064,
+    "endFrame": 9153,
+    "startSeconds": 302.12,
+    "endSeconds": 305.1,
+    "text": "affect youth unemployment, an issue she said got only"
+  },
+  {
+    "index": 109,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 9153,
+    "endFrame": 9227,
+    "startSeconds": 305.1,
+    "endSeconds": 307.58,
+    "text": "limited attention in Alan Milburn's review of young"
+  },
+  {
+    "index": 110,
+    "sceneId": "s6_burnham_must_change_ai_strategy",
+    "startFrame": 9227,
+    "endFrame": 9302,
+    "startSeconds": 307.58,
+    "endSeconds": 310.08,
+    "text": "people outside work, education or training."
+  },
+  {
+    "index": 111,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9371,
+    "endFrame": 9398,
+    "startSeconds": 312.36,
+    "endSeconds": 313.28,
+    "text": "In other news."
+  },
+  {
+    "index": 112,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9424,
+    "endFrame": 9479,
+    "startSeconds": 314.14,
+    "endSeconds": 315.98,
+    "text": "Actors including Cate Blanchett,"
+  },
+  {
+    "index": 113,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9488,
+    "endFrame": 9560,
+    "startSeconds": 316.28,
+    "endSeconds": 318.68,
+    "text": "Kate Winslet and Ian McKellen are pressing the"
+  },
+  {
+    "index": 114,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9560,
+    "endFrame": 9644,
+    "startSeconds": 318.68,
+    "endSeconds": 321.48,
+    "text": "government to create so-called personality rights to"
+  },
+  {
+    "index": 115,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9644,
+    "endFrame": 9705,
+    "startSeconds": 321.48,
+    "endSeconds": 323.5,
+    "text": "curb unauthorised AI deepfakes,"
+  },
+  {
+    "index": 116,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9719,
+    "endFrame": 9742,
+    "startSeconds": 323.98,
+    "endSeconds": 324.72,
+    "text": "the Guardian reports."
+  },
+  {
+    "index": 117,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9780,
+    "endFrame": 9827,
+    "startSeconds": 326.0,
+    "endSeconds": 327.56,
+    "text": "The campaign is led by Equity,"
+  },
+  {
+    "index": 118,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9842,
+    "endFrame": 9883,
+    "startSeconds": 328.06,
+    "endSeconds": 329.42,
+    "text": "the union representing performers,"
+  },
+  {
+    "index": 119,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9902,
+    "endFrame": 9970,
+    "startSeconds": 330.06,
+    "endSeconds": 332.34,
+    "text": "which wants a type of copyright protection covering"
+  },
+  {
+    "index": 120,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 9970,
+    "endFrame": 10028,
+    "startSeconds": 332.34,
+    "endSeconds": 334.28,
+    "text": "someone's voice, physical appearance,"
+  },
+  {
+    "index": 121,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10046,
+    "endFrame": 10085,
+    "startSeconds": 334.86,
+    "endSeconds": 336.16,
+    "text": "movements and mannerisms."
+  },
+  {
+    "index": 122,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10108,
+    "endFrame": 10194,
+    "startSeconds": 336.94,
+    "endSeconds": 339.8,
+    "text": "More than two dozen people have signed an open letter"
+  },
+  {
+    "index": 123,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10194,
+    "endFrame": 10264,
+    "startSeconds": 339.8,
+    "endSeconds": 342.12,
+    "text": "from the union, among them Kenneth Branagh,"
+  },
+  {
+    "index": 124,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10264,
+    "endFrame": 10319,
+    "startSeconds": 342.12,
+    "endSeconds": 343.96,
+    "text": "Judi Dench and Adrian Lester."
+  },
+  {
+    "index": 125,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10353,
+    "endFrame": 10397,
+    "startSeconds": 345.1,
+    "endSeconds": 346.58,
+    "text": "The letter argues that everyone,"
+  },
+  {
+    "index": 126,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10408,
+    "endFrame": 10483,
+    "startSeconds": 346.94,
+    "endSeconds": 349.42,
+    "text": "whether a performer, a politician or an ordinary"
+  },
+  {
+    "index": 127,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10483,
+    "endFrame": 10577,
+    "startSeconds": 349.42,
+    "endSeconds": 352.58,
+    "text": "citizen, should be able to control how their likeness is"
+  },
+  {
+    "index": 128,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10577,
+    "endFrame": 10661,
+    "startSeconds": 352.58,
+    "endSeconds": 355.38,
+    "text": "used, and it calls on ministers to stop what it"
+  },
+  {
+    "index": 129,
+    "sceneId": "s7_blanchett_winslet_and_mckellen_c",
+    "startFrame": 10661,
+    "endFrame": 10724,
+    "startSeconds": 355.38,
+    "endSeconds": 357.46,
+    "text": "describes as abusive digital replicas."
+  },
+  {
+    "index": 130,
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 10853,
+    "endFrame": 10893,
+    "startSeconds": 361.76,
+    "endSeconds": 363.1,
+    "text": "Turning to the United States."
+  },
+  {
+    "index": 131,
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 10930,
+    "endFrame": 11002,
+    "startSeconds": 364.32,
+    "endSeconds": 366.72,
+    "text": "A man in his late twenties who manages a hedge fund"
+  },
+  {
     "index": 132,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11408,
-    "endFrame": 11491,
-    "startSeconds": 380.25,
-    "endSeconds": 383.03,
-    "text": "The United States-China Economic and Security Review"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11002,
+    "endFrame": 11079,
+    "startSeconds": 366.72,
+    "endSeconds": 369.3,
+    "text": "secretly recorded his dates so he could ask an AI"
   },
   {
     "index": 133,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11491,
-    "endFrame": 11567,
-    "startSeconds": 383.03,
-    "endSeconds": 385.57,
-    "text": "Commission reported in its annual assessment that"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11079,
+    "endFrame": 11120,
+    "startSeconds": 369.3,
+    "endSeconds": 370.68,
+    "text": "chatbot to critique them,"
   },
   {
     "index": 134,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11567,
-    "endFrame": 11652,
-    "startSeconds": 385.57,
-    "endSeconds": 388.41,
-    "text": "Chinese entities continue active efforts to acquire"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11131,
+    "endFrame": 11214,
+    "startSeconds": 371.02,
+    "endSeconds": 373.8,
+    "text": "TechCrunch reports, citing a New York Times profile."
   },
   {
     "index": 135,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11652,
-    "endFrame": 11749,
-    "startSeconds": 388.41,
-    "endSeconds": 391.63,
-    "text": "advanced Nvidia accelerators for military artificial"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11243,
+    "endFrame": 11329,
+    "startSeconds": 374.78,
+    "endSeconds": 377.64,
+    "text": "The man, identified only by his middle name,"
   },
   {
     "index": 136,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11749,
-    "endFrame": 11798,
-    "startSeconds": 391.63,
-    "endSeconds": 393.25,
-    "text": "intelligence workloads."
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11339,
+    "endFrame": 11436,
+    "startSeconds": 377.96,
+    "endSeconds": 381.2,
+    "text": "Kyle, first used AI to polish his photos on Hinge,"
   },
   {
     "index": 137,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11823,
-    "endFrame": 11906,
-    "startSeconds": 394.09,
-    "endSeconds": 396.87,
-    "text": "The review highlighted remote access via third-party"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11450,
+    "endFrame": 11498,
+    "startSeconds": 381.68,
+    "endSeconds": 383.28,
+    "text": "which he said earned him plenty of matches."
   },
   {
     "index": 138,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 11906,
-    "endFrame": 12007,
-    "startSeconds": 396.87,
-    "endSeconds": 400.23,
-    "text": "data centers in Southeast Asia alongside export control"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11534,
+    "endFrame": 11609,
+    "startSeconds": 384.46,
+    "endSeconds": 386.96,
+    "text": "But he kept being ghosted after one or two dates."
   },
   {
     "index": 139,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 12007,
-    "endFrame": 12099,
-    "startSeconds": 400.23,
-    "endSeconds": 403.29,
-    "text": "enforcement challenges, while emphasizing that key"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11643,
+    "endFrame": 11714,
+    "startSeconds": 388.1,
+    "endSeconds": 390.46,
+    "text": "Ahead of dates he was especially looking forward to,"
   },
   {
     "index": 140,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 12099,
-    "endFrame": 12186,
-    "startSeconds": 403.29,
-    "endSeconds": 406.19,
-    "text": "domestic fabrication and specialized software gaps"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11723,
+    "endFrame": 11791,
+    "startSeconds": 390.76,
+    "endSeconds": 393.02,
+    "text": "he would lay his phone screen-down on the table and"
   },
   {
     "index": 141,
-    "sceneId": "s9_us_commission_warns_of_pla_deman",
-    "startFrame": 12186,
-    "endFrame": 12213,
-    "startSeconds": 406.19,
-    "endSeconds": 407.09,
-    "text": "remain unresolved."
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11791,
+    "endFrame": 11860,
+    "startSeconds": 393.02,
+    "endSeconds": 395.32,
+    "text": "quietly capture the conversation with Granola,"
   },
   {
     "index": 142,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12349,
-    "endFrame": 12375,
-    "startSeconds": 411.62,
-    "endSeconds": 412.5,
-    "text": "Turning to India."
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11871,
+    "endFrame": 11912,
+    "startSeconds": 395.7,
+    "endSeconds": 397.06,
+    "text": "an AI transcription app."
   },
   {
     "index": 143,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12404,
-    "endFrame": 12476,
-    "startSeconds": 413.48,
-    "endSeconds": 415.88,
-    "text": "Siemens has officially launched its Eigen Engineering"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 11941,
+    "endFrame": 12027,
+    "startSeconds": 398.02,
+    "endSeconds": 400.9,
+    "text": "He then fed the transcript to Anthropic's chatbot Claude"
   },
   {
     "index": 144,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12476,
-    "endFrame": 12570,
-    "startSeconds": 415.88,
-    "endSeconds": 419.0,
-    "text": "Agent in India following successful industrial pilots"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 12027,
+    "endFrame": 12099,
+    "startSeconds": 400.9,
+    "endSeconds": 403.3,
+    "text": "and requested what he called a post-date intelligence"
   },
   {
     "index": 145,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12570,
-    "endFrame": 12652,
-    "startSeconds": 419.0,
-    "endSeconds": 421.74,
-    "text": "across sixteen domestic manufacturing clients."
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 12099,
+    "endFrame": 12112,
+    "startSeconds": 403.3,
+    "endSeconds": 403.74,
+    "text": "report."
   },
   {
     "index": 146,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12679,
-    "endFrame": 12766,
-    "startSeconds": 422.62,
-    "endSeconds": 425.52,
-    "text": "The specialized agent operates within Siemens' Totally"
+    "sceneId": "s8_whatever_you_do_with_ai_don_t_us",
+    "startFrame": 12141,
+    "endFrame": 12192,
+    "startSeconds": 404.7,
+    "endSeconds": 406.4,
+    "text": "Some of the feedback was sensible."
   },
   {
     "index": 147,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12766,
-    "endFrame": 12850,
-    "startSeconds": 425.52,
-    "endSeconds": 428.32,
-    "text": "Integrated Automation portal to generate programmable"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12262,
+    "endFrame": 12282,
+    "startSeconds": 408.75,
+    "endSeconds": 409.39,
+    "text": "Elsewhere."
   },
   {
     "index": 148,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12850,
-    "endFrame": 12923,
-    "startSeconds": 428.32,
-    "endSeconds": 430.76,
-    "text": "logic controller code and human-machine interface"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12308,
+    "endFrame": 12402,
+    "startSeconds": 410.27,
+    "endSeconds": 413.41,
+    "text": "David Ha, co-founder and chief executive of the"
   },
   {
     "index": 149,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12923,
-    "endFrame": 12964,
-    "startSeconds": 430.76,
-    "endSeconds": 432.12,
-    "text": "designs autonomously."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12402,
+    "endFrame": 12474,
+    "startSeconds": 413.41,
+    "endSeconds": 415.81,
+    "text": "Nvidia-backed Japanese startup Sakana AI,"
   },
   {
     "index": 150,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 12989,
-    "endFrame": 13079,
-    "startSeconds": 432.98,
-    "endSeconds": 435.96,
-    "text": "Pilot deployments demonstrated a fifty percent reduction"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12494,
+    "endFrame": 12584,
+    "startSeconds": 416.47,
+    "endSeconds": 419.47,
+    "text": "says building advanced AI may no longer need to be so"
   },
   {
     "index": 151,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 13079,
-    "endFrame": 13128,
-    "startSeconds": 435.96,
-    "endSeconds": 437.6,
-    "text": "in repetitive engineering cycles,"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12584,
+    "endFrame": 12639,
+    "startSeconds": 419.47,
+    "endSeconds": 421.31,
+    "text": "costly, CNBC reports."
   },
   {
     "index": 152,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 13128,
-    "endFrame": 13242,
-    "startSeconds": 437.6,
-    "endSeconds": 441.4,
-    "text": "signaling accelerating adoption of autonomous AI agents"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12668,
+    "endFrame": 12765,
+    "startSeconds": 422.27,
+    "endSeconds": 425.49,
+    "text": "Speaking on CNBC's Squawk Box Asia on Monday,"
   },
   {
     "index": 153,
-    "sceneId": "s10_siemens_deploys_eigen_industrial",
-    "startFrame": 13242,
-    "endFrame": 13309,
-    "startSeconds": 441.4,
-    "endSeconds": 443.62,
-    "text": "across India's heavy manufacturing sector."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12778,
+    "endFrame": 12868,
+    "startSeconds": 425.93,
+    "endSeconds": 428.95,
+    "text": "Ha argued that foundation models lose their value very"
   },
   {
     "index": 154,
-    "sceneId": "recap",
-    "startFrame": 13378,
-    "endFrame": 13435,
-    "startSeconds": 445.92,
-    "endSeconds": 447.84,
-    "text": "To recap today's top stories."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12868,
+    "endFrame": 12960,
+    "startSeconds": 428.95,
+    "endSeconds": 431.99,
+    "text": "quickly, calling them among the fastest-depreciating"
   },
   {
     "index": 155,
-    "sceneId": "recap",
-    "startFrame": 13469,
-    "endFrame": 13566,
-    "startSeconds": 448.96,
-    "endSeconds": 452.2,
-    "text": "Microsoft Agent Framework hit by a PyPI supply-chain"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 12960,
+    "endFrame": 12989,
+    "startSeconds": 431.99,
+    "endSeconds": 432.97,
+    "text": "assets in history."
   },
   {
     "index": 156,
-    "sceneId": "recap",
-    "startFrame": 13566,
-    "endFrame": 13574,
-    "startSeconds": 452.2,
-    "endSeconds": 452.48,
-    "text": "attack."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13008,
+    "endFrame": 13048,
+    "startSeconds": 433.59,
+    "endSeconds": 434.95,
+    "text": "At the same time,"
   },
   {
     "index": 157,
-    "sceneId": "recap",
-    "startFrame": 13608,
-    "endFrame": 13694,
-    "startSeconds": 453.6,
-    "endSeconds": 456.46,
-    "text": "Google launches Gemini 4 Neon frontier model."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13059,
+    "endFrame": 13162,
+    "startSeconds": 435.29,
+    "endSeconds": 438.73,
+    "text": "he said, progress in AI is making it more realistic to"
   },
   {
     "index": 158,
-    "sceneId": "recap",
-    "startFrame": 13723,
-    "endFrame": 13816,
-    "startSeconds": 457.44,
-    "endSeconds": 460.52,
-    "text": "OpenAI deploys frontier models to redesign custom"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13162,
+    "endFrame": 13239,
+    "startSeconds": 438.73,
+    "endSeconds": 441.29,
+    "text": "train such models from the ground up at lower cost,"
   },
   {
     "index": 159,
-    "sceneId": "recap",
-    "startFrame": 13816,
-    "endFrame": 13853,
-    "startSeconds": 460.52,
-    "endSeconds": 461.78,
-    "text": "semiconductor chips."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13247,
+    "endFrame": 13305,
+    "startSeconds": 441.57,
+    "endSeconds": 443.51,
+    "text": "adding that this is now becoming feasible."
   },
   {
     "index": 160,
-    "sceneId": "recap",
-    "startFrame": 13883,
-    "endFrame": 13970,
-    "startSeconds": 462.76,
-    "endSeconds": 465.68,
-    "text": "Tencent releases downloadable weights for Hy4 Flash"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13340,
+    "endFrame": 13425,
+    "startSeconds": 444.67,
+    "endSeconds": 447.51,
+    "text": "His remarks come as technology companies pour billions"
   },
   {
     "index": 161,
-    "sceneId": "recap",
-    "startFrame": 13970,
-    "endFrame": 13982,
-    "startSeconds": 465.68,
-    "endSeconds": 466.06,
-    "text": "model."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13425,
+    "endFrame": 13486,
+    "startSeconds": 447.51,
+    "endSeconds": 449.55,
+    "text": "of dollars into artificial intelligence,"
   },
   {
     "index": 162,
-    "sceneId": "recap",
-    "startFrame": 14017,
-    "endFrame": 14126,
-    "startSeconds": 467.24,
-    "endSeconds": 470.86,
-    "text": "South Korea proposes 4.6 trillion won sovereign AI"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13502,
+    "endFrame": 13582,
+    "startSeconds": 450.07,
+    "endSeconds": 452.75,
+    "text": "and as investors grow increasingly worried about the"
   },
   {
     "index": 163,
-    "sceneId": "recap",
-    "startFrame": 14126,
-    "endFrame": 14144,
-    "startSeconds": 470.86,
-    "endSeconds": 471.48,
-    "text": "initiative."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13582,
+    "endFrame": 13651,
+    "startSeconds": 452.75,
+    "endSeconds": 455.03,
+    "text": "size of that spending and whether it will deliver"
   },
   {
     "index": 164,
-    "sceneId": "recap",
-    "startFrame": 14168,
-    "endFrame": 14268,
-    "startSeconds": 472.28,
-    "endSeconds": 475.6,
-    "text": "Sarvam defends Token Factory amid debate over Indian"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13651,
+    "endFrame": 13678,
+    "startSeconds": 455.03,
+    "endSeconds": 455.95,
+    "text": "adequate returns."
   },
   {
     "index": 165,
-    "sceneId": "recap",
-    "startFrame": 14268,
-    "endFrame": 14292,
-    "startSeconds": 475.6,
-    "endSeconds": 476.4,
-    "text": "sovereign AI."
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13713,
+    "endFrame": 13800,
+    "startSeconds": 457.11,
+    "endSeconds": 459.99,
+    "text": "Ha, who previously worked as a research scientist at"
   },
   {
     "index": 166,
-    "sceneId": "outro",
-    "startFrame": 14366,
-    "endFrame": 14444,
-    "startSeconds": 478.85,
-    "endSeconds": 481.45,
-    "text": "Those were today's critical developments across global"
+    "sceneId": "s9_nvidia_backed_sakana_ai_ceo_says",
+    "startFrame": 13800,
+    "endFrame": 13900,
+    "startSeconds": 459.99,
+    "endSeconds": 463.33,
+    "text": "Google, co-founded Sakana AI in 2023."
   },
   {
     "index": 167,
-    "sceneId": "outro",
-    "startFrame": 14444,
-    "endFrame": 14481,
-    "startSeconds": 481.45,
-    "endSeconds": 482.71,
-    "text": "artificial intelligence."
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14029,
+    "endFrame": 14052,
+    "startSeconds": 467.63,
+    "endSeconds": 468.39,
+    "text": "In China."
   },
   {
     "index": 168,
-    "sceneId": "outro",
-    "startFrame": 14514,
-    "endFrame": 14560,
-    "startSeconds": 483.79,
-    "endSeconds": 485.35,
-    "text": "From our bureaus covering World,"
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14073,
+    "endFrame": 14141,
+    "startSeconds": 469.11,
+    "endSeconds": 471.37,
+    "text": "Tencent on Monday launched Chatterfly,"
   },
   {
     "index": 169,
-    "sceneId": "outro",
-    "startFrame": 14571,
-    "endFrame": 14658,
-    "startSeconds": 485.71,
-    "endSeconds": 488.61,
-    "text": "USA, China, Asia, and India,"
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14152,
+    "endFrame": 14225,
+    "startSeconds": 471.75,
+    "endSeconds": 474.17,
+    "text": "an AI voice assistant available on Windows,"
   },
   {
     "index": 170,
-    "sceneId": "outro",
-    "startFrame": 14670,
-    "endFrame": 14748,
-    "startSeconds": 488.99,
-    "endSeconds": 491.59,
-    "text": "thank you for watching SanMitra AI News Wire."
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14239,
+    "endFrame": 14306,
+    "startSeconds": 474.63,
+    "endSeconds": 476.87,
+    "text": "macOS, Android and iOS,"
   },
   {
     "index": 171,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14320,
+    "endFrame": 14340,
+    "startSeconds": 477.35,
+    "endSeconds": 478.01,
+    "text": "TechNode reports."
+  },
+  {
+    "index": 172,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14376,
+    "endFrame": 14428,
+    "startSeconds": 479.19,
+    "endSeconds": 480.95,
+    "text": "Users can speak their thoughts loosely,"
+  },
+  {
+    "index": 173,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14448,
+    "endFrame": 14517,
+    "startSeconds": 481.59,
+    "endSeconds": 483.91,
+    "text": "add details or correct themselves partway through,"
+  },
+  {
+    "index": 174,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14529,
+    "endFrame": 14594,
+    "startSeconds": 484.29,
+    "endSeconds": 486.47,
+    "text": "and the app turns the whole recording into organized"
+  },
+  {
+    "index": 175,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14594,
+    "endFrame": 14610,
+    "startSeconds": 486.47,
+    "endSeconds": 487.01,
+    "text": "text."
+  },
+  {
+    "index": 176,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14641,
+    "endFrame": 14727,
+    "startSeconds": 488.03,
+    "endSeconds": 490.89,
+    "text": "Chatterfly pairs speech recognition with task-specific"
+  },
+  {
+    "index": 177,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14727,
+    "endFrame": 14815,
+    "startSeconds": 490.89,
+    "endSeconds": 493.83,
+    "text": "features called Skills, covering everything from meeting"
+  },
+  {
+    "index": 178,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14815,
+    "endFrame": 14876,
+    "startSeconds": 493.83,
+    "endSeconds": 495.87,
+    "text": "notes and work reports to marketing copy,"
+  },
+  {
+    "index": 179,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 14888,
+    "endFrame": 14977,
+    "startSeconds": 496.25,
+    "endSeconds": 499.23,
+    "text": "project updates, reminders and prompts for coding."
+  },
+  {
+    "index": 180,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15008,
+    "endFrame": 15049,
+    "startSeconds": 500.27,
+    "endSeconds": 501.63,
+    "text": "It can strip out filler words,"
+  },
+  {
+    "index": 181,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15060,
+    "endFrame": 15139,
+    "startSeconds": 502.01,
+    "endSeconds": 504.63,
+    "text": "restructure sentences and tailor wording to the chosen"
+  },
+  {
+    "index": 182,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15139,
+    "endFrame": 15156,
+    "startSeconds": 504.63,
+    "endSeconds": 505.21,
+    "text": "task."
+  },
+  {
+    "index": 183,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15185,
+    "endFrame": 15270,
+    "startSeconds": 506.17,
+    "endSeconds": 508.99,
+    "text": "Spoken commands can also be used to search the web,"
+  },
+  {
+    "index": 184,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15280,
+    "endFrame": 15352,
+    "startSeconds": 509.35,
+    "endSeconds": 511.75,
+    "text": "generate text or edit a highlighted passage,"
+  },
+  {
+    "index": 185,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15364,
+    "endFrame": 15403,
+    "startSeconds": 512.13,
+    "endSeconds": 513.43,
+    "text": "for example changing names,"
+  },
+  {
+    "index": 186,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15416,
+    "endFrame": 15488,
+    "startSeconds": 513.87,
+    "endSeconds": 516.27,
+    "text": "making terminology consistent or summarizing."
+  },
+  {
+    "index": 187,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15519,
+    "endFrame": 15597,
+    "startSeconds": 517.31,
+    "endSeconds": 519.91,
+    "text": "The assistant also offers Chinese-to-English translation"
+  },
+  {
+    "index": 188,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15597,
+    "endFrame": 15665,
+    "startSeconds": 519.91,
+    "endSeconds": 522.17,
+    "text": "and a personal vocabulary for names,"
+  },
+  {
+    "index": 189,
+    "sceneId": "s10_tencent_launches_chatterfly_voic",
+    "startFrame": 15679,
+    "endFrame": 15730,
+    "startSeconds": 522.63,
+    "endSeconds": 524.33,
+    "text": "places and other common terms."
+  },
+  {
+    "index": 190,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 15801,
+    "endFrame": 15835,
+    "startSeconds": 526.69,
+    "endSeconds": 527.83,
+    "text": "From the research desk."
+  },
+  {
+    "index": 191,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 15867,
+    "endFrame": 15917,
+    "startSeconds": 528.91,
+    "endSeconds": 530.57,
+    "text": "In a paper titled EponaX:"
+  },
+  {
+    "index": 192,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 15928,
+    "endFrame": 16010,
+    "startSeconds": 530.93,
+    "endSeconds": 533.67,
+    "text": "Recipes for Training and Deploying World-Action Models"
+  },
+  {
+    "index": 193,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16010,
+    "endFrame": 16037,
+    "startSeconds": 533.67,
+    "endSeconds": 534.57,
+    "text": "in the Real World,"
+  },
+  {
+    "index": 194,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16054,
+    "endFrame": 16124,
+    "startSeconds": 535.15,
+    "endSeconds": 537.45,
+    "text": "the researchers take on a challenge in self-driving"
+  },
+  {
+    "index": 195,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16124,
+    "endFrame": 16135,
+    "startSeconds": 537.45,
+    "endSeconds": 537.83,
+    "text": "cars."
+  },
+  {
+    "index": 196,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16161,
+    "endFrame": 16248,
+    "startSeconds": 538.71,
+    "endSeconds": 541.59,
+    "text": "World-action models aim to turn a system's predictions"
+  },
+  {
+    "index": 197,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16248,
+    "endFrame": 16324,
+    "startSeconds": 541.59,
+    "endSeconds": 544.13,
+    "text": "about its surroundings straight into driving decisions,"
+  },
+  {
+    "index": 198,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16345,
+    "endFrame": 16424,
+    "startSeconds": 544.83,
+    "endSeconds": 547.45,
+    "text": "but running them on real vehicles means handling feeds"
+  },
+  {
+    "index": 199,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16424,
+    "endFrame": 16509,
+    "startSeconds": 547.45,
+    "endSeconds": 550.31,
+    "text": "from several cameras and long-term motion within the"
+  },
+  {
+    "index": 200,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16509,
+    "endFrame": 16574,
+    "startSeconds": 550.31,
+    "endSeconds": 552.45,
+    "text": "car's limited onboard computing power."
+  },
+  {
+    "index": 201,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16598,
+    "endFrame": 16664,
+    "startSeconds": 553.25,
+    "endSeconds": 555.45,
+    "text": "The researchers' system, EponaX,"
+  },
+  {
+    "index": 202,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16674,
+    "endFrame": 16752,
+    "startSeconds": 555.79,
+    "endSeconds": 558.39,
+    "text": "keeps fine visual detail while squeezing calibrated"
+  },
+  {
+    "index": 203,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16752,
+    "endFrame": 16851,
+    "startSeconds": 558.39,
+    "endSeconds": 561.71,
+    "text": "surround-camera views into one compact representation,"
+  },
+  {
+    "index": 204,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16864,
+    "endFrame": 16938,
+    "startSeconds": 562.15,
+    "endSeconds": 564.61,
+    "text": "combined with structured navigation information."
+  },
+  {
+    "index": 205,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 16962,
+    "endFrame": 17042,
+    "startSeconds": 565.39,
+    "endSeconds": 568.07,
+    "text": "During training it learns to predict how scenes will"
+  },
+  {
+    "index": 206,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 17042,
+    "endFrame": 17086,
+    "startSeconds": 568.07,
+    "endSeconds": 569.53,
+    "text": "look, their shape and their meaning,"
+  },
+  {
+    "index": 207,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 17101,
+    "endFrame": 17175,
+    "startSeconds": 570.03,
+    "endSeconds": 572.51,
+    "text": "but on the road it keeps only the part that plans the"
+  },
+  {
+    "index": 208,
+    "sceneId": "s11_eponax_recipes_for_training_and",
+    "startFrame": 17175,
+    "endFrame": 17198,
+    "startSeconds": 572.51,
+    "endSeconds": 573.25,
+    "text": "vehicle's path."
+  },
+  {
+    "index": 209,
+    "sceneId": "recap",
+    "startFrame": 17265,
+    "endFrame": 17323,
+    "startSeconds": 575.51,
+    "endSeconds": 577.43,
+    "text": "To recap today's top stories."
+  },
+  {
+    "index": 210,
+    "sceneId": "recap",
+    "startFrame": 17355,
+    "endFrame": 17444,
+    "startSeconds": 578.51,
+    "endSeconds": 581.47,
+    "text": "AI chipmaker Imvision Innovation raises over RMB 1"
+  },
+  {
+    "index": 211,
+    "sceneId": "recap",
+    "startFrame": 17444,
+    "endFrame": 17493,
+    "startSeconds": 581.47,
+    "endSeconds": 583.09,
+    "text": "billion in Series C."
+  },
+  {
+    "index": 212,
+    "sceneId": "recap",
+    "startFrame": 17502,
+    "endFrame": 17574,
+    "startSeconds": 583.41,
+    "endSeconds": 585.81,
+    "text": "Amazon unveils AI-powered word processor,"
+  },
+  {
+    "index": 213,
+    "sceneId": "recap",
+    "startFrame": 17590,
+    "endFrame": 17644,
+    "startSeconds": 586.33,
+    "endSeconds": 588.15,
+    "text": "spreadsheet apps to challenge Microsoft."
+  },
+  {
+    "index": 214,
+    "sceneId": "recap",
+    "startFrame": 17680,
+    "endFrame": 17760,
+    "startSeconds": 589.35,
+    "endSeconds": 592.01,
+    "text": "Elon Musk Weighs In on AI Cryptography Breakthrough"
+  },
+  {
+    "index": 215,
+    "sceneId": "recap",
+    "startFrame": 17760,
+    "endFrame": 17857,
+    "startSeconds": 592.01,
+    "endSeconds": 595.23,
+    "text": "Rumours as 21 Cryptographers Form Review Group."
+  },
+  {
+    "index": 216,
+    "sceneId": "recap",
+    "startFrame": 17880,
+    "endFrame": 17982,
+    "startSeconds": 596.01,
+    "endSeconds": 599.39,
+    "text": "UBTech unveils Walker S3 humanoid with eight-hour"
+  },
+  {
+    "index": 217,
+    "sceneId": "recap",
+    "startFrame": 17982,
+    "endFrame": 18005,
+    "startSeconds": 599.39,
+    "endSeconds": 600.17,
+    "text": "battery life."
+  },
+  {
+    "index": 218,
+    "sceneId": "recap",
+    "startFrame": 18018,
+    "endFrame": 18121,
+    "startSeconds": 600.61,
+    "endSeconds": 604.03,
+    "text": "Hear the eerily human AI bots cold calling Australians"
+  },
+  {
+    "index": 219,
+    "sceneId": "recap",
+    "startFrame": 18121,
+    "endFrame": 18154,
+    "startSeconds": 604.03,
+    "endSeconds": 605.13,
+    "text": "about their super."
+  },
+  {
+    "index": 220,
+    "sceneId": "recap",
+    "startFrame": 18154,
+    "endFrame": 18268,
+    "startSeconds": 605.13,
+    "endSeconds": 608.93,
+    "text": "Burnham must change AI strategy to protect British"
+  },
+  {
+    "index": 221,
+    "sceneId": "recap",
+    "startFrame": 18268,
+    "endFrame": 18321,
+    "startSeconds": 608.93,
+    "endSeconds": 610.71,
+    "text": "people and jobs, says Kendall."
+  },
+  {
+    "index": 222,
     "sceneId": "outro",
-    "startFrame": 14784,
-    "endFrame": 14871,
-    "startSeconds": 492.81,
-    "endSeconds": 495.71,
+    "startFrame": 18392,
+    "endFrame": 18470,
+    "startSeconds": 613.07,
+    "endSeconds": 615.67,
+    "text": "Those were today's critical developments across global"
+  },
+  {
+    "index": 223,
+    "sceneId": "outro",
+    "startFrame": 18470,
+    "endFrame": 18508,
+    "startSeconds": 615.67,
+    "endSeconds": 616.93,
+    "text": "artificial intelligence."
+  },
+  {
+    "index": 224,
+    "sceneId": "outro",
+    "startFrame": 18540,
+    "endFrame": 18587,
+    "startSeconds": 618.01,
+    "endSeconds": 619.57,
+    "text": "From our bureaus covering World,"
+  },
+  {
+    "index": 225,
+    "sceneId": "outro",
+    "startFrame": 18598,
+    "endFrame": 18685,
+    "startSeconds": 619.93,
+    "endSeconds": 622.83,
+    "text": "USA, China, Asia, and India,"
+  },
+  {
+    "index": 226,
+    "sceneId": "outro",
+    "startFrame": 18697,
+    "endFrame": 18774,
+    "startSeconds": 623.23,
+    "endSeconds": 625.81,
+    "text": "thank you for watching SanMitra AI News Wire."
+  },
+  {
+    "index": 227,
+    "sceneId": "outro",
+    "startFrame": 18811,
+    "endFrame": 18898,
+    "startSeconds": 627.03,
+    "endSeconds": 629.93,
     "text": "Subscribe now for daily institutional AI intelligence."
   }
 ]

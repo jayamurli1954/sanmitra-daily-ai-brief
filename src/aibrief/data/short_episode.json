@@ -1,185 +1,192 @@
 {
-  "date": "2026-11-17",
-  "dateLabel": "17 NOVEMBER 2026",
+  "date": "2026-11-30",
+  "dateLabel": "30 NOVEMBER 2026",
   "kicker": "BREAKING",
-  "headline": "US government confirms investigation into tech firm Megaspeed",
+  "headline": "AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C",
   "subhead": "",
-  "source": "Source: BBC",
-  "audioFile": "audio/aibrief/short_2026-11-17_lead.mp3",
-  "voiceFrames": 1418,
+  "source": "Source: TechNode",
+  "audioFile": "audio/aibrief/short_2026-11-30_lead.mp3",
+  "voiceFrames": 1510,
   "endCardFrames": 75,
   "images": [
     {
-      "src": "aibrief/assets/editorial/2026-11-17/s1_cut1.jpg",
-      "label": "KEYNOTE STAGE • JENSEN HUANG NVIDIA"
-    },
-    {
-      "src": "aibrief/assets/editorial/2026-11-17/s1_cut2.jpg",
-      "label": "SEMICONDUCTOR FAB • ADVANCED FOUNDRY"
-    },
-    {
-      "src": "aibrief/assets/editorial/2026-11-17/s1_cut3.jpg",
-      "label": "HYPERSCALE AI CLUSTER • SERVER INFRASTRUCTURE"
+      "src": "aibrief/assets/editorial/2026-11-30/s1_cut1.jpg",
+      "label": "RMB • OFFICIAL LOGO"
     }
   ],
   "cues": [
     {
-      "text": "American authorities have",
+      "text": "Imvision Innovation, a",
       "start": 0,
-      "end": 40
+      "end": 46
     },
     {
-      "text": "confirmed an investigation",
-      "start": 40,
-      "end": 77
+      "text": "Chinese developer of AI",
+      "start": 46,
+      "end": 85
     },
     {
-      "text": "into Singapore-based",
-      "start": 77,
-      "end": 115
+      "text": "chips, has closed a Series",
+      "start": 85,
+      "end": 137
     },
     {
-      "text": "computing firm Megaspeed,",
-      "start": 115,
-      "end": 159
+      "text": "C funding round of more",
+      "start": 137,
+      "end": 181
     },
     {
-      "text": "which they suspect of",
-      "start": 171,
-      "end": 200
+      "text": "than RMB 1 billion,",
+      "start": 181,
+      "end": 202
     },
     {
-      "text": "breaching US export",
-      "start": 200,
-      "end": 236
-    },
-    {
-      "text": "controls by helping move",
+      "text": "TechNode reports, lifting",
       "start": 236,
-      "end": 277
+      "end": 284
     },
     {
-      "text": "Nvidia chips to China,",
-      "start": 277,
-      "end": 315
+      "text": "its fundraising over the",
+      "start": 284,
+      "end": 319
     },
     {
-      "text": "the BBC reports.",
-      "start": 329,
-      "end": 356
+      "text": "last six months above RMB",
+      "start": 319,
+      "end": 354
     },
     {
-      "text": "The Department of Justice",
-      "start": 395,
-      "end": 429
+      "text": "2 billion.",
+      "start": 354,
+      "end": 370
     },
     {
-      "text": "and the Department of",
-      "start": 429,
-      "end": 460
+      "text": "Chengtong's reform",
+      "start": 370,
+      "end": 443
     },
     {
-      "text": "Commerce said in a joint",
-      "start": 460,
-      "end": 492
+      "text": "investment fund led the",
+      "start": 443,
+      "end": 490
     },
     {
-      "text": "statement that the inquiry",
-      "start": 492,
-      "end": 528
+      "text": "round, joined by new",
+      "start": 490,
+      "end": 532
     },
     {
-      "text": "began in 2024.",
-      "start": 528,
-      "end": 571
+      "text": "investors and further",
+      "start": 532,
+      "end": 567
     },
     {
-      "text": "The confirmation follows",
-      "start": 608,
-      "end": 646
+      "text": "support from existing",
+      "start": 567,
+      "end": 596
     },
     {
-      "text": "questions over whether",
-      "start": 646,
-      "end": 683
+      "text": "shareholders.",
+      "start": 596,
+      "end": 616
     },
     {
-      "text": "advanced AI chips reached",
-      "start": 683,
-      "end": 729
+      "text": "The Wuxi-based company was",
+      "start": 640,
+      "end": 697
     },
     {
-      "text": "China in spite of American",
-      "start": 729,
-      "end": 773
+      "text": "founded in October 2024",
+      "start": 697,
+      "end": 744
     },
     {
-      "text": "restrictions.",
-      "start": 773,
-      "end": 788
+      "text": "and makes chips and",
+      "start": 744,
+      "end": 787
     },
     {
-      "text": "Those concerns grew in",
-      "start": 819,
-      "end": 870
+      "text": "software that let AI",
+      "start": 787,
+      "end": 821
     },
     {
-      "text": "recent weeks after Nvidia",
-      "start": 870,
-      "end": 911
+      "text": "models run directly on",
+      "start": 821,
+      "end": 865
     },
     {
-      "text": "founder Jensen Huang",
-      "start": 911,
-      "end": 948
+      "text": "devices.",
+      "start": 865,
+      "end": 874
     },
     {
-      "text": "disclosed an extramarital",
-      "start": 948,
-      "end": 995
+      "text": "Its product lines include",
+      "start": 913,
+      "end": 949
     },
     {
-      "text": "affair, reportedly with",
-      "start": 995,
-      "end": 1042
+      "text": "the A series,",
+      "start": 949,
+      "end": 974
     },
     {
-      "text": "former Megaspeed executive",
-      "start": 1042,
-      "end": 1083
+      "text": "aimed at AI vision;",
+      "start": 985,
+      "end": 1013
     },
     {
-      "text": "Alice Huang.",
-      "start": 1083,
-      "end": 1122
+      "text": "the AG series,",
+      "start": 1028,
+      "end": 1054
     },
     {
-      "text": "US officials suspect her",
-      "start": 1122,
-      "end": 1182
+      "text": "for low-power wearables;",
+      "start": 1068,
+      "end": 1100
     },
     {
-      "text": "of spying for Beijing,",
-      "start": 1182,
-      "end": 1210
+      "text": "and the M series,",
+      "start": 1115,
+      "end": 1135
     },
     {
-      "text": "a claim China rejects.",
-      "start": 1229,
-      "end": 1259
+      "text": "built for inference on",
+      "start": 1150,
+      "end": 1181
+    },
+    {
+      "text": "large models.",
+      "start": 1181,
+      "end": 1201
+    },
+    {
+      "text": "It is targeting",
+      "start": 1235,
+      "end": 1252
+    },
+    {
+      "text": "smartphones, cameras,",
+      "start": 1252,
+      "end": 1294
+    },
+    {
+      "text": "smart glasses and robots.",
+      "start": 1316,
+      "end": 1349
     },
     {
       "text": "Watch the full episode on",
-      "start": 1294,
-      "end": 1339
+      "start": 1379,
+      "end": 1431
     },
     {
       "text": "SanMitra AI News Wire.",
-      "start": 1339,
-      "end": 1385
+      "start": 1431,
+      "end": 1478
     }
   ],
   "ctaTitle": "Full episode on YouTube",
   "ctaLine": "SanMitra AI News Wire",
-  "ctaSub": "All 10 of today's AI stories"
+  "ctaSub": "All 11 of today's AI stories"
 }

@@ -1,0 +1,391 @@
+{
+  "weekly": true,
+  "date": "2026-11-22",
+  "formattedDate": "22 November 2026",
+  "title": "This Week in AI | OpenAI uses its models to improve | Lagarde says EU funds should take | The seven Anthropic founders who | Weekly Round-up 22 November 2026",
+  "intro": {
+    "durationSeconds": 20,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "This week in AI, the stories you may have missed: OpenAI uses its models to improve semiconductor chip design. From the SanMitra Newsroom, this is the Weekly AI Round-up for the week ending 22 November 2026: important developments that did not make our daily briefs.",
+    "headlines": [
+      "OpenAI uses its models to improve semiconductor chip design",
+      "Lagarde says EU funds should take first losses on chip plants, data centers",
+      "The seven Anthropic founders who are about to become multi-billionaires",
+      "Korea and Japan sign a privacy pact covering data transfers and AI",
+      "Soket AI launches EKA-1 foundation model with 4 million dollar backing",
+      "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk",
+      "Visa expands its Agentic Ready programme across Asia-Pacific",
+      "Bengaluru Tech Summit concludes with AI skilling and global partnerships",
+      "Apple releases FastFrames, an interactive-latency video-generation model",
+      "Fractal in talks with up to 25 AI startups for acquisitions, CEO says"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_openai_uses_its_models_to_improv",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "OpenAI uses its models to improve semiconductor chip design",
+      "subheadline": "Source: OpenAI",
+      "importanceScore": 99,
+      "durationSeconds": 39,
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "researchDesk": "",
+      "script": "Our lead story today. OpenAI has described how its models have helped engineers improve its Jalapeño custom inference chip and work on third-party hardware. One reported multiplier redesign reduced cell area by approximately 15% while reducing latency from two clock cycles to one. OpenAI says further design improvements have been silicon-proven. The company is also working with Synopsys to integrate frontier AI models with electronic design automation tools. Why it matters: AI is beginning to assist in designing the very hardware required to run advanced AI. This could accelerate chip engineering and improve computing efficiency.",
+      "whyThisMatters": "OpenAI has described how its models have helped engineers improve its Jalapeño custom inference chip and work on third-party hardware.",
+      "sourceType": "company",
+      "keyPoints": [
+        "OpenAI uses its models to improve semiconductor chip design",
+        "OpenAI"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "WORLD • SPECIAL REPORT",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_lagarde_says_eu_funds_should_tak",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Lagarde says EU funds should take first losses on chip plants, data centers",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 59,
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/11/20/lagarde-eu-data-center-funding.html",
+      "researchDesk": "",
+      "script": "Turning to the United States. European Central Bank President Christine Lagarde said on Friday that public money from the European Union should absorb the first losses on large chip-plant and data-center projects, as a way to draw in private investment, CNBC reports. Speaking at the Frankfurt European Banking Congress, in her last address there before leaving the ECB in February, Lagarde said that where a challenge needs a European answer, the institutions able to deliver it should be reinforced. In technology, she argued, projects requiring European scale call for public-private partnerships at the European level, with public funds, including the EU budget, \"taking the first losses and drawing in private capital.\" Lagarde has warned before that Europe lacks the data center capacity to meet its own needs, and that current plans for up to seven gigafactories across the European Union fall short.",
+      "whyThisMatters": "European Central Bank President Christine Lagarde said on Friday that public money from the European Union should absorb the first losses on large chip-plant and data-center projects, as a way to draw in private investme",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Lagarde says EU funds should take first losses on chip plants, data centers",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "USA • SPECIAL REPORT",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_the_seven_anthropic_founders_who",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "The seven Anthropic founders who are about to become multi-billionaires",
+      "subheadline": "Source: BBC",
+      "importanceScore": 95,
+      "durationSeconds": 58,
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7159vlr85o?at_medium=RSS&at_campaign=rss",
+      "researchDesk": "",
+      "script": "Around the world. Seven people who walked away from OpenAI in 2021 to found Anthropic are hours from becoming multi-billionaires, at least on paper, the BBC reports. The company, which makes the AI platform Claude, has grown in only five years from an obscure start-up into a technology heavyweight valued at more than a trillion dollars. Anthropic is now listing on the US stock market, with its shares priced in a range of 70 dollars to 78. dollars Should the offering land at the top of that band, each founder's stake would be worth no less than 18.5 billion dollars . All seven are in their thirties or forties. Among them is Dario Amodei, who in 2020 was employed at OpenAI. That firm went on to introduce generative artificial intelligence to the general public with the launch of ChatGPT.",
+      "whyThisMatters": "Seven people who walked away from OpenAI in 2021 to found Anthropic are hours from becoming multi-billionaires, at least on paper, the BBC reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "The seven Anthropic founders who are about to become multi-billionaires",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "WORLD • SPECIAL REPORT",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_korea_and_japan_sign_a_privacy_p",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Korea and Japan sign a privacy pact covering data transfers and AI",
+      "subheadline": "Source: Korea.kr (PIPC",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Korea.kr (PIPC",
+      "sourceUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789857",
+      "researchDesk": "",
+      "script": "In Asia. Korea's Personal Information Protection Commission signed a memorandum of cooperation with Japan's Personal Information Protection Commission in Brussels. It covers trusted cross-border data-transfer mechanisms, joint investigation and enforcement, and technical cooperation on protecting privacy in the AI era.",
+      "whyThisMatters": "Korea's Personal Information Protection Commission signed a memorandum of cooperation with Japan's Personal Information Protection Commission in Brussels.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Korea and Japan sign a privacy pact covering data transfers and AI",
+        "Korea.kr (PIPC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "ASIA • SPECIAL REPORT",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_soket_ai_launches_eka_1_foundati",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Soket AI launches EKA-1 foundation model with 4 million dollar backing",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 31,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://analyticsindiamag.com/ai-news/soket-ai-secures-usd-4-million-as-it-rolls-out-its-eka-1-model",
+      "researchDesk": "",
+      "script": "Turning to India. Soket AI has launched EKA-1, an open foundation model designed for mathematical reasoning, coding, and logical tasks across more than 100 Indian and Global South languages. The 26-billion parameter architecture is trained to handle regional linguistic nuances while maintaining competitive performance against global frontier models. The launch is backed by four million dollars in seed funding led by Bajaj Finserv and Pennant Technologies, accelerating domestic development of multilingual AI infrastructure across the country.",
+      "whyThisMatters": "Soket AI has launched EKA-1, an open foundation model designed for mathematical reasoning, coding, and logical tasks across more than 100 Indian and Global South languages.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Soket AI launches EKA-1 foundation model with 4 million dollar backing",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "INDIA • SPECIAL REPORT",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_southeast_asia_s_data_center_boo",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 90,
+      "durationSeconds": 51,
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
+      "researchDesk": "",
+      "script": "Around the world. Washington's latest export controls could put the brakes on Southeast Asia's rapid build-out of data centers, CNBC reports. Under an interim rule the Commerce Department issued on Monday, data centers based in Singapore, Malaysia, Thailand and Indonesia must now obtain a license from the US government before buying advanced artificial intelligence chips, Nvidia's among them. Operators whose facilities already host large Chinese clients have 90 days to seek that license, or they risk export restrictions down the line. The measure takes aim at the region's growing function as a supplier of computing power to companies from China. Construction of data centers across Southeast Asia has climbed sharply, driven by demand for the semiconductors used to train and build AI models.",
+      "whyThisMatters": "Washington's latest export controls could put the brakes on Southeast Asia's rapid build-out of data centers, CNBC reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put t",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "WORLD • SPECIAL REPORT",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_visa_expands_its_agentic_ready_p",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Visa expands its Agentic Ready programme across Asia-Pacific",
+      "subheadline": "Source: Visa Agentic Ready",
+      "importanceScore": 90,
+      "durationSeconds": 31,
+      "source": "Visa Agentic Ready",
+      "sourceUrl": "https://vir.com.vn/visa-expands-agentic-ready-to-help-scale-ai-commerce-in-asia-pacific-165608.html",
+      "researchDesk": "",
+      "script": "In other news. Visa is expanding its Agentic Ready programme to include more than 50 payment acquirers, service providers, gateways and selected merchants across Asia-Pacific. The programme will test how merchants recognise trusted AI agents and support agent-led product discovery, checkout, payment and post-purchase services. Why it matters: AI agents are moving from recommending products towards completing purchases. Payment networks are now preparing the infrastructure needed to authenticate and process transactions initiated by AI.",
+      "whyThisMatters": "Visa is expanding its Agentic Ready programme to include more than 50 payment acquirers, service providers, gateways and selected merchants across Asia-Pacific.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Visa expands its Agentic Ready programme across Asia-Pacific",
+        "Visa Agentic Ready"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "WORLD • SPECIAL REPORT",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_bengaluru_tech_summit_concludes",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Bengaluru Tech Summit concludes with AI skilling and global partnerships",
+      "subheadline": "Source: Moneycontrol",
+      "importanceScore": 90,
+      "durationSeconds": 38,
+      "source": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/startup/bengaluru-tech-summit-2026-concludes-with-global-mous-ai-skilling-push-14084887.html",
+      "researchDesk": "",
+      "script": "Next. The Bengaluru Tech Summit 2026 concluded with technology partnerships involving Poland, the UAE and France. Karnataka also announced an AI skilling initiative with Sarvam AI, targeting 2,000 students through a proposed AI lab in North Karnataka. A dedicated drone testing facility is also being developed in Chikkaballapur. Why it matters: This connects AI infrastructure and innovation with the development of local talent. India's AI competitiveness will depend not only on companies and models, but also on skilled people and facilities that allow new technologies to be tested and deployed. moneycontrol.com",
+      "whyThisMatters": "The Bengaluru Tech Summit 2026 concluded with technology partnerships involving Poland, the UAE and France.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Bengaluru Tech Summit concludes with AI skilling and global partnerships",
+        "Moneycontrol"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "WORLD • SPECIAL REPORT",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_apple_releases_fastframes_an_int",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Apple releases FastFrames, an interactive-latency video-generation model",
+      "subheadline": "Source: Apple FastFrames",
+      "importanceScore": 90,
+      "durationSeconds": 25,
+      "source": "Apple FastFrames",
+      "sourceUrl": "https://huggingface.co/apple/FastFrames-L",
+      "researchDesk": "",
+      "script": "Elsewhere. Apple has released FastFrames-L (14 billion parameters) and FastFrames-S (1.3 billion parameters), models designed to generate 480p video with interactive latency. Apple has also released an optimised LingBot model for camera-conditioned control, reporting a 16-times speed improvement over the original version. Why it matters: Faster video generation could move AI video beyond conventional prompt-and-wait workflows towards more interactive creative applications.",
+      "whyThisMatters": "Apple has released FastFrames-L (14 billion parameters) and FastFrames-S (1.3 billion parameters), models designed to generate 480p video with interactive latency.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Apple releases FastFrames, an interactive-latency video-generation model",
+        "Apple FastFrames"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "WORLD • SPECIAL REPORT",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_fractal_in_talks_with_up_to_25_a",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Fractal in talks with up to 25 AI startups for acquisitions, CEO says",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/135886057.cms",
+      "researchDesk": "",
+      "script": "Turning to India. Fractal Analytics is in discussions with 20 to 25 startups about possible acquisitions, its CEO told Reuters, according to The Economic Times. The enterprise AI company wants stronger industry-specific expertise and early access to frontier AI models.",
+      "whyThisMatters": "Fractal Analytics is in discussions with 20 to 25 startups about possible acquisitions, its CEO told Reuters, according to The Economic Times.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Fractal in talks with up to 25 AI startups for acquisitions, CEO says",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "INDIA • SPECIAL REPORT",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap this week's top stories. OpenAI uses its models to improve semiconductor chip design. Lagarde says EU funds should take first losses on chip plants, data centers. The seven Anthropic founders who are about to become multi-billionaires. Korea and Japan sign a privacy pact covering data transfers and AI. Soket AI launches EKA-1 foundation model with 4 million dollar backing. Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk.",
+    "items": [
+      "✓ OpenAI uses its models to improve semiconductor ",
+      "✓ Lagarde says EU funds should take first losses o",
+      "✓ The seven Anthropic founders who are about to be",
+      "✓ Korea and Japan sign a privacy pact covering dat",
+      "✓ Soket AI launches EKA-1 foundation model with 4 ",
+      "✓ Southeast Asia’s data center boom leaned on Chin",
+      "✓ Visa expands its Agentic Ready programme across "
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were the week's important developments beyond the daily headlines. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "OpenAI uses its models to improve semiconduct",
+    "Lagarde says EU funds should take first losse",
+    "The seven Anthropic founders who are about to",
+    "Korea and Japan sign a privacy pact covering ",
+    "Soket AI launches EKA-1 foundation model with",
+    "Southeast Asia’s data center boom leaned on C",
+    "Visa expands its Agentic Ready programme acro",
+    "Bengaluru Tech Summit concludes with AI skill",
+    "Apple releases FastFrames, an interactive-lat",
+    "Fractal in talks with up to 25 AI startups fo"
+  ],
+  "thumbnail": {
+    "date": "22 NOVEMBER 2026",
+    "headline": "OPENAI USES ITS MODELS TO IMPROVE",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "OPENAI USES ITS MODELS TO IMPROVE",
+      "LAGARDE SAYS EU FUNDS SHOULD TAKE",
+      "THE SEVEN ANTHROPIC FOUNDERS WHO",
+      "KOREA AND JAPAN SIGN A PRIVACY PACT"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "This Week in AI | OpenAI uses its models to improve | Lagarde says EU funds should take | The seven Anthropic founders who | Weekly Round-up 22 November 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 22 November 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}

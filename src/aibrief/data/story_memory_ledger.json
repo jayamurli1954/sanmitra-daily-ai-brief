@@ -1,247 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "stories": [
-    {
-      "story_id": "story_20261116_sk_hynix_to_spend_1_billion_over_fi",
-      "story_chain_id": "chain_global_sk_hynix_to_spend_1_",
-      "headline": "SK Hynix to spend $1 billion over five years to support chip suppliers",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/sk-hynix-to-spend-1-billion-over-five-years-to-support-chip-suppliers/articleshow/135878099.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261116_ibm_investing_3_billion_annually_in",
-      "story_chain_id": "chain_global_ibm_investing_3_bill",
-      "headline": "IBM investing $3 billion annually in India, plans $10 billion global quantum push: CEO",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/ibm-investing-3-billion-annually-in-india-plans-10-billion-global-quantum-push-ceo/articleshow/135884070.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261116_tencent_cloud_signs_ai_deal_with_ca",
-      "story_chain_id": "chain_global_tencent_cloud_signs_",
-      "headline": "Tencent Cloud signs AI deal with Capital A’s logistics arm",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://www.techinasia.com/news/tencent-cloud-signs-ai-deal-capital-logistics-arm"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 82
-    },
-    {
-      "story_id": "story_20261116_upgrad_enters_enterprise_advisory_w",
-      "story_chain_id": "chain_global_upgrad_enters_enterp",
-      "headline": "upGrad Enters Enterprise Advisory With Launch Of upGrad Next",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://inc42.com/buzz/upgrad-enters-enterprise-advisory-with-launch-of-upgrad-next/"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 78
-    },
-    {
-      "story_id": "story_20261116_standing_on_one_leg_imf_chief_warns",
-      "story_chain_id": "chain_global_standing_on_one_leg_",
-      "headline": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 75
-    },
-    {
-      "story_id": "story_20261116_freshworks_alums_raise_53m_to_take_",
-      "story_chain_id": "chain_global_freshworks_alums_rai",
-      "headline": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261116_alibaba_unveils_new_flagship_ai_mod",
-      "story_chain_id": "chain_global_alibaba_unveils_new_",
-      "headline": "Alibaba unveils new flagship AI model with safety upgrades",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/alibaba-unveils-new-flagship-ai-model-with-safety-upgrades/articleshow/135874755.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261116_new_hardware_for_the_billion_dollar",
-      "story_chain_id": "chain_global_new_hardware_for_the",
-      "headline": "New hardware for the billion-dollar quantum computing race",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.techinasia.com/hardware-billiondollar-quantum-computing-race"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 70
-    },
-    {
-      "story_id": "story_20261116_huawei_launches_xiaoyi_ai_membershi",
-      "story_chain_id": "chain_global_huawei_launches_xiao",
-      "headline": "Huawei Launches Xiaoyi AI Membership With Credit-Based Plans From 49 to 499 Yuan a Month",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/huawei-xiaoyi-ai-membership-credit-plans-xiaoyi-work-harmonyos"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261116_europe_hunts_for_palantir_alternati",
-      "story_chain_id": "chain_global_europe_hunts_for_pal",
-      "headline": "Europe hunts for Palantir alternatives as militaries seek to limit US dependence",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence/articleshow/135877776.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261116_fractal_in_talks_with_up_to_25_ai_s",
-      "story_chain_id": "chain_global_fractal_in_talks_wit",
-      "headline": "Fractal in talks with up to 25 AI startups for acquisitions, CEO says",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/fractal-in-talks-with-up-to-25-ai-startups-for-acquisitions-ceo-says/articleshow/135886057.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261116_sk_hynix_to_spend_1_billion_dollars",
-      "story_chain_id": "chain_global_sk_hynix_to_spend_1_",
-      "headline": "SK Hynix to spend 1 billion dollars over five years to support chip suppliers",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/sk-hynix-to-spend-1-billion-over-five-years-to-support-chip-suppliers/articleshow/135878099.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261116_standing_on_one_leg_imf_chief_warns",
-      "story_chain_id": "chain_global_standing_on_one_leg_",
-      "headline": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits 1 trillion dollars",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261116_freshworks_alums_raise_53_million_d",
-      "story_chain_id": "chain_global_freshworks_alums_rai",
-      "headline": "Freshworks alums raise 53 million dollars to take on Salesforce, HubSpot with AI-native CRM",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261116_ibm_investing_3_billion_dollars_ann",
-      "story_chain_id": "chain_global_ibm_investing_3_bill",
-      "headline": "IBM investing 3 billion dollars annually in India, plans 10 billion dollars global quantum push: CEO",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/ibm-investing-3-billion-annually-in-india-plans-10-billion-global-quantum-push-ceo/articleshow/135884070.cms"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261116_envisioning_agentic_robotics_a_new_",
-      "story_chain_id": "chain_global_envisioning_agentic_",
-      "headline": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.18359"
-      ],
-      "first_covered": "2026-11-16",
-      "last_major_update": "2026-11-16",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261117_us_government_confirms_investigatio",
       "story_chain_id": "chain_global_us_government_confir",
@@ -2281,6 +2041,201 @@
       "last_major_update": "2026-11-30",
       "update_phase": "initial_break",
       "impact_score": 90
+    },
+    {
+      "story_id": "story_20261201_openai_is_struggling_to_close_a_20_",
+      "story_chain_id": "chain_global_openai_is_struggling",
+      "headline": "OpenAI is Struggling to Close a $20 Billion Funding Round: Report",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/openai-is-struggling-to-close-a-20-billion-funding-round-report"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 97
+    },
+    {
+      "story_id": "story_20261201_canada_warns_some_public_websites_m",
+      "story_chain_id": "chain_global_canada_warns_some_pu",
+      "headline": "Canada warns some public websites may go offline after AI cyber threats",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 96
+    },
+    {
+      "story_id": "story_20261201_now_canada_sounds_alarm_on_ai_cyber",
+      "story_chain_id": "chain_global_now_canada_sounds_al",
+      "headline": "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/canada-warns-of-cyber-threats-as-ai-linked-breach-hits-government-network"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 79
+    },
+    {
+      "story_id": "story_20261201_in_damage_control_mode_nvidia_appoi",
+      "story_chain_id": "chain_global_in_damage_control_mo",
+      "headline": "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/nvidia-creates-three-senior-security-roles"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 79
+    },
+    {
+      "story_id": "story_20261201_u_s_warns_new_chinese_rules_pose_he",
+      "story_chain_id": "chain_global_u_s_warns_new_chines",
+      "headline": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 75
+    },
+    {
+      "story_id": "story_20261201_china_restricts_exports_of_humanoid",
+      "story_chain_id": "chain_global_china_restricts_expo",
+      "headline": "China restricts exports of humanoid robots — and underlying tech",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 75
+    },
+    {
+      "story_id": "story_20261201_google_backtracks_on_controversial_",
+      "story_chain_id": "chain_global_google_backtracks_on",
+      "headline": "Google backtracks on controversial AI training policy",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261201_limx_dynamics_launches_skill_store_",
+      "story_chain_id": "chain_global_limx_dynamics_launch",
+      "headline": "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/limx-dynamics-skill-store-skill-studio-rnv"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261201_apple_alleges_481_trade_secrets_sto",
+      "story_chain_id": "chain_global_apple_alleges_481_tr",
+      "headline": "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/apple-alleges-481-trade-secrets-stolen-names-openai-hardware-chief-in-filing"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261201_after_year_long_push_soket_ai_close",
+      "story_chain_id": "chain_global_after_year_long_push",
+      "headline": "After Year-Long Push, Soket AI Closes $27 Mn Seed Funding Round",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/soket-ai-raises-6-million-in-equity-reaches-27-million-in-total-backing-as-it-unveils-eka-1"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261201_huawei_cloud_brings_ascend_950_ai_c",
+      "story_chain_id": "chain_global_huawei_cloud_brings_",
+      "headline": "Huawei Cloud brings Ascend 950 AI computing service to overseas markets",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/01/huawei-cloud-brings-ascend-950-ai-computing-service-to-overseas-markets/"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 66
+    },
+    {
+      "story_id": "story_20261201_deepseek_recruits_for_office_and_co",
+      "story_chain_id": "chain_global_deepseek_recruits_fo",
+      "headline": "DeepSeek recruits for office and computer-use AI agent teams",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/01/deepseek-recruits-for-office-and-computer-use-ai-agent-teams/"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 66
+    },
+    {
+      "story_id": "story_20261201_bytedance_reportedly_plans_seedance",
+      "story_chain_id": "chain_global_bytedance_reportedly",
+      "headline": "ByteDance reportedly plans Seedance 3.0 release in late December",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/"
+      ],
+      "first_covered": "2026-12-01",
+      "last_major_update": "2026-12-01",
+      "update_phase": "initial_break",
+      "impact_score": 66
     }
   ],
   "entity_index": {}

@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-28",
+  "formattedDate": "28 November 2026",
+  "title": "SanMitra AI News Wire – 28 November 2026 | Global AI Intelligence",
+  "intro": {
+    "durationSeconds": 14,
+    "headline": "TODAY'S BIGGEST DEVELOPMENTS",
+    "subheadline": "GLOBAL INTELLIGENCE DESK",
+    "script": "Today on SanMitra AI News Wire: Major developments move through the United Nations, United States, China, Asia, and India across artificial intelligence and physical robotics. From the SanMitra Newsroom, here are today's biggest AI developments."
+  },
+  "transitions": [
+    {
+      "id": "trans_usa",
+      "region": "USA",
+      "title": "NEXT: UNITED STATES & FRONTIER LABS",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "trans_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & SEMICONDUCTOR CORRIDORS",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "trans_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIAAI MISSION & SOVEREIGN COMPUTE",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "marketSnapshot": {
+    "durationSeconds": 15,
+    "headline": "GLOBAL AI MARKET SNAPSHOT",
+    "subheadline": "SANMITRA DESK • STRATEGIC TELEMETRY",
+    "script": "The breaking desk is tracking 1 developments. Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats.",
+    "entities": [
+      {
+        "name": "CHINA",
+        "update": "Bot, Interrupted: DeepSeek Users Report New Limits o",
+        "tag": "BREAKING",
+        "color": "#10a37f"
+      }
+    ]
+  },
+  "recap": {
+    "durationSeconds": 10,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap the breaks on the desk: Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats.",
+    "items": [
+      "CHINA: Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "Subscribe for daily AI intelligence updates.",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence and robotics. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire",
+    "Autonomous Enterprise Agents",
+    "Physical AI & Robotics",
+    "Sovereign GPU Infrastructure",
+    "UN Multilateral AI Governance",
+    "CHINA: Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats"
+  ],
+  "stories": [
+    {
+      "id": "china_bot__interrupted__deepseek_u",
+      "region": "CHINA",
+      "bureau": "CHINA",
+      "category": "Breaking",
+      "categoryTag": "CHINA • BREAKING",
+      "historicalContext": "Users are widely reporting that the model now caps input in a given chat — the first time the company has restricted use of its free AI model.",
+      "whyThisMatters": "Users are widely reporting that the model now caps input in a given chat — the first time the company has restricted use of its free AI model.",
+      "headline": "Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats",
+      "subheadline": "Breaking // Source: Sixth Tone",
+      "importanceScore": 70,
+      "durationSeconds": 24,
+      "source": "Sixth Tone",
+      "sourceUrl": "https://www.sixthtone.com/news/1019284/Bot,",
+      "publishedAt": "",
+      "script": "In our lead story today, Users are widely reporting that the model now caps input in a given chat — the first time the company has restricted use of its free AI model.",
+      "summary": "Users are widely reporting that the model now caps input in a given chat — the first time the company has restricted use of its free AI model.",
+      "keyPoints": [
+        "Users are widely reporting that the model now caps input in a given chat — the first time the company has restricted use of its free AI model."
+      ],
+      "confirmingSources": [
+        "Sixth Tone"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/tech_server_hall.jpg",
+          "badge": "HYPERSCALE COMPUTE CORRIDOR • CLOUD INFRASTRUCTURE",
+          "panDirection": "zoomIn"
+        },
+        {
+          "image": "aibrief/assets/editorial/tech_code_screen.jpg",
+          "badge": "AUTONOMOUS SYSTEM TELEMETRY & WORKFLOW ENGINE",
+          "panDirection": "panRight"
+        },
+        {
+          "image": "aibrief/assets/editorial/tech_data_telemetry.jpg",
+          "badge": "INSTITUTIONAL PERFORMANCE BENCHMARKS",
+          "panDirection": "zoomOut"
+        },
+        {
+          "image": "aibrief/backgrounds/cloud_infrastructure.jpg",
+          "badge": "GLOBAL FIBER BACKBONE & DISTRIBUTED FABRIC",
+          "panDirection": "zoomIn"
+        }
+      ]
+    }
+  ]
+}

@@ -1,55 +1,97 @@
 {
-  "s1_microsoft_agent_framework_hit_by": [],
-  "s2_google_launches_gemini_4_neon_fr": [],
-  "s3_openai_deploys_frontier_models_t": [
+  "s1_ai_chipmaker_imvision_innovation": [
     {
       "type": "reported",
-      "text": "OpenAI also announced an ongoing partnership with electronic design automation leader Synopsys to integrate specialized models directly into commercial chip synthesis pipelines.",
-      "highlight": "an ongoing partnership with electronic design automation leader Synopsys to integrate specialized models directly into commercial chip synthesis pipelines",
-      "source": "OpenAI",
-      "start": 25.82,
-      "end": 31.32
-    }
-  ],
-  "s4_tencent_releases_downloadable_we": [
-    {
-      "type": "reported",
-      "text": "Chinese technology conglomerate Tencent has publicly released the model weights for Hy4 Flash, offering full precision, FP8, and base model checkpoints for open developer fine-tuning.",
-      "highlight": "the model weights for Hy4 Flash, offering full precision, FP8",
+      "text": "Imvision says it shipped tens of millions of AI chips in 2026, and its products have entered mass production in flagship devices from major customers.",
+      "highlight": "it shipped tens of millions of AI chips in 2026",
       "source": "TechNode",
-      "start": 2.0,
-      "end": 7.5
+      "start": 48.18,
+      "end": 53.68
     }
   ],
-  "s5_south_korea_proposes_4_6_trillio": [],
-  "s6_sarvam_defends_token_factory_ami": [],
-  "s7_apple_releases_fastframes_intera": [
+  "s2_amazon_unveils_ai_powered_word_p": [],
+  "s3_elon_musk_weighs_in_on_ai_crypto": [],
+  "s4_ubtech_unveils_walker_s3_humanoi": [
     {
       "type": "reported",
-      "text": "Apple's machine learning research division has released FastFrames, a family of open weights designed for real-time, interactive video generation.",
-      "highlight": "FastFrames, a family of open weights designed for real-time, interactive video generation",
-      "source": "Hugging Face",
+      "text": "The company says the robot can operate for up to eight hours per charge, and its two batteries can be hot-swapped, so they can be changed without powering it down.",
+      "highlight": "the robot can operate for up to eight hours per charge",
+      "source": "TechNode",
+      "start": 12.18,
+      "end": 17.68
+    },
+    {
+      "type": "stat",
+      "shown": "6×",
+      "label": "the level of the previous model",
+      "start": 34.28,
+      "end": 39.78
+    }
+  ],
+  "s5_hear_the_eerily_human_ai_bots_co": [
+    {
+      "type": "quote",
+      "text": "and taking audible breaths as he offers a free superannuation health check. Against a backdrop of office chatter, he uses local expressions such as",
+      "speaker": null,
+      "source": "The Guardian",
+      "start": 9.02,
+      "end": 14.52
+    }
+  ],
+  "s6_burnham_must_change_ai_strategy": [
+    {
+      "type": "name",
+      "name": "LIZ KENDALL",
+      "role": "Secretary",
+      "start": 3.16,
+      "end": 7.16
+    },
+    {
+      "type": "reported",
+      "text": "Former technology secretary Liz Kendall has warned that Andy Burnham's government could lose ground on artificial intelligence, with serious implications for jobs and safety, the Guardian reports.",
+      "highlight": "Andy Burnham's government could lose ground on artificial intelligence",
+      "source": "The Guardian",
       "start": 2.0,
       "end": 7.5
     },
     {
-      "type": "stat",
-      "shown": "16×",
-      "label": "throughput increase over prior baselines",
-      "start": 28.22,
-      "end": 33.72
+      "type": "reported",
+      "text": "She urged ministers to think harder about how AI could affect youth unemployment, an issue she said got only limited attention in Alan Milburn's review of young people outside work, education or training.",
+      "highlight": "ministers to think harder about how AI could affect youth unemployment",
+      "source": "The Guardian",
+      "start": 34.96,
+      "end": 40.46
     }
   ],
-  "s8_citibank_and_us_lenders_shift_fi": [],
-  "s9_us_commission_warns_of_pla_deman": [
+  "s7_blanchett_winslet_and_mckellen_c": [],
+  "s8_whatever_you_do_with_ai_don_t_us": [
     {
       "type": "reported",
-      "text": "The United States-China Economic and Security Review Commission reported in its annual assessment that Chinese entities continue active efforts to acquire advanced Nvidia accelerators for military artificial intelligence workloads.",
-      "highlight": "Chinese entities continue active efforts to acquire advanced Nvidia accelerators for military artificial intelligence workloads",
+      "text": "The man, identified only by his middle name, Kyle, first used AI to polish his photos on Hinge, which he said earned him plenty of matches.",
+      "highlight": "earned him plenty of matches",
+      "source": "TechCrunch",
+      "start": 12.82,
+      "end": 18.32
+    }
+  ],
+  "s9_nvidia_backed_sakana_ai_ceo_says": [
+    {
+      "type": "reported",
+      "text": "David Ha, co-founder and chief executive of the Nvidia-backed Japanese startup Sakana AI, says building advanced AI may no longer need to be so costly, CNBC reports.",
+      "highlight": "building advanced AI may no longer need to be so costly, CNBC reports",
       "source": "CNBC",
       "start": 2.0,
       "end": 7.5
+    },
+    {
+      "type": "reported",
+      "text": "At the same time, he said, progress in AI is making it more realistic to train such models from the ground up at lower cost, adding that this is now becoming feasible.",
+      "highlight": "progress in AI is making it more realistic to train such models from the ground up at lower cost, adding that this is now becoming feasible",
+      "source": "CNBC",
+      "start": 24.64,
+      "end": 30.14
     }
   ],
-  "s10_siemens_deploys_eigen_industrial": []
+  "s10_tencent_launches_chatterfly_voic": [],
+  "s11_eponax_recipes_for_training_and": []
 }

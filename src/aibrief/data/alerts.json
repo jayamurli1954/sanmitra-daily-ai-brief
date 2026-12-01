@@ -1,5 +1,115 @@
 [
   {
+    "timestamp": "2026-11-30T18:50:37.027740",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 75.5/100)",
+    "score_details": {
+      "date": "2026-11-30",
+      "composite_quality_score": 75.5,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 68.0,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "USA",
+        "CHINA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 65.0,
+      "category_distribution": {
+        "government": 2,
+        "researcher": 4,
+        "boardroom": 2,
+        "semiconductor": 1
+      },
+      "failed_checks": [
+        "Average Source Authority 68.0 < 85.0 required",
+        "Only 2 bureaus active (minimum 3 required)",
+        "Visual diversity cap exceeded in categories: ['researcher']"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-27T22:26:35.202586",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 63.0/100)",
+    "score_details": {
+      "date": "2026-11-27",
+      "composite_quality_score": 63.0,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 0.0,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 95.0,
+      "category_distribution": {
+        "government": 1
+      },
+      "failed_checks": [
+        "Average Source Authority 0.0 < 85.0 required",
+        "Only 0 bureaus active (minimum 3 required)"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-27T22:22:26.454874",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 63.0/100)",
+    "score_details": {
+      "date": "2026-11-28",
+      "composite_quality_score": 63.0,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 0.0,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 95.0,
+      "category_distribution": {
+        "government": 1
+      },
+      "failed_checks": [
+        "Average Source Authority 0.0 < 85.0 required",
+        "Only 0 bureaus active (minimum 3 required)"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-24T19:05:48.538608",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 78.25/100)",
+    "score_details": {
+      "date": "2026-11-24",
+      "composite_quality_score": 78.25,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 79.0,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "USA",
+        "CHINA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 65.0,
+      "category_distribution": {
+        "government": 8,
+        "researcher": 1,
+        "boardroom": 1,
+        "semiconductor": 1
+      },
+      "failed_checks": [
+        "Average Source Authority 79.0 < 85.0 required",
+        "Only 2 bureaus active (minimum 3 required)",
+        "Visual diversity cap exceeded in categories: ['government']"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-11-18T20:44:11.357293",
     "severity": "HIGH",
     "message": "Episode failed Editorial Quality Gate (Composite: 79.25/100)",
