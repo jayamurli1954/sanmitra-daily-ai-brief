@@ -1,6 +1,100 @@
 {
   "history": [
     {
+      "date": "2026-12-02",
+      "count": 11,
+      "assets": [
+        {
+          "date": "2026-12-02",
+          "filename": "s1_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/AgiBot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled#logo",
+          "badge": "AGIBOT • OFFICIAL LOGO",
+          "phash": "92966d6d3c3c38c3",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s2_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wittgenstein_dialogue_at_character.ai.png/1280px-Wittgenstein_dialogue_at_character.ai.png",
+          "badge": "CHARACTER.AI",
+          "phash": "96b749854a4b6976",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s3_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg/1280px-Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg",
+          "badge": "SAM ALTMAN",
+          "phash": "b5b54a641ae25e6c",
+          "category": "boardroom"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s4_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Phase_4_of_Alibaba_Xixi_Park_20200913.jpg/1280px-Phase_4_of_Alibaba_Xixi_Park_20200913.jpg",
+          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
+          "phash": "828a9f1cb1e76c4d",
+          "category": "boardroom"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s5_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Organization_of_Islamic_Cooperation_%28OIC%29_Conference_3.jpg/1920px-Organization_of_Islamic_Cooperation_%28OIC%29_Conference_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "badge": "ORGANISATION OF ISLAMIC COOPERATION",
+          "phash": "c40e31c35eb57e85",
+          "category": "boardroom"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s6_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Celonis_Logo.png/1280px-Celonis_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "CELONIS • OFFICIAL LOGO",
+          "phash": "c7c63c3931316cce",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s7_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Aleksanteri_Institute_Building_Facade_2021-06-08.jpg/1280px-Aleksanteri_Institute_Building_Facade_2021-06-08.jpg",
+          "badge": "INSTITUTE • CONTEXTUAL REPORTING",
+          "phash": "ca2d64e23eda61d4",
+          "category": "product_demo"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s8_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/1920px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "badge": "ANDY BURNHAM",
+          "phash": "968769691b6b0cec",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s9_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Starmind_new_logo_purple.svg/1280px-Starmind_new_logo_purple.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "STARMIND • OFFICIAL LOGO",
+          "phash": "92926d6d61793c96",
+          "category": "robotics"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s10_cut1.jpg",
+          "url": "https://www.google.com/s2/favicons?domain=ai.google&sz=256#logo",
+          "badge": "GOOGLE • OFFICIAL LOGO",
+          "phash": "c6c63939666c3993",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-02",
+          "filename": "s11_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ArXiv_web.svg/1280px-ArXiv_web.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "phash": "96d66d6931386cc6",
+          "category": "government"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "count": 11,
       "assets": [
@@ -1503,252 +1597,6 @@
           "category": "research"
         }
       ]
-    },
-    {
-      "date": "2026-11-17",
-      "count": 30,
-      "assets": [
-        {
-          "date": "2026-11-17",
-          "filename": "s1_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
-          "badge": "KEYNOTE STAGE • JENSEN HUANG NVIDIA",
-          "phash": "b5b56c484fce4a4a",
-          "category": "semiconductor"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s1_cut2.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg",
-          "badge": "SEMICONDUCTOR FAB • ADVANCED FOUNDRY",
-          "phash": "87843a6f3cb1616e",
-          "category": "semiconductor"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s1_cut3.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Data_Center_of_CNPC.jpg/1280px-Data_Center_of_CNPC.jpg",
-          "badge": "HYPERSCALE AI CLUSTER • SERVER INFRASTRUCTURE",
-          "phash": "c7b03d433c638f68",
-          "category": "datacenter"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s2_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/1280px-1515_Third_Street.jpg",
-          "badge": "MISSION BAY • OPENAI HEADQUARTERS",
-          "phash": "e9e516c5069c58eb",
-          "category": "boardroom"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s2_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1920&q=85",
-          "badge": "AGENT HARNESS AUDIT • SCAFFOLD VERIFICATION",
-          "phash": "e5cd1e94864b9be0",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s2_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f",
-          "badge": "FEDERAL DISTRICT COURT • SECURITIES LITIGATION",
-          "phash": "e99392d936339692",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s3_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Corma_zelica_%28Doubleday%2C_1897%29_%2815668765644%29.jpg/1280px-Corma_zelica_%28Doubleday%2C_1897%29_%2815668765644%29.jpg",
-          "badge": "CORMA • CONTEXTUAL REPORTING",
-          "phash": "b5b4639a6a4d946a",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s3_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1920&q=85",
-          "badge": "MULTILATERAL FORUM • REGULATORY HARMONIZATION",
-          "phash": "95fc2d8332c89937",
-          "category": "policy"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s3_cut3.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/NSOC-2012.jpg/1280px-NSOC-2012.jpg",
-          "badge": "SECURITY OPERATIONS • INCIDENT RESPONSE SOC",
-          "phash": "a52d4a1ad0667f87",
-          "category": "cyber"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s4_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Baidu_Technology_Park_at_ZPark_Phase_II_%2820220502113650%29.jpg/1280px-Baidu_Technology_Park_at_ZPark_Phase_II_%2820220502113650%29.jpg",
-          "badge": "BAIDU • CONTEXTUAL REPORTING",
-          "phash": "85c5d27db5d88561",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s4_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f",
-          "badge": "REGULATORY OVERSIGHT • JUDICIAL INQUIRY",
-          "phash": "e99392d936339692",
-          "category": "product_demo"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s4_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
-          "badge": "METROPOLITAN CIVIC CENTER • ETHICS DESK",
-          "phash": "95d0cac5032517ff",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s5_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/New_seal_of_the_Federal_Bureau_of_Investigation.svg/1280px-New_seal_of_the_Federal_Bureau_of_Investigation.svg.png",
-          "badge": "FEDERAL BUREAU OF INVESTIGATION • CONTEXTUAL REPORTING",
-          "phash": "b4b44165334b477b",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s5_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5",
-          "badge": "AGENT HARNESS AUDIT • SCAFFOLD VERIFICATION",
-          "phash": "e5cd1e9486439be1",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s5_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&q=85",
-          "badge": "RESEARCH SCIENTISTS • ALGORITHMIC GOVERNANCE",
-          "phash": "c283b91ae67b846d",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s6_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/US_Navy_040501-N-1336S-037_The_U.S._Navy_sponsored_Chevy_Monte_Carlo_NASCAR_leads_a_pack_into_turn_four_at_California_Speedway.jpg/1280px-US_Navy_040501-N-1336S-037_The_U.S._Navy_sponsored_Chevy_Monte_Carlo_NASCAR_leads_a_pack_into_turn_four_at_California_Speedway.jpg",
-          "badge": "VELOCITY • CONTEXTUAL REPORTING",
-          "phash": "9b9f3f30c0e83d09",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s6_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1920&q=85",
-          "badge": "DEVELOPER PLATFORM • MULTI-AGENT WORKSPACE",
-          "phash": "ef838e8da13194d5",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s6_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1920&q=85",
-          "badge": "DIGITAL TELEMETRY • SYSTEM EVALUATION",
-          "phash": "96ea62505db5356c",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s7_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/04/Huawei_Standard_logo.svg/1280px-Huawei_Standard_logo.svg.png",
-          "badge": "HUAWEI • CONTEXTUAL REPORTING",
-          "phash": "b494454d5bbb4b51",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s7_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1920&q=85",
-          "badge": "LABORATORY INSTRUMENTATION • MODEL EVALUATION",
-          "phash": "961d1537ddf31181",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s7_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=1920&q=85",
-          "badge": "DEEP LEARNING PIPELINE • KERNEL TRACING",
-          "phash": "9a1cec9983633337",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s8_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Unitree_World_Physical_AI_Conference_2026_-_Wang_Xingxing_07.jpg/1280px-Unitree_World_Physical_AI_Conference_2026_-_Wang_Xingxing_07.jpg",
-          "badge": "WANG XINGXING • CONTEXTUAL REPORTING",
-          "phash": "95936b3ce4699466",
-          "category": "boardroom"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s8_cut2.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Data_Center_of_CNPC.jpg/1280px-Data_Center_of_CNPC.jpg",
-          "badge": "HYPERSCALE FACILITY • CLOUD INFRASTRUCTURE",
-          "phash": "c7b03d433c638f68",
-          "category": "energy"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s8_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1920&q=85",
-          "badge": "REGIONAL POWER GRID • SUBSTATION TELEMETRY",
-          "phash": "e01f60cf08e732f9",
-          "category": "energy"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s9_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg",
-          "badge": "SEMICONDUCTOR FAB • ADVANCED FOUNDRY",
-          "phash": "87843a6f3cb1616e",
-          "category": "hardware"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s9_cut2.jpg",
-          "url": "https://images.unsplash.com/photo-1591488320449-011701bb6704",
-          "badge": "HIGH-DENSITY GPU RACKS • THERMAL MANAGEMENT",
-          "phash": "c33c18c7613a66f3",
-          "category": "datacenter"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s9_cut3.jpg",
-          "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=85",
-          "badge": "ADVANCED SILICON DIE • FABRICATION CLEANROOM",
-          "phash": "96707e694c345796",
-          "category": "hardware"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s10_cut1.jpg",
-          "url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=1920&q=85",
-          "badge": "HIGH-DENSITY GPU RACKS • THERMAL MANAGEMENT",
-          "phash": "c33c18c7613a66f3",
-          "category": "hardware"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s10_cut2.jpg",
-          "url": "public/aibrief/backgrounds/ai_standards.jpg",
-          "badge": "FRONTIER AI RESEARCH • NEURAL HARNESS",
-          "phash": "local_fallback",
-          "category": "research"
-        },
-        {
-          "date": "2026-11-17",
-          "filename": "s10_cut3.jpg",
-          "url": "public/aibrief/backgrounds/global_policy.jpg",
-          "badge": "FRONTIER AI RESEARCH • NEURAL HARNESS",
-          "phash": "local_fallback",
-          "category": "research"
-        }
-      ]
     }
   ],
   "banned": [
@@ -1759,5 +1607,5 @@
     "gov_white_house.jpg",
     "us_china_talks.png"
   ],
-  "last_updated": "2026-12-01"
+  "last_updated": "2026-12-02"
 }
