@@ -108,7 +108,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s2_cut1.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
           "panDirection": "zoomOut"
         }
       ]
@@ -135,7 +135,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s3_cut1.jpg",
-          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "badge": "MOUNTAIN VIEW • GOOGLEPLEX HEADQUARTERS",
           "panDirection": "panLeft"
         }
       ]
@@ -162,7 +162,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s4_cut1.jpg",
-          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
+          "badge": "JENSEN HUANG",
           "panDirection": "panRight"
         }
       ]
@@ -189,7 +189,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s5_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
@@ -216,7 +216,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s6_cut1.jpg",
-          "badge": "JENSEN HUANG",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
           "panDirection": "zoomOut"
         }
       ]
@@ -243,7 +243,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s7_cut1.jpg",
-          "badge": "CNBC • OFFICIAL LOGO",
+          "badge": "APPLE INTELLIGENCE",
           "panDirection": "panLeft"
         }
       ]
@@ -270,7 +270,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s8_cut1.jpg",
-          "badge": "MICROSOFT • OFFICIAL LOGO",
+          "badge": "CNBC • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
@@ -297,7 +297,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s9_cut1.jpg",
-          "badge": "HUAWEI • OFFICIAL LOGO",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
@@ -324,8 +324,35 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-01/s10_cut1.jpg",
-          "badge": "DEEPSEEK • OFFICIAL IMAGE",
+          "badge": "HUAWEI • OFFICIAL LOGO",
           "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_embodiedexploregym_completing_em",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 44,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2611.36464",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. The researchers introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, the researchers construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes.",
+      "whyThisMatters": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, ",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-01/s11_cut1.jpg",
+          "badge": "EXPLORATION • OFFICIAL LOGO",
+          "panDirection": "panLeft"
         }
       ]
     }
@@ -369,7 +396,8 @@
     "Apple Alleges 481 Trade Secrets Stolen, Names",
     "China restricts exports of humanoid robots an",
     "LimX Dynamics Launches Skill Store and Skill ",
-    "Huawei Cloud brings Ascend 950 AI computing s"
+    "Huawei Cloud brings Ascend 950 AI computing s",
+    "EmbodiedExploreGym: Completing Embodied Tasks"
   ],
   "thumbnail": {
     "date": "01 DECEMBER 2026",

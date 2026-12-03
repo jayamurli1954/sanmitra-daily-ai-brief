@@ -1,22 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "stories": [
-    {
-      "story_id": "story_20261118_bot_interrupted_deepseek_users_repo",
-      "story_chain_id": "chain_global_bot_interrupted_deep",
-      "headline": "Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://www.sixthtone.com/news/1019284/Bot,"
-      ],
-      "first_covered": "2026-11-18",
-      "last_major_update": "2026-11-18",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
     {
       "story_id": "story_20261119_1_microsoft_agent_framework_hit_by_",
       "story_chain_id": "chain_global_1_microsoft_agent_fr",
@@ -2356,6 +2341,171 @@
       "last_major_update": "2026-12-02",
       "update_phase": "initial_break",
       "impact_score": 90
+    },
+    {
+      "story_id": "story_20261203_bengaluru_s_isomorph_ai_grabs_3_5_m",
+      "story_chain_id": "chain_global_bengaluru_s_isomorph",
+      "headline": "Bengaluru’s Isomorph AI Grabs $3.5 Mn to Keep Vibe Coding From Breaking Production",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 91
+    },
+    {
+      "story_id": "story_20261203_gnani_ai_launches_evon_v3_5_languag",
+      "story_chain_id": "chain_global_gnani_ai_launches_ev",
+      "headline": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 91
+    },
+    {
+      "story_id": "story_20261203_cyber_security_and_quantum_warning",
+      "story_chain_id": "chain_global_cyber_security_and_q",
+      "headline": "Cyber security and quantum warning",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 84
+    },
+    {
+      "story_id": "story_20261203_after_anthropic_s_quantum_warning_u",
+      "story_chain_id": "chain_global_after_anthropic_s_qu",
+      "headline": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 79
+    },
+    {
+      "story_id": "story_20261203_tech_companies_issue_urgent_call_fo",
+      "story_chain_id": "chain_global_tech_companies_issue",
+      "headline": "Tech companies issue urgent call for advanced security over AI threat",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 73
+    },
+    {
+      "story_id": "story_20261203_perplexity_caught_an_autonomous_ai_",
+      "story_chain_id": "chain_global_perplexity_caught_an",
+      "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261203_tesla_scraps_ai4_5_chip_over_memory",
+      "story_chain_id": "chain_global_tesla_scraps_ai4_5_c",
+      "headline": "Tesla scraps AI4.5 chip over memory bandwidth issues",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261203_scaleforce_launches_matrix_os_1_0_a",
+      "story_chain_id": "chain_global_scaleforce_launches_",
+      "headline": "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/scaleforce-matrix-os-1-physical-ai-data-platform"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261203_deepinder_goyal_opens_ether_enterpr",
+      "story_chain_id": "chain_global_deepinder_goyal_open",
+      "headline": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261203_xiaomi_opens_robotics_model_that_ed",
+      "story_chain_id": "chain_global_xiaomi_opens_robotic",
+      "headline": "Xiaomi opens robotics model that edits training scenes across multiple cameras",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 66
+    },
+    {
+      "story_id": "story_20261203_china_s_robotaxi_push_puts_its_busi",
+      "story_chain_id": "chain_global_china_s_robotaxi_pus",
+      "headline": "China’s robotaxi push puts its business models to a new test",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/"
+      ],
+      "first_covered": "2026-12-03",
+      "last_major_update": "2026-12-03",
+      "update_phase": "initial_break",
+      "impact_score": 66
     }
   ],
   "entity_index": {}

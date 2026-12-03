@@ -1,18 +1,18 @@
 {
   "intro": {
     "audioFile": "audio/aibrief/s0_intro.mp3",
-    "audioDurationSeconds": 67.58,
-    "sceneDurationSeconds": 68.78,
-    "durationInFrames": 2064,
+    "audioDurationSeconds": 70.99,
+    "sceneDurationSeconds": 72.19,
+    "durationInFrames": 2166,
     "title": "Intro: Today's Biggest AI Developments",
     "voice": "en-US-ChristopherNeural"
   },
-  "s1_ai_chipmaker_imvision_innovation": {
-    "audioFile": "audio/aibrief/s1_s1_ai_chipmaker_imvision_innovation.mp3",
-    "audioDurationSeconds": 58.58,
-    "sceneDurationSeconds": 59.78,
-    "durationInFrames": 1794,
-    "title": "Story 1: AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C",
+  "s1_agibot_reportedly_raises_billion": {
+    "audioFile": "audio/aibrief/s1_s1_agibot_reportedly_raises_billion.mp3",
+    "audioDurationSeconds": 62.69,
+    "sceneDurationSeconds": 63.89,
+    "durationInFrames": 1917,
+    "title": "Story 1: AgiBot reportedly raises billions of yuan at valuation above 9 billion dollars",
     "voice": "en-US-AriaNeural"
   },
   "transition_usa": {
@@ -22,20 +22,20 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
   },
-  "s2_amazon_unveils_ai_powered_word_p": {
-    "audioFile": "audio/aibrief/s2_s2_amazon_unveils_ai_powered_word_p.mp3",
-    "audioDurationSeconds": 14.14,
-    "sceneDurationSeconds": 15.34,
-    "durationInFrames": 460,
-    "title": "Story 2: Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+  "s2_once_worth_over_1_billion_dollar": {
+    "audioFile": "audio/aibrief/s2_s2_once_worth_over_1_billion_dollar.mp3",
+    "audioDurationSeconds": 12.7,
+    "sceneDurationSeconds": 13.9,
+    "durationInFrames": 417,
+    "title": "Story 2: Once worth over 1 billion dollars , bankrupt Character.AI is poised to sell user data for 10 million dollars to an anonymous bidder",
     "voice": "en-US-ChristopherNeural"
   },
-  "s3_elon_musk_weighs_in_on_ai_crypto": {
-    "audioFile": "audio/aibrief/s3_s3_elon_musk_weighs_in_on_ai_crypto.mp3",
-    "audioDurationSeconds": 12.1,
-    "sceneDurationSeconds": 13.3,
-    "durationInFrames": 399,
-    "title": "Story 3: Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group",
+  "s3_ai_progress_astonishing_driving": {
+    "audioFile": "audio/aibrief/s3_s3_ai_progress_astonishing_driving.mp3",
+    "audioDurationSeconds": 27.94,
+    "sceneDurationSeconds": 29.14,
+    "durationInFrames": 874,
+    "title": "Story 3: AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman",
     "voice": "en-US-AriaNeural"
   },
   "transition_china": {
@@ -45,12 +45,12 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
   },
-  "s4_ubtech_unveils_walker_s3_humanoi": {
-    "audioFile": "audio/aibrief/s4_s4_ubtech_unveils_walker_s3_humanoi.mp3",
-    "audioDurationSeconds": 53.64,
-    "sceneDurationSeconds": 54.84,
-    "durationInFrames": 1645,
-    "title": "Story 4: UBTech unveils Walker S3 humanoid with eight-hour battery life",
+  "s4_alibaba_s_qoder_launches_qbot_a": {
+    "audioFile": "audio/aibrief/s4_s4_alibaba_s_qoder_launches_qbot_a.mp3",
+    "audioDurationSeconds": 19.22,
+    "sceneDurationSeconds": 20.42,
+    "durationInFrames": 613,
+    "title": "Story 4: Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team",
     "voice": "en-US-ChristopherNeural"
   },
   "transition_asia": {
@@ -60,67 +60,74 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
   },
-  "s5_hear_the_eerily_human_ai_bots_co": {
-    "audioFile": "audio/aibrief/s5_s5_hear_the_eerily_human_ai_bots_co.mp3",
-    "audioDurationSeconds": 44.78,
-    "sceneDurationSeconds": 45.98,
-    "durationInFrames": 1380,
-    "title": "Story 5: Hear the eerily human AI bots cold calling Australians about their super",
+  "s5_oci_signs_608_dollars_mil_polysi": {
+    "audioFile": "audio/aibrief/s5_s5_oci_signs_608_dollars_mil_polysi.mp3",
+    "audioDurationSeconds": 64.37,
+    "sceneDurationSeconds": 65.57,
+    "durationInFrames": 1967,
+    "title": "Story 5: OCI signs 608 dollars mil. polysilicon supply deal with SK Siltron",
     "voice": "en-US-AriaNeural"
   },
-  "s6_burnham_must_change_ai_strategy": {
-    "audioFile": "audio/aibrief/s6_s6_burnham_must_change_ai_strategy.mp3",
-    "audioDurationSeconds": 47.14,
-    "sceneDurationSeconds": 48.34,
-    "durationInFrames": 1450,
-    "title": "Story 6: Burnham must change AI strategy to protect British people and jobs, says Kendall",
+  "transition_india": {
+    "audioFile": "",
+    "audioDurationSeconds": 0.0,
+    "sceneDurationSeconds": 2.0,
+    "durationInFrames": 60,
+    "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
+  },
+  "s6_celonis_unveils_enterprise_ai_pl": {
+    "audioFile": "audio/aibrief/s6_s6_celonis_unveils_enterprise_ai_pl.mp3",
+    "audioDurationSeconds": 55.2,
+    "sceneDurationSeconds": 56.4,
+    "durationInFrames": 1692,
+    "title": "Story 6: Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
     "voice": "en-US-ChristopherNeural"
   },
-  "s7_blanchett_winslet_and_mckellen_c": {
-    "audioFile": "audio/aibrief/s7_s7_blanchett_winslet_and_mckellen_c.mp3",
-    "audioDurationSeconds": 46.2,
-    "sceneDurationSeconds": 47.4,
-    "durationInFrames": 1422,
-    "title": "Story 7: Blanchett, Winslet and McKellen call for action against \u2018malicious\u2019 AI deepfakes",
+  "s7_institute_unsure_ai_assisted_mat": {
+    "audioFile": "audio/aibrief/s7_s7_institute_unsure_ai_assisted_mat.mp3",
+    "audioDurationSeconds": 55.63,
+    "sceneDurationSeconds": 56.83,
+    "durationInFrames": 1705,
+    "title": "Story 7: Institute unsure AI-assisted mathematician can claim 1 million dollars prize",
     "voice": "en-US-AriaNeural"
   },
-  "s8_whatever_you_do_with_ai_don_t_us": {
-    "audioFile": "audio/aibrief/s8_s8_whatever_you_do_with_ai_don_t_us.mp3",
-    "audioDurationSeconds": 45.79,
-    "sceneDurationSeconds": 46.99,
-    "durationInFrames": 1410,
-    "title": "Story 8: Whatever you do with AI, don\u2019t use it to secretly record your dates",
+  "s8_a_line_in_the_sand_how_andy_bur": {
+    "audioFile": "audio/aibrief/s8_s8_a_line_in_the_sand_how_andy_bur.mp3",
+    "audioDurationSeconds": 44.86,
+    "sceneDurationSeconds": 46.06,
+    "durationInFrames": 1382,
+    "title": "Story 8: \u2018A line in the sand\u2019: how Andy Burnham woke up to AI risks",
     "voice": "en-US-ChristopherNeural"
   },
-  "s9_nvidia_backed_sakana_ai_ceo_says": {
-    "audioFile": "audio/aibrief/s9_s9_nvidia_backed_sakana_ai_ceo_says.mp3",
-    "audioDurationSeconds": 55.68,
-    "sceneDurationSeconds": 56.88,
-    "durationInFrames": 1706,
-    "title": "Story 9: Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
+  "s9_spacex_wants_to_power_starmind_d": {
+    "audioFile": "audio/aibrief/s9_s9_spacex_wants_to_power_starmind_d.mp3",
+    "audioDurationSeconds": 46.75,
+    "sceneDurationSeconds": 47.95,
+    "durationInFrames": 1439,
+    "title": "Story 9: SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
     "voice": "en-US-AriaNeural"
   },
-  "s10_tencent_launches_chatterfly_voic": {
-    "audioFile": "audio/aibrief/s10_s10_tencent_launches_chatterfly_voic.mp3",
-    "audioDurationSeconds": 57.86,
-    "sceneDurationSeconds": 59.06,
-    "durationInFrames": 1772,
-    "title": "Story 10: Tencent launches Chatterfly voice assistant for writing and editing",
+  "s10_us_parents_sue_google_to_elimina": {
+    "audioFile": "audio/aibrief/s10_s10_us_parents_sue_google_to_elimina.mp3",
+    "audioDurationSeconds": 50.93,
+    "sceneDurationSeconds": 52.13,
+    "durationInFrames": 1564,
+    "title": "Story 10: US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
     "voice": "en-US-ChristopherNeural"
   },
-  "s11_eponax_recipes_for_training_and": {
-    "audioFile": "audio/aibrief/s11_s11_eponax_recipes_for_training_and.mp3",
-    "audioDurationSeconds": 47.62,
-    "sceneDurationSeconds": 48.82,
-    "durationInFrames": 1464,
-    "title": "Story 11: EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+  "s11_freehand_the_bitter_lesson_comes": {
+    "audioFile": "audio/aibrief/s11_s11_freehand_the_bitter_lesson_comes.mp3",
+    "audioDurationSeconds": 39.29,
+    "sceneDurationSeconds": 40.49,
+    "durationInFrames": 1215,
+    "title": "Story 11: Freehand: The Bitter Lesson Comes to Agent Harnesses",
     "voice": "en-US-AriaNeural"
   },
   "recap": {
     "audioFile": "audio/aibrief/s_recap.mp3",
-    "audioDurationSeconds": 36.36,
-    "sceneDurationSeconds": 37.56,
-    "durationInFrames": 1127,
+    "audioDurationSeconds": 41.18,
+    "sceneDurationSeconds": 42.38,
+    "durationInFrames": 1272,
     "title": "Headlines Recap: Today's Critical Developments",
     "voice": "en-US-ChristopherNeural"
   },

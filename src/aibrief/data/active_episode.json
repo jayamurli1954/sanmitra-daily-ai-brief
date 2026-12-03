@@ -1,27 +1,34 @@
 {
   "weekly": false,
-  "date": "2026-12-01",
-  "formattedDate": "01 December 2026",
-  "title": "OpenAI is Struggling to Close a 20 | In Damage Control Mode, NVIDIA | Google backtracks on controversial | AI News 01 December 2026",
+  "date": "2026-12-03",
+  "formattedDate": "03 December 2026",
+  "title": "Bengaluru’s Isomorph AI Grabs 3.5 | After Anthropic’s Quantum Warning, | Perplexity caught an autonomous AI | AI News 03 December 2026",
   "intro": {
     "durationSeconds": 54,
     "headline": "GLOBAL AI INTELLIGENCE WIRE",
     "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
-    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 01 December 2026. First, today's top headlines: OpenAI is Struggling to Close a 20 billion dollars Funding Round: Report. In Damage Control Mode, NVIDIA Appoints Three New Security Czars. Google backtracks on controversial AI training policy. U.S. warns new Chinese rules pose 'heightened risks' for businesses. Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network. Canada warns some public websites may go offline after AI cyber threats. Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing. China restricts exports of humanoid robots and underlying tech. LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV. Huawei Cloud brings Ascend 950 AI computing service to overseas markets. And now, the news in brief.",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 03 December 2026. First, today's top headlines: Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production. After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift. Perplexity caught an autonomous AI hacker trying to steal tokens. SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI. Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages. Cyber security and quantum warning. Tech companies issue urgent call for advanced security over AI threat. Xiaomi opens robotics model that edits training scenes across multiple cameras. China’s robotaxi push puts its business models to a new test. Tesla scraps AI4.5 chip over memory bandwidth issues. And now, the news in brief.",
     "headlines": [
-      "OpenAI is Struggling to Close a 20 billion dollars Funding Round: Report",
-      "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
-      "Google backtracks on controversial AI training policy",
-      "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
-      "Canada warns some public websites may go offline after AI cyber threats",
-      "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
-      "China restricts exports of humanoid robots and underlying tech",
-      "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV",
-      "Huawei Cloud brings Ascend 950 AI computing service to overseas markets"
+      "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production",
+      "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
+      "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
+      "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+      "Cyber security and quantum warning",
+      "Tech companies issue urgent call for advanced security over AI threat",
+      "Xiaomi opens robotics model that edits training scenes across multiple cameras",
+      "China’s robotaxi push puts its business models to a new test",
+      "Tesla scraps AI4.5 chip over memory bandwidth issues"
     ]
   },
   "transitions": [
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
     {
       "id": "transition_usa",
       "region": "USA",
@@ -44,287 +51,287 @@
       "durationSeconds": 2
     },
     {
-      "id": "transition_usa",
-      "region": "USA",
-      "title": "NEXT: USA & REGIONAL STRATEGY",
-      "display": "NEXT: USA",
-      "durationSeconds": 2
-    },
-    {
       "id": "transition_china",
       "region": "CHINA",
       "title": "NEXT: CHINA & REGIONAL STRATEGY",
       "display": "NEXT: CHINA",
       "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
     }
   ],
   "stories": [
     {
-      "id": "s1_openai_is_struggling_to_close_a",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "OpenAI is Struggling to Close a 20 billion dollars Funding Round: Report",
+      "id": "s1_bengaluru_s_isomorph_ai_grabs_3",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production",
       "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 99,
-      "durationSeconds": 51,
+      "durationSeconds": 49,
       "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/sW6GwB",
+      "sourceUrl": "https://is.gd/z7MpwY",
       "researchDesk": "",
-      "script": "Our lead story today. OpenAI is struggling to complete its latest 20 billion dollars funding round as investors question its 1.25 trillion dollars valuation and mounting cash requirements, despite the company projecting a threefold increase in annual revenue next year. The ChatGPT maker has already cut its original fundraising target from 30 billion dollars and lowered its valuation expectations from 1.4 trillion dollars , according to a Financial Times report. The company secured approximately 11 billion dollars in the initial close of the funding round in November, valuing it at 1.25 trillion dollars . However, it has struggled to attract enough additional commitments to reach the revised 20 billion dollars target and has extended the fundraising period to bring in more investors.",
-      "whyThisMatters": "OpenAI is struggling to complete its latest $20 billion funding round as investors question its $1.25 trillion valuation and mounting cash requirements, despite the company projecting a threefold increase in annual reven",
+      "script": "Our lead story today. Isomorph AI, founded in September this year by Saketh BS and Pranay Reddy, has raised 3.5 million dollars in seed funding in a round led by RTP Global with participation from TechU Ventures and some prominent angel investors, including Shaadi.com founder and Shark Tank India investor Anupam Mittal. Saketh, CEO of Isomorph AI, told AIM that tech leaders from several organisations like OpenAI, Google, and Meta from Taiwan, Australia, and San Francisco also joined the fundraising. Isomorph AI lets companies run vibecoded applications and AI agents securely in their own cloud environments. Saketh previously co-founded the retail tech startup Perpule, which was acquired by Amazon in 2021. The company enabled self-checkout in offline retail stores.",
+      "whyThisMatters": "Isomorph AI, founded in September this year by Saketh BS and Pranay Reddy, has raised $3.5 million in seed funding in a round led by RTP Global with participation from TechU Ventures and some prominent angel investors, i",
       "sourceType": "reporting",
       "keyPoints": [
-        "OpenAI is Struggling to Close a 20 billion dollars Funding Round: Report",
+        "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Break",
         "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-01/s1_cut1.jpg",
-          "badge": "STRUGGLING • OFFICIAL IMAGE",
+          "image": "aibrief/assets/editorial/2026-12-03/s1_cut1.jpg",
+          "badge": "BENGALURU",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s2_in_damage_control_mode_nvidia_ap",
+      "id": "s2_after_anthropic_s_quantum_warnin",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
+      "headline": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
       "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 95,
-      "durationSeconds": 44,
+      "durationSeconds": 51,
       "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/W8OJ1x",
+      "sourceUrl": "https://is.gd/v6LOye",
       "researchDesk": "",
-      "script": "Also today. NVIDIA has created three senior leadership positions overseeing compliance, security, and national intelligence. The new positions include Chief Compliance Officer (CCO), Chief Security Officer (CSO), and Vice President of Global Intelligence/National Security (GINS). The announcement comes as the chipmaker expands its export-control safeguards amid allegations that its AI processors were diverted to China and questions about CEO Jensen Huang's relationship with a former executive at one of its business partners. The CCO will report to both Huang and the board of directors and oversee company-wide compliance, including export and trade controls. The CSO and the head of GINS will report directly to Huang.",
-      "whyThisMatters": "NVIDIA has created three senior leadership positions overseeing compliance, security, and national intelligence.",
+      "script": "Turning to the United States. US cybersecurity agencies have warned that advances in artificial intelligence could pressure cryptographic systems. In a joint statement, the Office of the National Cyber Director, the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) said frontier AI models developed by US companies had demonstrated the ability to solve complex and previously unsolved mathematical problems, with implications for cryptographic systems used to secure communications and critical infrastructure. The agencies consulted with technology companies and concluded that recent AI advances did not pose an “immediate and widespread threat” to cryptography currently in use. However, they said the pace of development made it necessary for the government and industry to upgrade digital infrastructure and cybersecurity capabilities.",
+      "whyThisMatters": "US cybersecurity agencies have warned that advances in artificial intelligence could pressure cryptographic systems.",
       "sourceType": "reporting",
       "keyPoints": [
-        "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
+        "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Sh",
         "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-01/s2_cut1.jpg",
+          "image": "aibrief/assets/editorial/2026-12-03/s2_cut1.jpg",
+          "badge": "LANGUAGES • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_perplexity_caught_an_autonomous",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/SRYK9u",
+      "researchDesk": "",
+      "script": "In other news. The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "whyThisMatters": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-03/s3_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_scaleforce_launches_matrix_os_1",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/Gtj19w",
+      "researchDesk": "",
+      "script": "In China. SCALEFORCE launched Matrix OS 1.0 in Beijing on December 1, describing it as an OS-class data platform for physical AI, and announced a partner program for data infrastructure.",
+      "whyThisMatters": "SCALEFORCE launched Matrix OS 1.0 in Beijing on December 1, describing it as an OS-class data platform for physical AI, and announced a partner program for data infrastructure.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-03/s4_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_gnani_ai_launches_evon_v3_5_lang",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 48,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/aGXBhn",
+      "researchDesk": "",
+      "script": "Turning to India. Bengaluru-based AI company Gnani AI has launched Evon v3.5, a language model built for live customer calls and automated workflows in India. The model supports 30 Indian languages and runs on India-hosted infrastructure. The earlier Evon v3.3 remains available as open weights on the open-source platform Hugging Face. Evon v3.5 has 31.6 billion parameters and is built on chipmaker NVIDIA's Nemotron model. It uses a design that activates only about 3.6 billion parameters for each token, and reasoning can be switched on or off per request. \"The hybrid architecture gives us 30B-class knowledge at the compute of a 3.6B model,\" Bharath Shankar, Co-founder and Chief Product and Engineering Officer at Gnani AI, said.",
+      "whyThisMatters": "Bengaluru-based AI company Gnani AI has launched Evon v3.5, a language model built for live customer calls and automated workflows in India.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-03/s5_cut1.jpg",
+          "badge": "MATRIX • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_cyber_security_and_quantum_warni",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Cyber security and quantum warning",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 43,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/J4uayn",
+      "researchDesk": "",
+      "script": "Around the world. More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption. For a long time, experts in the field have been warning of the day when quantum computers - very powerful, advanced computers - will break traditional ways of keeping important information safe. The latest call is a reminder that that day is coming - and there are concerns that the speed of AI development might make it sooner than expected. Organisations are being urged to take this seriously, and act now to keep systems safe before it's too late.",
+      "whyThisMatters": "More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cyber security and quantum warning",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-03/s6_cut1.jpg",
           "badge": "WORLD • AI INTELLIGENCE WIRE",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s3_google_backtracks_on_controversi",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Google backtracks on controversial AI training policy",
-      "subheadline": "Source: TechCrunch",
-      "importanceScore": 95,
-      "durationSeconds": 24,
-      "source": "TechCrunch",
-      "sourceUrl": "https://is.gd/yvGqOO",
-      "researchDesk": "",
-      "script": "In other news. The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "whyThisMatters": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Google backtracks on controversial AI training policy",
-        "TechCrunch"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-01/s3_cut1.jpg",
-          "badge": "INDIA • AI INTELLIGENCE WIRE",
-          "panDirection": "panLeft"
-        }
-      ]
-    },
-    {
-      "id": "s4_u_s_warns_new_chinese_rules_pose",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "subheadline": "Source: CNBC",
-      "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "CNBC",
-      "sourceUrl": "https://is.gd/Gl9drD",
-      "researchDesk": "",
-      "script": "In China. The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about US",
-      "whyThisMatters": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-        "CNBC"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-01/s4_cut1.jpg",
-          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
-          "panDirection": "panRight"
-        }
-      ]
-    },
-    {
-      "id": "s5_now_canada_sounds_alarm_on_ai_cy",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
-      "subheadline": "Source: Analytics India Magazine",
-      "importanceScore": 90,
-      "durationSeconds": 50,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/Lle9cG",
-      "researchDesk": "",
-      "script": "Turning to India. The Canadian government temporarily took a public service used by exporters offline after detecting unauthorised activity within its networks, which authorities said appeared to involve malicious actors using AI-enabled tools. The government has also warned that other public websites and services may be taken down temporarily as it installs s ecurity patches. The breach affected Canada’s New Export Controls Online system, which allows exporters to apply for permits and certificates. Foreign Affairs Minister Anita Anand said officials became aware of the incident on November 25. The service was taken offline and safely restored on November 28, Bloomberg reported. Anand said the breach was uncovered over several weeks when unauthorised activity within Government of Canada networks was detected.",
-      "whyThisMatters": "The Canadian government temporarily took a public service used by exporters offline after detecting unauthorised activity within its networks, which authorities said appeared to involve malicious actors using AI-enabled ",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
-        "Analytics India Magazine"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-01/s5_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
-          "panDirection": "zoomIn"
-        }
-      ]
-    },
-    {
-      "id": "s6_canada_warns_some_public_website",
+      "id": "s7_tech_companies_issue_urgent_call",
       "region": "WORLD",
       "category": "WORLD Intelligence",
       "categoryTag": "WORLD • SPECIAL REPORT",
-      "headline": "Canada warns some public websites may go offline after AI cyber threats",
+      "headline": "Tech companies issue urgent call for advanced security over AI threat",
       "subheadline": "Source: BBC",
       "importanceScore": 90,
-      "durationSeconds": 43,
+      "durationSeconds": 24,
       "source": "BBC",
-      "sourceUrl": "https://is.gd/hNYzAc",
+      "sourceUrl": "https://is.gd/vib6zR",
       "researchDesk": "",
-      "script": "Around the world. Canadian Foreign Minister Anita Anand said she was made aware of a cyber-security threat last week The Canadian government has warned that it will be taking some public-facing webpages offline in response to threats from hackers using artificial intelligence to aid their attacks. It said it had \"detected unauthorised activity\" that seemed to be the result of \"malicious cyber threat actors using AI-enabled tools\". Foreign Minister Anita Anand said on Tuesday that her department had become aware of a threat on 25 November, and that efforts to \"contain and mitigate\" it meant all services had been restored by 28 November.",
-      "whyThisMatters": "Canadian Foreign Minister Anita Anand said she was made aware of a cyber-security threat last week The Canadian government has warned that it will be taking some public-facing webpages offline in response to threats from",
+      "script": "In other news. Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "whyThisMatters": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Canada warns some public websites may go offline after AI cyber threats",
+        "Tech companies issue urgent call for advanced security over AI threat",
         "BBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-01/s6_cut1.jpg",
-          "badge": "JENSEN HUANG",
-          "panDirection": "zoomOut"
-        }
-      ]
-    },
-    {
-      "id": "s7_apple_alleges_481_trade_secrets",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
-      "subheadline": "Source: Analytics India Magazine",
-      "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/xh4eY3",
-      "researchDesk": "",
-      "script": "Turning to the United States. The iPhone maker's latest court filing names Tang Tan and alleges that confidential files were transferred from Apple devices as hundreds of employees moved to",
-      "whyThisMatters": "The iPhone maker's latest court filing names Tang Tan and alleges that confidential files were transferred from Apple devices as hundreds of employees moved to",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
-        "Analytics India Magazine"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-01/s7_cut1.jpg",
-          "badge": "CNBC • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-03/s7_cut1.jpg",
+          "badge": "GEMINI • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s8_china_restricts_exports_of_human",
+      "id": "s8_xiaomi_opens_robotics_model_that",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "China restricts exports of humanoid robots and underlying tech",
-      "subheadline": "Source: CNBC",
+      "headline": "Xiaomi opens robotics model that edits training scenes across multiple cameras",
+      "subheadline": "Source: TechNode",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "CNBC",
-      "sourceUrl": "https://is.gd/oDrWCe",
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/yKSGND",
       "researchDesk": "",
-      "script": "In China. The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "whyThisMatters": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "script": "In China. Xiaomi has released Xiaomi-Robotics-U1, an open-source model that generates and edits scenes viewed through a robot’s head and wrist cameras. The company published model weights, training and inference code, and a technical report on December 2. The 34-billion-parameter model can generate camera views from a robot’s physical state and a scene description, or modify existing […]",
+      "whyThisMatters": "Xiaomi has released Xiaomi-Robotics-U1, an open-source model that generates and edits scenes viewed through a robot’s head and wrist cameras.",
       "sourceType": "reporting",
       "keyPoints": [
-        "China restricts exports of humanoid robots and underlying tech",
-        "CNBC"
+        "Xiaomi opens robotics model that edits training scenes across multiple cameras",
+        "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-01/s8_cut1.jpg",
-          "badge": "MICROSOFT • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-03/s8_cut1.jpg",
+          "badge": "TESLA • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s9_limx_dynamics_launches_skill_sto",
+      "id": "s9_china_s_robotaxi_push_puts_its_b",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV",
-      "subheadline": "Source: Pandaily",
+      "headline": "China’s robotaxi push puts its business models to a new test",
+      "subheadline": "Source: TechNode",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "Pandaily",
-      "sourceUrl": "https://pandaily.com/limx-dynamics-skill-store-skill-studio-rnv",
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/PRBIRg",
       "researchDesk": "",
-      "script": "Elsewhere. At LIMX DAY in Shenzhen, LimX Dynamics launched LimX Skill Store and LimX Skill Studio and introduced Robot Net Value, or RNV, as a company measure of job-level robot value.",
-      "whyThisMatters": "At LIMX DAY in Shenzhen, LimX Dynamics launched LimX Skill Store and LimX Skill Studio and introduced Robot Net Value, or RNV, as a company measure of job-level robot value.",
+      "script": "Elsewhere. China’s robotaxi industry is moving from trials to commercial deployment, with some companies eyeing overseas markets. On November 3, Baidu unveiled Apollo World, an AI simulation system for autonomous driving. Less than two weeks later, Pony.ai and Toyota began fully driverless bZ4X services in Guangzhou. At XPENG AI Day on November 25, which this reporter […]",
+      "whyThisMatters": "China’s robotaxi industry is moving from trials to commercial deployment, with some companies eyeing overseas markets.",
       "sourceType": "reporting",
       "keyPoints": [
-        "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV",
-        "Pandaily"
+        "China’s robotaxi push puts its business models to a new test",
+        "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-01/s9_cut1.jpg",
-          "badge": "HUAWEI • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-03/s9_cut1.jpg",
+          "badge": "NVIDIA • OFFICIAL IMAGE",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s10_huawei_cloud_brings_ascend_950_a",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Huawei Cloud brings Ascend 950 AI computing service to overseas markets",
-      "subheadline": "Source: TechNode",
+      "id": "s10_tesla_scraps_ai4_5_chip_over_mem",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Tesla scraps AI4.5 chip over memory bandwidth issues",
+      "subheadline": "Source: The Economic Times",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "TechNode",
-      "sourceUrl": "https://is.gd/2bBcJp",
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136400029.cms",
       "researchDesk": "",
-      "script": "Also today. Huawei Cloud’s Ascend 950 computing cluster service became commercially available to overseas customers on November 30, extending access to its AI infrastructure beyond China. The international rollout follows domestic commercialization on September 30. The service combines Huawei’s Ascend AI processors with its Lingqu interconnect technology to support large-scale model workloads.",
-      "whyThisMatters": "Huawei Cloud’s Ascend 950 computing cluster service became commercially available to overseas customers on November 30, extending access to its AI infrastructure beyond China.",
+      "script": "Turning to India. Tesla is reviewing whether its AI5 and AI6 chips, originally designed primarily for Optimus robots and data centers, can be adapted for use in vehicles, according to the report.",
+      "whyThisMatters": "Tesla is reviewing whether its AI5 and AI6 chips, originally designed primarily for Optimus robots and data centers, can be adapted for use in vehicles, according to the report.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Huawei Cloud brings Ascend 950 AI computing service to overseas markets",
-        "TechNode"
+        "Tesla scraps AI4.5 chip over memory bandwidth issues",
+        "The Economic Times"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-01/s10_cut1.jpg",
-          "badge": "DEEPSEEK • OFFICIAL IMAGE",
+          "image": "aibrief/assets/editorial/2026-12-03/s10_cut1.jpg",
+          "badge": "CAPITOL HILL • FEDERAL REGULATORY COMMITTEE",
           "panDirection": "zoomOut"
         }
       ]
@@ -333,15 +340,15 @@
   "recap": {
     "durationSeconds": 12,
     "headline": "TODAY'S CRITICAL DEVELOPMENTS",
-    "script": "To recap today's top stories. OpenAI is Struggling to Close a 20 billion dollars Funding Round: Report. In Damage Control Mode, NVIDIA Appoints Three New Security Czars. Google backtracks on controversial AI training policy. U.S. warns new Chinese rules pose 'heightened risks' for businesses. Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network. Canada warns some public websites may go offline after AI cyber threats.",
+    "script": "To recap today's top stories. Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production. After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift. Perplexity caught an autonomous AI hacker trying to steal tokens. SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI. Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages. Cyber security and quantum warning.",
     "items": [
-      "✓ OpenAI is Struggling to Close a 20 billion dolla",
-      "✓ In Damage Control Mode, NVIDIA Appoints Three Ne",
-      "✓ Google backtracks on controversial AI training p",
-      "✓ U.S. warns new Chinese rules pose 'heightened ri",
-      "✓ Now Canada Sounds Alarm on AI Cyberwar as Hacker",
-      "✓ Canada warns some public websites may go offline",
-      "✓ Apple Alleges 481 Trade Secrets Stolen, Names Op"
+      "✓ Bengaluru’s Isomorph AI Grabs 3.5 million dollar",
+      "✓ After Anthropic’s Quantum Warning, US Urges Tech",
+      "✓ Perplexity caught an autonomous AI hacker trying",
+      "✓ SCALEFORCE Launches Matrix OS 1.0 as an OS-Class",
+      "✓ Gnani AI Launches Evon v3.5 Language Model Suppo",
+      "✓ Cyber security and quantum warning",
+      "✓ Tech companies issue urgent call for advanced se"
     ]
   },
   "outro": {
@@ -360,31 +367,31 @@
   },
   "ticker": [
     "SanMitra AI News Wire v6.0",
-    "OpenAI is Struggling to Close a 20 billion do",
-    "In Damage Control Mode, NVIDIA Appoints Three",
-    "Google backtracks on controversial AI trainin",
-    "U.S. warns new Chinese rules pose 'heightened",
-    "Now Canada Sounds Alarm on AI Cyberwar as Hac",
-    "Canada warns some public websites may go offl",
-    "Apple Alleges 481 Trade Secrets Stolen, Names",
-    "China restricts exports of humanoid robots an",
-    "LimX Dynamics Launches Skill Store and Skill ",
-    "Huawei Cloud brings Ascend 950 AI computing s"
+    "Bengaluru’s Isomorph AI Grabs 3.5 million dol",
+    "After Anthropic’s Quantum Warning, US Urges T",
+    "Perplexity caught an autonomous AI hacker try",
+    "SCALEFORCE Launches Matrix OS 1.0 as an OS-Cl",
+    "Gnani AI Launches Evon v3.5 Language Model Su",
+    "Cyber security and quantum warning",
+    "Tech companies issue urgent call for advanced",
+    "Xiaomi opens robotics model that edits traini",
+    "China’s robotaxi push puts its business model",
+    "Tesla scraps AI4.5 chip over memory bandwidth"
   ],
   "thumbnail": {
-    "date": "01 DECEMBER 2026",
-    "headline": "OPENAI IS STRUGGLING TO CLOSE A 20 BILLION",
+    "date": "03 DECEMBER 2026",
+    "headline": "BENGALURU’S ISOMORPH AI GRABS 3.5 MILLION",
     "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
     "storyHighlights": [
-      "OPENAI IS STRUGGLING TO CLOSE A 20",
-      "IN DAMAGE CONTROL MODE, NVIDIA",
-      "GOOGLE BACKTRACKS ON CONTROVERSIAL",
-      "U.S. WARNS NEW CHINESE RULES POSE"
+      "BENGALURU’S ISOMORPH AI GRABS 3.5",
+      "AFTER ANTHROPIC’S QUANTUM WARNING,",
+      "PERPLEXITY CAUGHT AN AUTONOMOUS AI",
+      "SCALEFORCE LAUNCHES MATRIX OS 1.0"
     ]
   },
   "youtubeMetadata": {
-    "title": "OpenAI is Struggling to Close a 20 | In Damage Control Mode, NVIDIA | Google backtracks on controversial | AI News 01 December 2026",
-    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 01 December 2026.",
+    "title": "Bengaluru’s Isomorph AI Grabs 3.5 | After Anthropic’s Quantum Warning, | Perplexity caught an autonomous AI | AI News 03 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 03 December 2026.",
     "tags": [
       "AI",
       "ArtificialIntelligence",

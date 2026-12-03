@@ -1,0 +1,433 @@
+{
+  "weekly": false,
+  "date": "2026-12-02",
+  "formattedDate": "02 December 2026",
+  "title": "AgiBot reportedly raises billions | Once worth over 1 billion dollars | AI progress 'astonishing', driving | AI News 02 December 2026",
+  "intro": {
+    "durationSeconds": 61,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 02 December 2026. First, today's top headlines: AgiBot reportedly raises billions of yuan at valuation above 9 billion dollars. Once worth over 1 billion dollars , bankrupt Character.AI is poised to sell user data for 10 million dollars to an anonymous bidder. AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman. Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team. OCI signs 608 dollars mil. polysilicon supply deal with SK Siltron. Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models. Institute unsure AI-assisted mathematician can claim 1 million dollars prize. ‘A line in the sand’: how Andy Burnham woke up to AI risks. SpaceX wants to power Starmind data center by skirting major source air pollution regulations. US parents sue Google to ‘eliminate’ Gemini AI technology from schools. And now, the news in brief.",
+    "headlines": [
+      "AgiBot reportedly raises billions of yuan at valuation above 9 billion dollars",
+      "Once worth over 1 billion dollars , bankrupt Character.AI is poised to sell user data for 10 million dollars to an anonymous bidder",
+      "AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman",
+      "Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team",
+      "OCI signs 608 dollars mil. polysilicon supply deal with SK Siltron",
+      "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
+      "Institute unsure AI-assisted mathematician can claim 1 million dollars prize",
+      "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+      "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "US parents sue Google to ‘eliminate’ Gemini AI technology from schools"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_agibot_reportedly_raises_billion",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "AgiBot reportedly raises billions of yuan at valuation above 9 billion dollars",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 99,
+      "durationSeconds": 57,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/eYjd7U",
+      "researchDesk": "",
+      "script": "Our lead story today. Chinese humanoid robot maker AgiBot has closed a new funding round worth several billion yuan, lifting its valuation above 60 billion yuan, or about 9 billion dollars, TechNode reports, citing Caijing. The round follows a fundraising plan in October that aimed to raise between 1 billion and 1.5 billion yuan at a valuation of roughly 50 billion yuan. Before October, AgiBot had already completed 10 rounds of financing, with backers including Tencent, BYD, JD.com, Hillhouse and HongShan. The latest report names further state-backed and industrial investors among its shareholders. AgiBot was founded in 2023 and builds humanoid robots, along with components, training data and applications. According to figures cited by Caijing, the company posted revenue of 1.05 billion yuan for 2025 and around 2 billion yuan for the first half of 2026.",
+      "whyThisMatters": "Chinese humanoid robot maker AgiBot has closed a new funding round worth several billion yuan, lifting its valuation above 60 billion yuan, or about 9 billion dollars, TechNode reports, citing Caijing.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AgiBot reportedly raises billions of yuan at valuation above 9 billion dollars",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s1_cut1.jpg",
+          "badge": "AGIBOT • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_once_worth_over_1_billion_dollar",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Once worth over 1 billion dollars , bankrupt Character.AI is poised to sell user data for 10 million dollars to an anonymous bidder",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/d19QBv",
+      "researchDesk": "",
+      "script": "Turning to the United States. Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "whyThisMatters": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Once worth over 1 billion dollars , bankrupt Character.AI is poised to sell user",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s2_cut1.jpg",
+          "badge": "CHARACTER.AI",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_ai_progress_astonishing_driving",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 95,
+      "durationSeconds": 28,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136356795.cms",
+      "researchDesk": "",
+      "script": "In other news. OpenAI's Sam Altman has described progress in artificial intelligence as astonishing, The Economic Times reports. He pointed out that ChatGPT arrived only four years ago, when most people thought AI remained out of reach. Progress sped up sharply this year, he said, and he expects it to quicken again next year, predicting expectations of AI will have completely shifted by the end of 2027.",
+      "whyThisMatters": "OpenAI's Sam Altman has described progress in artificial intelligence as astonishing, The Economic Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s3_cut1.jpg",
+          "badge": "SAM ALTMAN",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_alibaba_s_qoder_launches_qbot_a",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Pandaily",
+      "sourceUrl": "https://pandaily.com/alibaba-qoder-launches-qbot-cloud-ai-team",
+      "researchDesk": "",
+      "script": "In China. Alibaba's Qoder launched QBot on December 2, a cloud-based AI team that works around the clock, Pandaily reports. Subscribers can receive 1,000 QBot Credits through December 17. The product is separate from TRAE Bao 2.0.",
+      "whyThisMatters": "Alibaba's Qoder launched QBot on December 2, a cloud-based AI team that works around the clock, Pandaily reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s4_cut1.jpg",
+          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_oci_signs_608_dollars_mil_polysi",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "OCI signs 608 dollars mil. polysilicon supply deal with SK Siltron",
+      "subheadline": "Source: The Korea Times",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "The Korea Times",
+      "sourceUrl": "https://is.gd/qLwE8N",
+      "researchDesk": "",
+      "script": "In Asia. South Korea's OCI has signed a six-year deal worth 806.5 billion won, or 608 million dollars, to supply semiconductor-grade polysilicon to SK Siltron, The Korea Times reports. Deliveries will run from 2029 through 2034, carrying forward a partnership that dates to 2012 past the expiry of the current contract in 2028. The two companies also raised the value of that existing contract by 28.5 billion won, from 603.4 billion won to 631.9 billion won. OCI said the agreement shows SK Siltron's trust in its production technology and supply capabilities, and will bolster its own business stability and competitiveness. Polysilicon is the raw material for silicon wafers, on which semiconductor chips are built. OCI can produce 4,700 tons of semiconductor-grade polysilicon a year at its Gunsan plant in North Jeolla Province.",
+      "whyThisMatters": "South Korea's OCI has signed a six-year deal worth 806.5 billion won, or 608 million dollars, to supply semiconductor-grade polysilicon to SK Siltron, The Korea Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "OCI signs 608 dollars mil. polysilicon supply deal with SK Siltron",
+        "The Korea Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s5_cut1.jpg",
+          "badge": "ORGANISATION OF ISLAMIC COOPERATION",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_celonis_unveils_enterprise_ai_pl",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 51,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/4dg9Pz",
+      "researchDesk": "",
+      "script": "Turning to India. Celonis has introduced a new enterprise AI platform aimed at helping companies rebuild their business operations with artificial intelligence, Analytics India Magazine reports. The software company announced it on December 2 at its annual Celosphere conference in Munich. The platform brings together a business context model, coordination of AI agents and specialised prediction models. At its core is the Celonis Context Model, which maps how a company actually runs by linking information drawn from its systems, processes, code and data platforms. That picture updates as conditions change, and it also takes in business goals, key performance indicators, internal rules, operating constraints and working practices. Alongside the platform, Celonis announced Celonis Apollo and Delphi, a new family of specialised foundation models.",
+      "whyThisMatters": "Celonis has introduced a new enterprise AI platform aimed at helping companies rebuild their business operations with artificial intelligence, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s6_cut1.jpg",
+          "badge": "CELONIS • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_institute_unsure_ai_assisted_mat",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Institute unsure AI-assisted mathematician can claim 1 million dollars prize",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/2Busrz",
+      "researchDesk": "",
+      "script": "Around the world. The Clay Mathematics Institute has not yet decided whether a mathematician who relied heavily on artificial intelligence should receive its one million dollar award, the BBC reports. For over twenty-five years, the institute has offered one million dollars, or about 790,000 pounds, to whoever solves the Riemann hypothesis, the most celebrated open question in mathematics. In November, Turkish-American mathematician Levent Alpöge said he had solved it with help from an unreleased version of Anthropic's Claude chatbot. The problem had defeated experts for more than 160 years. The result stands as the strongest demonstration so far of AI producing genuinely new mathematics. It also raises hard questions for the field, chief among them how credit should be shared when an AI system plays a central part in a major discovery.",
+      "whyThisMatters": "The Clay Mathematics Institute has not yet decided whether a mathematician who relied heavily on artificial intelligence should receive its one million dollar award, the BBC reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Institute unsure AI-assisted mathematician can claim 1 million dollars prize",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s7_cut1.jpg",
+          "badge": "INSTITUTE • CONTEXTUAL REPORTING",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_a_line_in_the_sand_how_andy_bur",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 50,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/43FEiM",
+      "researchDesk": "",
+      "script": "Next. Britain's prime minister, Andy Burnham, told MPs on Monday that the time had come to \"draw a line in the sand\" on the risks posed by artificial intelligence, the Guardian reports. He appeared shaken by a weekend hack, carried out with the help of AI, that knocked out computer systems at the Department for Work and Pensions. Burnham spoke urgently about averting what he described as potentially significant harm. At the Labour party conference, he had already called for a new global code on AI that faced its risks squarely. His AI minister, Kanishka Narayan, later met the chief executive of OpenAI in Silicon Valley and came back with a worrying account of how quickly the technology's abilities are growing.",
+      "whyThisMatters": "Britain's prime minister, Andy Burnham, told MPs on Monday that the time had come to \"draw a line in the sand\" on the risks posed by artificial intelligence, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s8_cut1.jpg",
+          "badge": "ANDY BURNHAM",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_spacex_wants_to_power_starmind_d",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 90,
+      "durationSeconds": 47,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/BkLlro",
+      "researchDesk": "",
+      "script": "Turning to the United States. SpaceX plans to run its Starmind data center in Texas on 4.3 gigawatts of fuel cells from Bloom, according to TechCrunch, and its air pollution permit applications depend on a detailed legal reading of federal air pollution rules. Bloomberg first reported the permit filing. The facility, planned for Boca Chica, Texas, will house specialized chips that SpaceX is designing for its orbital data centers. The ground-based Starmind will train AI models that are eventually meant to run on those same chips aboard satellites. Bloom, a fuel cell company founded 25 years ago, has been winning large contracts lately, partly because it appears to have mastered manufacturing its technology.",
+      "whyThisMatters": "SpaceX plans to run its Starmind data center in Texas on 4.3 gigawatts of fuel cells from Bloom, according to TechCrunch, and its air pollution permit applications depend on a detailed legal reading of federal air pollut",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "SpaceX wants to power Starmind data center by skirting major source air pollutio",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s9_cut1.jpg",
+          "badge": "STARMIND • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_us_parents_sue_google_to_elimina",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/w93Az3",
+      "researchDesk": "",
+      "script": "Also today. Google is meeting mounting resistance to its effort to bring artificial intelligence tools into classrooms, the Guardian reports. Parents of school-age children in eight states filed a class-action lawsuit on Tuesday in federal court in Marshall, Texas. They are not asking for money. Instead, they want a court order to \"eliminate\" Google's Gemini AI technology from the company's education products. Lawmakers have also called for an investigation of Google. The suit accuses the company of doing lasting harm to the education and well-being of young people in American schools in pursuit of market share and profit. The legal action comes less than a month after Google said students using its classroom software would be blocked from its search engine unless their school system also chose to adopt artificial intelligence.",
+      "whyThisMatters": "Google is meeting mounting resistance to its effort to bring artificial intelligence tools into classrooms, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s10_cut1.jpg",
+          "badge": "GOOGLE • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_freehand_the_bitter_lesson_comes",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 44,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.02442",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. In a paper titled Freehand: The Bitter Lesson Comes to Agent Harnesses, the researchers argue that a well-known idea in AI now applies to agent harnesses, the software frameworks that wrap around a model and steer it as it works through tasks. The idea, called the Bitter Lesson, says knowledge hand-built into AI systems helps early on but is later overtaken by general methods. Today's harnesses settle many choices in advance, from how a task is approached to which tools are used and what is kept in memory. The researchers say these presets support weaker models but hold back the most advanced ones.",
+      "whyThisMatters": "In a paper titled Freehand: The Bitter Lesson Comes to Agent Harnesses, the researchers argue that a well-known idea in AI now applies to agent harnesses, the software frameworks that wrap around a model and steer it as ",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-02/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. AgiBot reportedly raises billions of yuan at valuation above 9 billion dollars. Once worth over 1 billion dollars , bankrupt Character.AI is poised to sell user data for 10 million dollars to an anonymous bidder. AI progress 'astonishing', driving 'new renaissance': OpenAI's Sam Altman. Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team. OCI signs 608 dollars mil. polysilicon supply deal with SK Siltron. Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models.",
+    "items": [
+      "✓ AgiBot reportedly raises billions of yuan at val",
+      "✓ Once worth over 1 billion dollars , bankrupt Cha",
+      "✓ AI progress 'astonishing', driving 'new renaissa",
+      "✓ Alibaba's Qoder Launches QBot, a 24/7 Cloud AI T",
+      "✓ OCI signs 608 dollars mil. polysilicon supply de",
+      "✓ Celonis Unveils Enterprise AI Platform With New ",
+      "✓ Institute unsure AI-assisted mathematician can c"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "AgiBot reportedly raises billions of yuan at ",
+    "Once worth over 1 billion dollars , bankrupt ",
+    "AI progress 'astonishing', driving 'new renai",
+    "Alibaba's Qoder Launches QBot, a 24/7 Cloud A",
+    "OCI signs 608 dollars mil. polysilicon supply",
+    "Celonis Unveils Enterprise AI Platform With N",
+    "Institute unsure AI-assisted mathematician ca",
+    "‘A line in the sand’: how Andy Burnham woke u",
+    "SpaceX wants to power Starmind data center by",
+    "US parents sue Google to ‘eliminate’ Gemini A",
+    "Freehand: The Bitter Lesson Comes to Agent Ha"
+  ],
+  "thumbnail": {
+    "date": "02 DECEMBER 2026",
+    "headline": "AGIBOT REPORTEDLY RAISES BILLIONS OF YUAN AT",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "AGIBOT REPORTEDLY RAISES BILLIONS",
+      "ONCE WORTH OVER 1 BILLION DOLLARS ,",
+      "AI PROGRESS 'ASTONISHING', DRIVING",
+      "ALIBABA'S QODER LAUNCHES QBOT, A"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "AgiBot reportedly raises billions | Once worth over 1 billion dollars | AI progress 'astonishing', driving | AI News 02 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 02 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}

@@ -1,97 +1,159 @@
 {
-  "s1_ai_chipmaker_imvision_innovation": [
+  "s1_agibot_reportedly_raises_billion": [
     {
-      "type": "reported",
-      "text": "Imvision says it shipped tens of millions of AI chips in 2026, and its products have entered mass production in flagship devices from major customers.",
-      "highlight": "it shipped tens of millions of AI chips in 2026",
-      "source": "TechNode",
-      "start": 48.18,
-      "end": 53.68
-    }
-  ],
-  "s2_amazon_unveils_ai_powered_word_p": [],
-  "s3_elon_musk_weighs_in_on_ai_crypto": [],
-  "s4_ubtech_unveils_walker_s3_humanoi": [
-    {
-      "type": "reported",
-      "text": "The company says the robot can operate for up to eight hours per charge, and its two batteries can be hot-swapped, so they can be changed without powering it down.",
-      "highlight": "the robot can operate for up to eight hours per charge",
-      "source": "TechNode",
-      "start": 12.18,
-      "end": 17.68
+      "type": "compare",
+      "items": [
+        {
+          "shown": "¥60 BILLION",
+          "value": 60.0,
+          "label": "or about 9 billion dollars, TechNode reports…"
+        },
+        {
+          "shown": "¥$9 BILLION",
+          "value": 9.0,
+          "label": "TechNode reports, citing Caijing"
+        }
+      ],
+      "start": 9.28,
+      "end": 14.78
     },
     {
       "type": "stat",
-      "shown": "6×",
-      "label": "the level of the previous model",
-      "start": 34.28,
-      "end": 39.78
+      "shown": "1 BILLION",
+      "label": "and 1",
+      "start": 19.5,
+      "end": 25.0
     }
   ],
-  "s5_hear_the_eerily_human_ai_bots_co": [
+  "s2_once_worth_over_1_billion_dollar": [],
+  "s3_ai_progress_astonishing_driving": [
+    {
+      "type": "reported",
+      "text": "OpenAI's Sam Altman has described progress in artificial intelligence as astonishing, The Economic Times reports.",
+      "highlight": "progress in artificial intelligence as astonishing, The Economic Times reports",
+      "source": "The Economic Times",
+      "start": 2.0,
+      "end": 7.5
+    },
+    {
+      "type": "reported",
+      "text": "Progress sped up sharply this year, he said, and he expects it to quicken again next year, predicting expectations of AI will have completely shifted by the end of 2027.",
+      "highlight": "and he expects it to quicken again next year, predicting expectations of AI will have completely shifted by the end of 2027",
+      "source": "The Economic Times",
+      "start": 16.58,
+      "end": 22.08
+    }
+  ],
+  "s4_alibaba_s_qoder_launches_qbot_a": [],
+  "s5_oci_signs_608_dollars_mil_polysi": [
+    {
+      "type": "stat",
+      "shown": "806.5 BILLION",
+      "label": "won",
+      "start": 4.58,
+      "end": 10.08
+    },
+    {
+      "type": "stat",
+      "shown": "28.5 BILLION",
+      "label": "won",
+      "start": 30.4,
+      "end": 35.9
+    }
+  ],
+  "s6_celonis_unveils_enterprise_ai_pl": [
+    {
+      "type": "dateline",
+      "place": "MUNICH",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
+    },
+    {
+      "type": "reported",
+      "text": "The software company announced it on December 2 at its annual Celosphere conference in Munich.",
+      "highlight": "it on December 2 at its annual Celosphere conference in Munich",
+      "source": "Analytics India Magazine",
+      "start": 12.16,
+      "end": 17.66
+    },
+    {
+      "type": "reported",
+      "text": "Alongside the platform, Celonis announced Celonis Apollo and Delphi, a new family of specialised foundation models.",
+      "highlight": "Celonis Apollo and Delphi, a new family of specialised foundation models",
+      "source": "Analytics India Magazine",
+      "start": 46.98,
+      "end": 52.48
+    }
+  ],
+  "s7_institute_unsure_ai_assisted_mat": [
+    {
+      "type": "stat",
+      "shown": "£790,000",
+      "label": "to whoever solves the Riemann hypothesis, the…",
+      "start": 17.76,
+      "end": 23.26
+    },
+    {
+      "type": "reported",
+      "text": "In November, Turkish-American mathematician Levent Alpöge said he had solved it with help from an unreleased version of Anthropic's Claude chatbot.",
+      "highlight": "he had solved it with help from an unreleased version of Anthropic's Claude chatbot",
+      "source": "BBC",
+      "start": 25.74,
+      "end": 31.24
+    },
+    {
+      "type": "stat",
+      "shown": "160+",
+      "label": "years",
+      "start": 37.88,
+      "end": 43.38
+    }
+  ],
+  "s8_a_line_in_the_sand_how_andy_bur": [
+    {
+      "type": "dateline",
+      "place": "SILICON VALLEY",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
+    },
     {
       "type": "quote",
-      "text": "and taking audible breaths as he offers a free superannuation health check. Against a backdrop of office chatter, he uses local expressions such as",
+      "text": "draw a line in the sand",
       "speaker": null,
       "source": "The Guardian",
-      "start": 9.02,
-      "end": 14.52
-    }
-  ],
-  "s6_burnham_must_change_ai_strategy": [
-    {
-      "type": "name",
-      "name": "LIZ KENDALL",
-      "role": "Secretary",
-      "start": 3.16,
-      "end": 7.16
+      "start": 6.12,
+      "end": 11.62
     },
     {
       "type": "reported",
-      "text": "Former technology secretary Liz Kendall has warned that Andy Burnham's government could lose ground on artificial intelligence, with serious implications for jobs and safety, the Guardian reports.",
-      "highlight": "Andy Burnham's government could lose ground on artificial intelligence",
+      "text": "Burnham spoke urgently about averting what he described as potentially significant harm.",
+      "highlight": "as potentially significant harm",
       "source": "The Guardian",
-      "start": 2.0,
-      "end": 7.5
-    },
+      "start": 20.92,
+      "end": 26.42
+    }
+  ],
+  "s9_spacex_wants_to_power_starmind_d": [],
+  "s10_us_parents_sue_google_to_elimina": [
     {
       "type": "reported",
-      "text": "She urged ministers to think harder about how AI could affect youth unemployment, an issue she said got only limited attention in Alan Milburn's review of young people outside work, education or training.",
-      "highlight": "ministers to think harder about how AI could affect youth unemployment",
+      "text": "Lawmakers have also called for an investigation of Google.",
+      "highlight": "an investigation of Google",
       "source": "The Guardian",
-      "start": 34.96,
-      "end": 40.46
+      "start": 26.98,
+      "end": 32.48
     }
   ],
-  "s7_blanchett_winslet_and_mckellen_c": [],
-  "s8_whatever_you_do_with_ai_don_t_us": [
+  "s11_freehand_the_bitter_lesson_comes": [
     {
       "type": "reported",
-      "text": "The man, identified only by his middle name, Kyle, first used AI to polish his photos on Hinge, which he said earned him plenty of matches.",
-      "highlight": "earned him plenty of matches",
-      "source": "TechCrunch",
-      "start": 12.82,
-      "end": 18.32
+      "text": "The idea, called the Bitter Lesson, says knowledge hand-built into AI systems helps early on but is later overtaken by general methods.",
+      "highlight": "knowledge hand-built into AI systems helps early on but is later overtaken by general methods",
+      "source": "arXiv Pre-print",
+      "start": 16.34,
+      "end": 21.84
     }
-  ],
-  "s9_nvidia_backed_sakana_ai_ceo_says": [
-    {
-      "type": "reported",
-      "text": "David Ha, co-founder and chief executive of the Nvidia-backed Japanese startup Sakana AI, says building advanced AI may no longer need to be so costly, CNBC reports.",
-      "highlight": "building advanced AI may no longer need to be so costly, CNBC reports",
-      "source": "CNBC",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "reported",
-      "text": "At the same time, he said, progress in AI is making it more realistic to train such models from the ground up at lower cost, adding that this is now becoming feasible.",
-      "highlight": "progress in AI is making it more realistic to train such models from the ground up at lower cost, adding that this is now becoming feasible",
-      "source": "CNBC",
-      "start": 24.64,
-      "end": 30.14
-    }
-  ],
-  "s10_tencent_launches_chatterfly_voic": [],
-  "s11_eponax_recipes_for_training_and": []
+  ]
 }
