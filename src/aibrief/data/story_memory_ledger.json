@@ -1,157 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "stories": [
-    {
-      "story_id": "story_20261120_traumatized_teens_sue_school_cops_a",
-      "story_chain_id": "chain_global_traumatized_teens_su",
-      "headline": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 75
-    },
-    {
-      "story_id": "story_20261120_nextdc_vows_to_keep_future_datacent",
-      "story_chain_id": "chain_global_nextdc_vows_to_keep_",
-      "headline": "NextDC vows to keep future datacentres away from homes after community backlash in Melbourne",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/australia-news/2026/nov/20/nextdc-vows-to-keep-future-datacentres-away-from-homes-after-community-backlash-in-melbourne"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261120_academic_integrity_matters_but_stud",
-      "story_chain_id": "chain_global_academic_integrity_m",
-      "headline": "Academic integrity matters, but students shouldn’t be penalised for using AI | Letter",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/education/2026/nov/19/academic-integrity-matters-but-students-shouldnt-be-penalised-for-using-ai"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261120_meta_s_ai_agent_muse_is_mixing_up_c",
-      "story_chain_id": "chain_global_meta_s_ai_agent_muse",
-      "headline": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261120_asia_payments_group_launches_ai_com",
-      "story_chain_id": "chain_global_asia_payments_group_",
-      "headline": "Asia payments group launches AI commerce policy initiative",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.techinasia.com/news/asia-payments-group-launches-ai-commerce-policy-initiative"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 70
-    },
-    {
-      "story_id": "story_20261120_india_s_anthropic_question_sharecha",
-      "story_chain_id": "chain_global_india_s_anthropic_qu",
-      "headline": "India’s Anthropic Question, ShareChat’s Turnaround & More",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://inc42.com/buzz/indias-anthropic-question-sharechats-turnaround-more/"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 67
-    },
-    {
-      "story_id": "story_20261120_anthropic_s_australian_data_centre_",
-      "story_chain_id": "chain_global_anthropic_s_australi",
-      "headline": "Anthropic's Australian data centre overwhelmingly opposed by residents",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropics-australian-data-centre-overwhelmingly-opposed-by-residents/articleshow/136010716.cms"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261120_california_investigates_nvidia_over",
-      "story_chain_id": "chain_global_california_investiga",
-      "headline": "California investigates Nvidia over whether chip exports ended up in China",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261120_experts_say_powering_data_centers_u",
-      "story_chain_id": "chain_global_experts_say_powering",
-      "headline": "Experts say powering data centers uses more water than cooling them",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.npr.org/2026/11/20/nx-s1-6045780/experts-say-powering-data-centers-uses-more-water-than-cooling-them"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261120_mind2act_world_a_diagnostic_benchma",
-      "story_chain_id": "chain_global_mind2act_world_a_dia",
-      "headline": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.26444"
-      ],
-      "first_covered": "2026-11-20",
-      "last_major_update": "2026-11-20",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261121_databricks_in_early_talks_to_raise_",
       "story_chain_id": "chain_global_databricks_in_early_",
@@ -2459,6 +2309,171 @@
       ],
       "first_covered": "2026-12-04",
       "last_major_update": "2026-12-04",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261205_bitcoin_drops_below_50_000_for_the_",
+      "story_chain_id": "chain_global_bitcoin_drops_below_",
+      "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261205_business_leaders_warn_ai_boom_could",
+      "story_chain_id": "chain_global_business_leaders_war",
+      "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261205_openai_tells_employees_it_must_lean",
+      "story_chain_id": "chain_global_openai_tells_employe",
+      "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261205_xiaomi_open_sources_xiaomi_robotics",
+      "story_chain_id": "chain_global_xiaomi_open_sources_",
+      "headline": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261205_bitcoin_drops_below_50_000_dollars_",
+      "story_chain_id": "chain_global_bitcoin_drops_below_",
+      "headline": "Bitcoin drops below 50,000 dollars for the first time in 2 years on fears AI will crack its encryption",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/K06ffZ"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 99
+    },
+    {
+      "story_id": "story_20261205_mi6_chief_warns_of_catastrophic_ris",
+      "story_chain_id": "chain_global_mi6_chief_warns_of_c",
+      "headline": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/iH25jo"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261205_ai_and_the_power_to_transform_socie",
+      "story_chain_id": "chain_global_ai_and_the_power_to_",
+      "headline": "AI and the power to transform society",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/mSrisM"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261205_last_minute_scramble_to_inject_more",
+      "story_chain_id": "chain_global_last_minute_scramble",
+      "headline": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/3a6ALw"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261205_openai_s_annualized_revenue_reporte",
+      "story_chain_id": "chain_global_openai_s_annualized_",
+      "headline": "OpenAI’s annualized revenue reportedly hovers at 50 billion dollars",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/axotne"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261205_openai_is_restricting_its_independe",
+      "story_chain_id": "chain_global_openai_is_restrictin",
+      "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/WcY5lQ"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261205_jensen_huang_s_drubbing_in_washingt",
+      "story_chain_id": "chain_global_jensen_huang_s_drubb",
+      "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/GvnUHH"
+      ],
+      "first_covered": "2026-12-05",
+      "last_major_update": "2026-12-05",
       "update_phase": "initial_break",
       "impact_score": 90
     }
