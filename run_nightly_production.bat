@@ -5,9 +5,14 @@ REM Collects the day's AI news, builds today's episode (8-10 stories, topping up
 REM fact-checked stories), renders it, and uploads it to YouTube as PRIVATE with
 REM a scheduled publish at 21:30 IST. YouTube makes it public; the PC can be off.
 REM A late or catch-up run (the PC was asleep at 7 PM) cannot be ready by 9:30 PM:
-REM   started 8 PM to 9:59 PM  -> still builds TODAY's episode, public at 23:59 IST
+REM   started 8 PM to midnight -> still builds TODAY's episode, public at 23:59 IST
 REM                               (or on upload, if the upload finishes after that)
-REM   started 10 PM or later   -> builds tomorrow's episode, public at 09:30 IST
+REM   started midnight to 5 AM -> builds YESTERDAY's episode if it never aired,
+REM                               public on upload; otherwise does nothing
+REM   started 5 AM to 7 PM     -> builds today's episode, public at 21:30 IST
+REM A run never builds tomorrow's episode: on 27 Nov 2026 a 10:20 PM run claimed
+REM 28 Nov instead of the unaired 27 Nov, and an episode built the night before
+REM would miss the next day's news and make the next 7 PM run skip.
 REM Only one production may run at a time: the runs share timings, audio and
 REM metadata files, so a second run started alongside the first corrupts both.
 REM ==============================================================================
@@ -23,8 +28,11 @@ if errorlevel 1 (
     exit /b 0
 )
 
-for /f %%i in ('powershell -NoProfile -Command "if ((Get-Date).Hour -lt 22) { (Get-Date).ToString('yyyy-MM-dd') } else { (Get-Date).AddDays(1).ToString('yyyy-MM-dd') }"') do set EPISODE_DATE=%%i
-for /f %%i in ('powershell -NoProfile -Command "$h = (Get-Date).Hour; if ($h -lt 20) { '21:30' } elseif ($h -lt 22) { '23:59' } else { '09:30' }"') do set PUBLISH_AT=%%i
+REM The aired check further down (after git pull) skips a date that already aired,
+REM so between midnight and 5 AM an already-aired yesterday means nothing to do.
+for /f %%i in ('powershell -NoProfile -Command "if ((Get-Date).Hour -lt 5) { (Get-Date).AddDays(-1).ToString('yyyy-MM-dd') } else { (Get-Date).ToString('yyyy-MM-dd') }"') do set EPISODE_DATE=%%i
+REM 23:59 on yesterday's date is already past, so run_autonomous_brief publishes on upload.
+for /f %%i in ('powershell -NoProfile -Command "$h = (Get-Date).Hour; if ($h -ge 5 -and $h -lt 20) { '21:30' } else { '23:59' }"') do set PUBLISH_AT=%%i
 for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd_HHmm"') do set RUNSTAMP=%%i
 set LOG=out\aibrief\logs\nightly_%RUNSTAMP%.log
 

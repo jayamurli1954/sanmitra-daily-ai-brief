@@ -62,13 +62,14 @@ jobs:
               echo "produce=false" >> "$GITHUB_OUTPUT"
               exit 0
             fi
+            # Past midnight the only episode a run may make is yesterday's. If yesterday
+            # has aired, the aired check below does nothing. Producing the new day's
+            # episode at 3 AM instead (as on 6 Dec 2026) misses that day's news and
+            # makes the 7 PM runs skip it.
             if [ "$NOW" -ge 0000 ] && [ "$NOW" -lt 0500 ]; then
-              YESTERDAY=$(TZ=Asia/Kolkata date -d "yesterday" +%Y-%m-%d)
-              if [ ! -f "src/aibrief/data/aired/$YESTERDAY.json" ]; then
-                echo "[*] Detected unaired episode for $YESTERDAY past midnight ($NOW IST). Producing missed episode for $YESTERDAY."
-                TODAY="$YESTERDAY"
-                echo "today=$TODAY" > "$GITHUB_OUTPUT"
-              fi
+              TODAY=$(TZ=Asia/Kolkata date -d "yesterday" +%Y-%m-%d)
+              echo "[*] Run started past midnight ($NOW IST): only $TODAY may be produced."
+              echo "today=$TODAY" > "$GITHUB_OUTPUT"
             fi
           fi
           if [ -f "src/aibrief/data/aired/$TODAY.json" ] && [ "$FORCE" != "true" ]; then

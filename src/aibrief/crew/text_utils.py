@@ -57,6 +57,14 @@ STOCK_MARKET_TERMS = [
     "misses estimates", "missed estimates", "tops estimates", "topped estimates", "analyst estimates",
     "first-quarter", "second-quarter", "third-quarter", "fourth-quarter", "fiscal quarter",
     "quarterly sales", "revenue forecast", "profit warning",
+    # Credit and bond markets (editor, 2026-11-26: "nab high U.S. credit yields, fund managers
+    # say", "Investors see rising risk of SoftBank default" and "S&P considers Nvidia credit
+    # downgrade" all aired). Bare "default" and "bond" are left out: "on by default".
+    "credit yield", "credit yields", "bond yield", "bond yields", "high-yield", "junk bond",
+    "junk bonds", "bonds", "bond market", "bond markets", "bond sale", "bond issue", "bondholders",
+    "credit downgrade", "credit rating", "credit ratings", "rating downgrade", "downgrades",
+    "credit default", "default risk", "risk of default", "debt default", "credit spreads",
+    "fund managers", "moody's", "fitch",
 ]
 # "Profit" inside these is about the kind of organisation, not its results.
 NOT_RESULTS = re.compile(r"\b(?:non-?profits?|not-for-profit)\b")
@@ -70,7 +78,8 @@ MARKET_MOVES = re.compile(
     r"soar|soars|soared|sink|sinks|sank|slump|slumps|slumped|crash|crashes|crashed|decline|declines|declined|"
     r"tumble|tumbles|tumbled|plunge|plunges|plunged|surge|surges|surged)\b"
     r"|\b(?:overnight|early|late|intraday|pre-market|premarket|after-hours)\s+trad(?:e|ing)\b"
-    r"|\binvestors?\s+(?:shift|shifts|flee|flees|dump|dumps|pile|piles|rush|rushes|sentiment)\b"
+    r"|\binvestors?\s+(?:shift|shifts|flee|flees|dump|dumps|pile|piles|rush|rushes|sentiment|fear|fears|worry|worries)\b"
+    r"|\b(?:risk|risks|chance)\s+of\s+(?:\w+\s+){0,2}default\b"
     r"|\banalysts?\s+warn\b.*\bbloodbath\b"
 )
 
