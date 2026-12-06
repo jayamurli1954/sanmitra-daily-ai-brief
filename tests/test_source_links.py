@@ -62,6 +62,16 @@ class StockMarketTest(unittest.TestCase):
         self.assertFalse(is_stock_market_story("Microsoft unveils Maia 300 chip for its AI services",
                                                "https://techcrunch.com/2026/10/09/microsoft-maia-300-chip"))
 
+    def test_credit_and_bond_stories(self):
+        # All three aired on 26 Nov 2026.
+        for title in ["Beware higher correlation but nab high U.S. credit yields, fund managers say",
+                      "Investors see rising risk of SoftBank default as pressure grows on AI bets",
+                      "S&P considers Nvidia credit downgrade over governance and 'key man' risks"]:
+            self.assertTrue(is_stock_market_story(title), title)
+        for title in ["Chrome turns on Gemini by default", "OpenAI shares details of GPT-6",
+                      "Investors see AI agents as the next platform"]:
+            self.assertFalse(is_stock_market_story(title), title)
+
 
 class WireFeedsTest(unittest.TestCase):
     def test_free_china_asia_india_feeds(self):
