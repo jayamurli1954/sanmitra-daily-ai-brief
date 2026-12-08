@@ -1,0 +1,426 @@
+{
+  "weekly": false,
+  "date": "2026-12-08",
+  "formattedDate": "08 December 2026",
+  "title": "Emergent Launches AI Agents to | Instinct and DoorDash team up for | Inco AI wants to speed up AI | AI News 08 December 2026",
+  "intro": {
+    "durationSeconds": 60,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 08 December 2026. First, today's top headlines: Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media. Instinct and DoorDash team up for agent-led deliveries. Inco AI wants to speed up AI inference using, you guessed it, AI agents. MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs. Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea. Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India. New York Times sues Elon Musk’s AI company for copyright infringement. AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’. OpenAI claims breakthrough on century-old mathematics question. ‘British FBI’ may fall outside freedom of information laws, rights groups warn. And now, the news in brief.",
+    "headlines": [
+      "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+      "Instinct and DoorDash team up for agent-led deliveries",
+      "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+      "Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea",
+      "Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India",
+      "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "OpenAI claims breakthrough on century-old mathematics question",
+      "‘British FBI’ may fall outside freedom of information laws, rights groups warn"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_emergent_launches_ai_agents_to_h",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 99,
+      "durationSeconds": 54,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/cH1Cnf",
+      "researchDesk": "",
+      "script": "Our lead story today. Emergent, a Bengaluru-based startup with an AI platform for building apps and websites, has released two AI agents for small businesses, Analytics India Magazine reports. The agents are meant to help these businesses make video ads and run their social media without hiring marketing staff. The first, Video Agent, turns text prompts into video ads. The second, Social Media Manager, creates and schedules posts on Instagram, Facebook, LinkedIn, YouTube and X. Video Agent can be found under the Video tab on Emergent's platform. Social Media Manager is available to users who have already deployed an app on Emergent. Video Agent handles scripting, visuals and production in a single process. Users can pick from more than 300 templates and upload their brand assets and product images.",
+      "whyThisMatters": "Emergent, a Bengaluru-based startup with an AI platform for building apps and websites, has released two AI agents for small businesses, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s1_cut1.jpg",
+          "badge": "EMERGENT LINE • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_instinct_and_doordash_team_up_fo",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Instinct and DoorDash team up for agent-led deliveries",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/ZBnYi3",
+      "researchDesk": "",
+      "script": "Turning to the United States. DoorDash is partnering with Instinct, TechCrunch reports, in a deal that could bring greater automation to food delivery.",
+      "whyThisMatters": "DoorDash is partnering with Instinct, TechCrunch reports, in a deal that could bring greater automation to food delivery.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Instinct and DoorDash team up for agent-led deliveries",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s2_cut1.jpg",
+          "badge": "DOORDASH • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_inco_ai_wants_to_speed_up_ai_inf",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 52,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/lmN9wJ",
+      "researchDesk": "",
+      "script": "In other news. A new group of startups says it can make AI inference cheaper and faster, and they are relying on AI agents to do it, TechCrunch reports. Inference is the process of running an AI model to produce answers. For companies deploying agents, the most important way to improve performance is to reduce the computing power each task uses. That is difficult to achieve. No single approach works everywhere. Efficiency depends on many factors, including how a model is designed, which chips it runs on and how much memory is available to store its results. The startups aim to get the most performance out of AI chips by adjusting how models run to fit the needs of each task. Agents handle that tuning work.",
+      "whyThisMatters": "A new group of startups says it can make AI inference cheaper and faster, and they are relying on AI agents to do it, TechCrunch reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s3_cut1.jpg",
+          "badge": "TECHCRUNCH • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_minimax_open_sources_mflashkv_sh",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 56,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/qAogXk",
+      "researchDesk": "",
+      "script": "In China. MiniMax has released MFlashKV as open source, TechNode reports. The component is used by the company's M4 model. It stores long-context inference data on solid-state drives, or SSDs, instead of keeping the entire cache in costly high-bandwidth memory, known as HBM. It is designed for long AI agent sessions, where conversation history can take up a lot of accelerator memory and limit how many requests can run at once. According to MiniMax's technical report and code, the system works out which cache blocks it will need two model layers in advance. It then loads them from the drives while computation continues. In a replay test with 768 concurrent sessions, the SSD-based setup delivered throughput equal to 99.3% of an all-HBM setup. The median stayed the same at 14.2 milliseconds per output token.",
+      "whyThisMatters": "MiniMax has released MFlashKV as open source, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s4_cut1.jpg",
+          "badge": "MINIMAX GROUP • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_gov_t_nvidia_join_hands_to_estab",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea",
+      "subheadline": "Source: The Korea Times",
+      "importanceScore": 90,
+      "durationSeconds": 52,
+      "source": "The Korea Times",
+      "sourceUrl": "https://is.gd/8AjYXn",
+      "researchDesk": "",
+      "script": "In Asia. Korea's science ministry said on Tuesday that the government will work with Nvidia to set up a research and development hub, the Korea Times reports. The hub will also test key telecommunications infrastructure for physical artificial intelligence. The two sides signed a memorandum of understanding on cooperation around AI Radio Access Network technology, known as AI-RAN. The signing took place at a telecommunications event in Songdo, just west of Seoul. The facility will be based at Yonsei University in Seoul and will be open to local companies, universities and research institutes. According to the ministry, Nvidia plans to supply the research equipment needed. The hub follows an agreement signed in October last year on the sidelines of the Asia-Pacific Economic Cooperation summit.",
+      "whyThisMatters": "Korea's science ministry said on Tuesday that the government will work with Nvidia to set up a research and development hub, the Korea Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea",
+        "The Korea Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s5_cut1.jpg",
+          "badge": "NVIDIA • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_cyient_semiconductors_taps_cg_se",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/OSF0R8",
+      "researchDesk": "",
+      "script": "Turning to India. Cyient Semiconductors has signed a memorandum of understanding with CG Semi to build a chip manufacturing partnership in India, Analytics India Magazine reports. The work will start with final testing of chips at CG Semi's facility in Sanand, Gujarat. This gives Cyient an India-based option for assembly and testing within its global manufacturing network. CG Semi will invest in testing infrastructure for Cyient's products, with a focus on power and analogue testing platforms. The partnership aims to shorten turnaround times and make supply chains for semiconductor products more resilient. Cyient runs a fabless business model. That means it does not make its own chips. Instead, it relies on outside partners to fabricate, assemble and test them.",
+      "whyThisMatters": "Cyient Semiconductors has signed a memorandum of understanding with CG Semi to build a chip manufacturing partnership in India, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s6_cut1.jpg",
+          "badge": "CYIENT • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_new_york_times_sues_elon_musk_s",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/fTtUIe",
+      "researchDesk": "",
+      "script": "Around the world. The New York Times has filed a copyright lawsuit against Elon Musk's artificial intelligence company, the Guardian reports. The suit was lodged on Monday in federal court in San Francisco and seeks damages running into the billions of dollars. It targets SpaceX Super Intelligence, known as SpaceXSI. The suit alleges that the company used millions of Times articles without permission to train its Grok chatbot. According to the complaint, SpaceXSI infringes the newspaper's copyrights and pulls web traffic away from the Times toward Grok. The paper also says the company actively marketed Grok as a source of news. It says the chatbot reproduces Times reporting word for word, summarises it closely and imitates its writing style.",
+      "whyThisMatters": "The New York Times has filed a copyright lawsuit against Elon Musk's artificial intelligence company, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "New York Times sues Elon Musk’s AI company for copyright infringement",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s7_cut1.jpg",
+          "badge": "ELON MUSK • CONTEXTUAL REPORTING",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_ai_is_helping_people_break_up_an",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 47,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/lupiYt",
+      "researchDesk": "",
+      "script": "Next. Nik Salah is a 25-year-old American actor living in London. When he got a breakup message from someone he was casually dating, it seemed simple enough, if somewhat chilly. The Guardian reports that she wrote that she had been reflecting on their relationship. Nothing had gone wrong, she said, but her feelings for him had shifted. She did not want to stay friends and asked him not to contact her again. She added that this was, quote, \"hard for her to say.\" That claim did not hold up. She had copied the message straight from ChatGPT and forgotten to delete the chatbot's preamble. So the text opened with the AI's own introduction.",
+      "whyThisMatters": "Nik Salah is a 25-year-old American actor living in London.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI is helping people break up - and also driving couples apart: ‘Chat said, don’",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s8_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_openai_claims_breakthrough_on_ce",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "OpenAI claims breakthrough on century-old mathematics question",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/rH7i6O",
+      "researchDesk": "",
+      "script": "Elsewhere. OpenAI says it has settled a question in topology that has puzzled mathematicians for more than a century, the Guardian reports. In a 177-page paper released on Friday, the company says it has disproved the smooth four-dimensional Poincaré conjecture. Its argument rests on showing that a four-dimensional sphere can exist in infinitely many ways. The result has not yet been confirmed, and independent experts will need to check it. If it holds up, it would advance one of the most famous open problems in the field, one that mathematicians have pursued for decades. The claim follows several major mathematical advances this year. They include progress on the Erdös conjecture, the Navier-Stokes problem being resolved and Anthropic solving the Riemann hypothesis. All of those results were later verified.",
+      "whyThisMatters": "OpenAI says it has settled a question in topology that has puzzled mathematicians for more than a century, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "OpenAI claims breakthrough on century-old mathematics question",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s9_cut1.jpg",
+          "badge": "MISSION BAY • OPENAI HEADQUARTERS",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_british_fbi_may_fall_outside_fr",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/MxY4hu",
+      "researchDesk": "",
+      "script": "Also today. Civil liberties campaigners are warning that a proposed national police force could escape freedom of information rules, according to the Guardian. The government has pledged the largest reform of policing in over sixty years. At its centre is a new National Police Service, which has previously been called a British FBI. Rights groups say the government will not confirm whether the Freedom of Information Act would apply to the new body. They fear this could mean more secrecy in some of the most contentious areas of law enforcement. The Home Office wants the service to take charge of counter-terrorism, serious and organised crime, and public order, including the handling of riots. It would also oversee the AI systems and algorithms that police use to pinpoint suspects.",
+      "whyThisMatters": "Civil liberties campaigners are warning that a proposed national police force could escape freedom of information rules, according to the Guardian.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s10_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_vidu_s3_real_time_interaction_ed",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.05429",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. In a paper titled Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming, the researchers describe a family of AI video models built to work live. All of them run on a large mixture-of-experts design, which divides the work among specialised parts of the model. They produce 1080p video in real time on ordinary consumer graphics cards. One model animates characters using speech, text instructions and reference images. During a stream, users can ask the characters to move, handle objects, or change outfits and backdrops. A second model edits live video. It can swap clothing, styles, backgrounds or subjects, edit specific areas and add visual effects. A third turns written game descriptions into playable worlds.",
+      "whyThisMatters": "In a paper titled Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming, the researchers describe a family of AI video models built to work live.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-08/s11_cut1.jpg",
+          "badge": "EDITING • CONTEXTUAL REPORTING",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media. Instinct and DoorDash team up for agent-led deliveries. Inco AI wants to speed up AI inference using, you guessed it, AI agents. MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs. Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea. Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India.",
+    "items": [
+      "✓ Emergent Launches AI Agents to Help SMBs Create ",
+      "✓ Instinct and DoorDash team up for agent-led deli",
+      "✓ Inco AI wants to speed up AI inference using, yo",
+      "✓ MiniMax open-sources MFlashKV, shifting AI infer",
+      "✓ Gov't, Nvidia join hands to establish AI-RAN res",
+      "✓ Cyient Semiconductors Taps CG Semi to Bring Chip",
+      "✓ New York Times sues Elon Musk’s AI company for c"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Emergent Launches AI Agents to Help SMBs Crea",
+    "Instinct and DoorDash team up for agent-led d",
+    "Inco AI wants to speed up AI inference using,",
+    "MiniMax open-sources MFlashKV, shifting AI in",
+    "Gov't, Nvidia join hands to establish AI-RAN ",
+    "Cyient Semiconductors Taps CG Semi to Bring C",
+    "New York Times sues Elon Musk’s AI company fo",
+    "AI is helping people break up - and also driv",
+    "OpenAI claims breakthrough on century-old mat",
+    "‘British FBI’ may fall outside freedom of inf",
+    "Vidu S3: Real-Time Interaction, Editing, and "
+  ],
+  "thumbnail": {
+    "date": "08 DECEMBER 2026",
+    "headline": "EMERGENT LAUNCHES AI AGENTS TO HELP SMBS",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "EMERGENT LAUNCHES AI AGENTS TO HELP",
+      "INSTINCT AND DOORDASH TEAM UP FOR",
+      "INCO AI WANTS TO SPEED UP AI",
+      "MINIMAX OPEN-SOURCES MFLASHKV,"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Emergent Launches AI Agents to | Instinct and DoorDash team up for | Inco AI wants to speed up AI | AI News 08 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 08 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
