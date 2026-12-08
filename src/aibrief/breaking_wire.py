@@ -293,9 +293,14 @@ def _same_story(a: set, b: set) -> bool:
 
 
 def window_start() -> datetime:
-    """21:30 IST on the day of the previous episode (9:30 PM); a run from 8 PM on is for tomorrow."""
+    """21:30 IST on the day before the episode being built (the previous episode's 9:30 PM).
+
+    A run never builds tomorrow's episode (run_nightly_production.bat): from 5 AM to
+    midnight it builds today's, and from midnight to 5 AM yesterday's catch-up.
+    """
     now = datetime.now(IST)
-    prev = now if now.hour >= 20 else now - timedelta(days=1)
+    episode_day = now if now.hour >= 5 else now - timedelta(days=1)
+    prev = episode_day - timedelta(days=1)
     return prev.replace(hour=21, minute=30, second=0, microsecond=0).astimezone(timezone.utc)
 
 
