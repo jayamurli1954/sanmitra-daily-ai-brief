@@ -1,27 +1,48 @@
 {
   "weekly": false,
-  "date": "2026-12-03",
-  "formattedDate": "03 December 2026",
-  "title": "Bengaluru’s Isomorph AI Grabs 3.5 | After Anthropic’s Quantum Warning, | Perplexity caught an autonomous AI | AI News 03 December 2026",
+  "date": "2026-12-09",
+  "formattedDate": "09 December 2026",
+  "title": "Anthropic tries to block Claude AI | 'Machine-speed’ defense: FBI warns | Microsoft calls for AI laws, | AI News 09 December 2026",
   "intro": {
-    "durationSeconds": 54,
+    "durationSeconds": 62,
     "headline": "GLOBAL AI INTELLIGENCE WIRE",
     "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
-    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 03 December 2026. First, today's top headlines: Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production. After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift. Perplexity caught an autonomous AI hacker trying to steal tokens. SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI. Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages. Cyber security and quantum warning. Tech companies issue urgent call for advanced security over AI threat. Xiaomi opens robotics model that edits training scenes across multiple cameras. China’s robotaxi push puts its business models to a new test. Tesla scraps AI4.5 chip over memory bandwidth issues. And now, the news in brief.",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 09 December 2026. First, today's top headlines: Anthropic tries to block Claude AI from being used to crack security systems. 'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. Microsoft calls for AI laws, warning that agents are slipping out of human control. Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding. Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling. Australia latest victim in global surge of AI-fuelled hacks. AI warning from doctors as families blame ChatGPT for sons' deaths. Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3. Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files. What India’s VCs Really Wanted From AI Startups in 2026. And now, the news in brief.",
     "headlines": [
-      "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production",
-      "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
-      "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
-      "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
-      "Cyber security and quantum warning",
-      "Tech companies issue urgent call for advanced security over AI threat",
-      "Xiaomi opens robotics model that edits training scenes across multiple cameras",
-      "China’s robotaxi push puts its business models to a new test",
-      "Tesla scraps AI4.5 chip over memory bandwidth issues"
+      "Anthropic tries to block Claude AI from being used to crack security systems",
+      "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+      "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
+      "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
+      "Australia latest victim in global surge of AI-fuelled hacks",
+      "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3",
+      "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
+      "What India’s VCs Really Wanted From AI Startups in 2026"
     ]
   },
   "transitions": [
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
     {
       "id": "transition_india",
       "region": "INDIA",
@@ -49,289 +70,275 @@
       "title": "NEXT: INDIA & REGIONAL STRATEGY",
       "display": "NEXT: INDIA",
       "durationSeconds": 2
-    },
-    {
-      "id": "transition_china",
-      "region": "CHINA",
-      "title": "NEXT: CHINA & REGIONAL STRATEGY",
-      "display": "NEXT: CHINA",
-      "durationSeconds": 2
-    },
-    {
-      "id": "transition_india",
-      "region": "INDIA",
-      "title": "NEXT: INDIA & REGIONAL STRATEGY",
-      "display": "NEXT: INDIA",
-      "durationSeconds": 2
     }
   ],
   "stories": [
     {
-      "id": "s1_bengaluru_s_isomorph_ai_grabs_3",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s1_anthropic_tries_to_block_claude",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "subheadline": "Source: BBC",
       "importanceScore": 99,
-      "durationSeconds": 49,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/z7MpwY",
+      "durationSeconds": 43,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/XTdYX0",
       "researchDesk": "",
-      "script": "Our lead story today. Isomorph AI, founded in September this year by Saketh BS and Pranay Reddy, has raised 3.5 million dollars in seed funding in a round led by RTP Global with participation from TechU Ventures and some prominent angel investors, including Shaadi.com founder and Shark Tank India investor Anupam Mittal. Saketh, CEO of Isomorph AI, told AIM that tech leaders from several organisations like OpenAI, Google, and Meta from Taiwan, Australia, and San Francisco also joined the fundraising. Isomorph AI lets companies run vibecoded applications and AI agents securely in their own cloud environments. Saketh previously co-founded the retail tech startup Perpule, which was acquired by Amazon in 2021. The company enabled self-checkout in offline retail stores.",
-      "whyThisMatters": "Isomorph AI, founded in September this year by Saketh BS and Pranay Reddy, has raised $3.5 million in seed funding in a round led by RTP Global with participation from TechU Ventures and some prominent angel investors, i",
+      "script": "Our lead story today. Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems. Anthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action. Sam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were \"improving rapidly\" and its safeguards \"need to keep pace\". Cryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.",
+      "whyThisMatters": "Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Break",
-        "Analytics India Magazine"
+        "Anthropic tries to block Claude AI from being used to crack security systems",
+        "BBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s1_cut1.jpg",
-          "badge": "BENGALURU",
+          "image": "aibrief/assets/editorial/2026-12-09/s1_cut1.jpg",
+          "badge": "CLAUDE • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s2_after_anthropic_s_quantum_warnin",
+      "id": "s2_machine_speed_defense_fbi_warns",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
-      "subheadline": "Source: Analytics India Magazine",
+      "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+      "subheadline": "Source: CNBC",
       "importanceScore": 95,
-      "durationSeconds": 51,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/v6LOye",
+      "durationSeconds": 24,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/YOh3ml",
       "researchDesk": "",
-      "script": "Turning to the United States. US cybersecurity agencies have warned that advances in artificial intelligence could pressure cryptographic systems. In a joint statement, the Office of the National Cyber Director, the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) said frontier AI models developed by US companies had demonstrated the ability to solve complex and previously unsolved mathematical problems, with implications for cryptographic systems used to secure communications and critical infrastructure. The agencies consulted with technology companies and concluded that recent AI advances did not pose an “immediate and widespread threat” to cryptography currently in use. However, they said the pace of development made it necessary for the government and industry to upgrade digital infrastructure and cybersecurity capabilities.",
-      "whyThisMatters": "US cybersecurity agencies have warned that advances in artificial intelligence could pressure cryptographic systems.",
+      "script": "Also today. \"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+      "whyThisMatters": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
       "sourceType": "reporting",
       "keyPoints": [
-        "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Sh",
-        "Analytics India Magazine"
+        "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI",
+        "CNBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s2_cut1.jpg",
-          "badge": "LANGUAGES • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-09/s2_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s3_perplexity_caught_an_autonomous",
+      "id": "s3_microsoft_calls_for_ai_laws_warn",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "headline": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "subheadline": "Source: TechCrunch",
       "importanceScore": 95,
       "durationSeconds": 24,
       "source": "TechCrunch",
-      "sourceUrl": "https://is.gd/SRYK9u",
+      "sourceUrl": "https://is.gd/3fQuhd",
       "researchDesk": "",
-      "script": "In other news. The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "whyThisMatters": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "script": "In other news. Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "whyThisMatters": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "Microsoft calls for AI laws, warning that agents are slipping out of human contr",
         "TechCrunch"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s3_cut1.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-09/s3_cut1.jpg",
+          "badge": "SUWON • SAMSUNG DIGITAL CITY HEADQUARTERS",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s4_scaleforce_launches_matrix_os_1",
+      "id": "s4_colossal_ai_developer_hpc_ai_tec",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
-      "subheadline": "Source: Pandaily",
+      "headline": "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
+      "subheadline": "Source: TechNode",
       "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Pandaily",
-      "sourceUrl": "https://is.gd/Gtj19w",
+      "durationSeconds": 44,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/GZ3553",
       "researchDesk": "",
-      "script": "In China. SCALEFORCE launched Matrix OS 1.0 in Beijing on December 1, describing it as an OS-class data platform for physical AI, and announced a partner program for data infrastructure.",
-      "whyThisMatters": "SCALEFORCE launched Matrix OS 1.0 in Beijing on December 1, describing it as an OS-class data platform for physical AI, and announced a partner program for data infrastructure.",
+      "script": "In China. HPC-AI Tech, the developer of Colossal-AI and Open-Sora, has completed a financing round valuing the company at RMB 7.1 billion, or roughly 1 billion dollars . Eleven institutions participated, including smartphone maker OPPO, data-center operator Sinnet and digital publishing company COL Group. Founded in 2021, HPC-AI Tech develops infrastructure for training, fine-tuning and deploying large AI models. Colossal-AI provides distributed training tools, while Open-Sora focuses on video generation. The company also offers inference acceleration, private model deployment and model APIs. Following the financing, HPC-AI Tech plans to focus on infrastructure built around Chinese chips, improving the efficiency and stability of model training and inference.",
+      "whyThisMatters": "HPC-AI Tech, the developer of Colossal-AI and Open-Sora, has completed a financing round valuing the company at RMB 7.1 billion, or roughly $1 billion.",
       "sourceType": "reporting",
       "keyPoints": [
-        "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
-        "Pandaily"
+        "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in",
+        "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s4_cut1.jpg",
-          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-09/s4_cut1.jpg",
+          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s5_gnani_ai_launches_evon_v3_5_lang",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+      "id": "s5_samsung_s_biggest_acquisition_is",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
       "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 90,
-      "durationSeconds": 48,
+      "durationSeconds": 24,
       "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/aGXBhn",
+      "sourceUrl": "https://is.gd/NT0oMz",
       "researchDesk": "",
-      "script": "Turning to India. Bengaluru-based AI company Gnani AI has launched Evon v3.5, a language model built for live customer calls and automated workflows in India. The model supports 30 Indian languages and runs on India-hosted infrastructure. The earlier Evon v3.3 remains available as open weights on the open-source platform Hugging Face. Evon v3.5 has 31.6 billion parameters and is built on chipmaker NVIDIA's Nemotron model. It uses a design that activates only about 3.6 billion parameters for each token, and reasoning can be switched on or off per request. \"The hybrid architecture gives us 30B-class knowledge at the compute of a 3.6B model,\" Bharath Shankar, Co-founder and Chief Product and Engineering Officer at Gnani AI, said.",
-      "whyThisMatters": "Bengaluru-based AI company Gnani AI has launched Evon v3.5, a language model built for live customer calls and automated workflows in India.",
+      "script": "In Asia. Modexus, a leader in thermal management technology and commercial HVAC solutions, has 29 manufacturing facilities across 10 countries in North America, Europe",
+      "whyThisMatters": "Modexus, a leader in thermal management technology and commercial HVAC solutions, has 29 manufacturing facilities across 10 countries in North America, Europe",
       "sourceType": "reporting",
       "keyPoints": [
-        "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+        "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Co",
         "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s5_cut1.jpg",
-          "badge": "MATRIX • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-09/s5_cut1.jpg",
+          "badge": "CNBC • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s6_cyber_security_and_quantum_warni",
-      "region": "WORLD",
-      "category": "WORLD Intelligence",
-      "categoryTag": "WORLD • SPECIAL REPORT",
-      "headline": "Cyber security and quantum warning",
-      "subheadline": "Source: BBC",
+      "id": "s6_australia_latest_victim_in_globa",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Australia latest victim in global surge of AI-fuelled hacks",
+      "subheadline": "Source: The Economic Times",
       "importanceScore": 90,
-      "durationSeconds": 43,
-      "source": "BBC",
-      "sourceUrl": "https://is.gd/J4uayn",
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136579374.cms",
       "researchDesk": "",
-      "script": "Around the world. More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption. For a long time, experts in the field have been warning of the day when quantum computers - very powerful, advanced computers - will break traditional ways of keeping important information safe. The latest call is a reminder that that day is coming - and there are concerns that the speed of AI development might make it sooner than expected. Organisations are being urged to take this seriously, and act now to keep systems safe before it's too late.",
-      "whyThisMatters": "More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption.",
+      "script": "Turning to India. (Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) Woolworths says first of two attacks affected 14 million customers Australia Post says hack exposed data of",
+      "whyThisMatters": "(Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) * Woolworths says first of two attacks affected 14 million customers * Australia Post says hack exposed data of",
       "sourceType": "reporting",
       "keyPoints": [
-        "Cyber security and quantum warning",
-        "BBC"
+        "Australia latest victim in global surge of AI-fuelled hacks",
+        "The Economic Times"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s6_cut1.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-09/s6_cut1.jpg",
+          "badge": "CHATGPT • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s7_tech_companies_issue_urgent_call",
+      "id": "s7_ai_warning_from_doctors_as_famil",
       "region": "WORLD",
       "category": "WORLD Intelligence",
       "categoryTag": "WORLD • SPECIAL REPORT",
-      "headline": "Tech companies issue urgent call for advanced security over AI threat",
+      "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
       "subheadline": "Source: BBC",
       "importanceScore": 90,
-      "durationSeconds": 24,
+      "durationSeconds": 41,
       "source": "BBC",
-      "sourceUrl": "https://is.gd/vib6zR",
+      "sourceUrl": "https://is.gd/8Yqm9C",
       "researchDesk": "",
-      "script": "In other news. Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "whyThisMatters": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "script": "Around the world. The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health. The president of the Royal College of GPs said chatbots can give \"seemingly convincing\" diagnoses that are inaccurate or harmful. It comes as two families have told the BBC about the role they claim ChatGPT played in their sons' deaths.",
+      "whyThisMatters": "The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend Senior doctors have warned of t",
       "sourceType": "reporting",
       "keyPoints": [
-        "Tech companies issue urgent call for advanced security over AI threat",
+        "AI warning from doctors as families blame ChatGPT for sons' deaths",
         "BBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s7_cut1.jpg",
-          "badge": "GEMINI • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-09/s7_cut1.jpg",
+          "badge": "MICROSOFT • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s8_xiaomi_opens_robotics_model_that",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Xiaomi opens robotics model that edits training scenes across multiple cameras",
-      "subheadline": "Source: TechNode",
+      "id": "s8_google_pushes_into_canva_s_turf",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3",
+      "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "TechNode",
-      "sourceUrl": "https://is.gd/yKSGND",
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/Sr6oSl",
       "researchDesk": "",
-      "script": "In China. Xiaomi has released Xiaomi-Robotics-U1, an open-source model that generates and edits scenes viewed through a robot’s head and wrist cameras. The company published model weights, training and inference code, and a technical report on December 2. The 34-billion-parameter model can generate camera views from a robot’s physical state and a scene description, or modify existing […]",
-      "whyThisMatters": "Xiaomi has released Xiaomi-Robotics-U1, an open-source model that generates and edits scenes viewed through a robot’s head and wrist cameras.",
+      "script": "Turning to the United States. Nano Banana 3 allows users to isolate objects in an image through a tap, doodle or text prompt and edit them without changing the rest of the composition.",
+      "whyThisMatters": "Nano Banana 3 allows users to isolate objects in an image through a tap, doodle or text prompt and edit them without changing the rest of the composition.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Xiaomi opens robotics model that edits training scenes across multiple cameras",
-        "TechNode"
+        "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana",
+        "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s8_cut1.jpg",
-          "badge": "TESLA • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-09/s8_cut1.jpg",
+          "badge": "CUPERTINO • APPLE PARK",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s9_china_s_robotaxi_push_puts_its_b",
+      "id": "s9_tencent_workbuddy_can_now_edit_a",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "China’s robotaxi push puts its business models to a new test",
+      "headline": "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
       "subheadline": "Source: TechNode",
       "importanceScore": 90,
       "durationSeconds": 24,
       "source": "TechNode",
-      "sourceUrl": "https://is.gd/PRBIRg",
+      "sourceUrl": "https://is.gd/IDlW9C",
       "researchDesk": "",
-      "script": "Elsewhere. China’s robotaxi industry is moving from trials to commercial deployment, with some companies eyeing overseas markets. On November 3, Baidu unveiled Apollo World, an AI simulation system for autonomous driving. Less than two weeks later, Pony.ai and Toyota began fully driverless bZ4X services in Guangzhou. At XPENG AI Day on November 25, which this reporter […]",
-      "whyThisMatters": "China’s robotaxi industry is moving from trials to commercial deployment, with some companies eyeing overseas markets.",
+      "script": "In China. Tencent’s WorkBuddy AI assistant has added connections to Apple’s Keynote, Pages and Numbers applications, enabling Mac users to read and modify documents through conversational instructions. Changes appear directly in the original application window, with connections handled through Apple’s Model Context Protocol support. For Keynote, WorkBuddy can summarize slides, translate selected text and identify inconsistent figures […]",
+      "whyThisMatters": "Tencent’s WorkBuddy AI assistant has added connections to Apple’s Keynote, Pages and Numbers applications, enabling Mac users to read and modify documents through conversational instructions.",
       "sourceType": "reporting",
       "keyPoints": [
-        "China’s robotaxi push puts its business models to a new test",
+        "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
         "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s9_cut1.jpg",
-          "badge": "NVIDIA • OFFICIAL IMAGE",
+          "image": "aibrief/assets/editorial/2026-12-09/s9_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s10_tesla_scraps_ai4_5_chip_over_mem",
+      "id": "s10_what_india_s_vcs_really_wanted_f",
       "region": "INDIA",
       "category": "INDIA Intelligence",
       "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Tesla scraps AI4.5 chip over memory bandwidth issues",
-      "subheadline": "Source: The Economic Times",
+      "headline": "What India’s VCs Really Wanted From AI Startups in 2026",
+      "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136400029.cms",
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/NdJhi2",
       "researchDesk": "",
-      "script": "Turning to India. Tesla is reviewing whether its AI5 and AI6 chips, originally designed primarily for Optimus robots and data centers, can be adapted for use in vehicles, according to the report.",
-      "whyThisMatters": "Tesla is reviewing whether its AI5 and AI6 chips, originally designed primarily for Optimus robots and data centers, can be adapted for use in vehicles, according to the report.",
+      "script": "Turning to India. In the first nine months of 2026, Indian AI companies raised 1.6 billion dollars , almost double the 822 million dollars raised during the same period last year.",
+      "whyThisMatters": "In the first nine months of 2026, Indian AI companies raised $1.6 billion, almost double the $822 million raised during the same period last year.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Tesla scraps AI4.5 chip over memory bandwidth issues",
-        "The Economic Times"
+        "What India’s VCs Really Wanted From AI Startups in 2026",
+        "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-03/s10_cut1.jpg",
-          "badge": "CAPITOL HILL • FEDERAL REGULATORY COMMITTEE",
+          "image": "aibrief/assets/editorial/2026-12-09/s10_cut1.jpg",
+          "badge": "CANVA • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
@@ -340,15 +347,15 @@
   "recap": {
     "durationSeconds": 12,
     "headline": "TODAY'S CRITICAL DEVELOPMENTS",
-    "script": "To recap today's top stories. Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production. After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift. Perplexity caught an autonomous AI hacker trying to steal tokens. SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI. Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages. Cyber security and quantum warning.",
+    "script": "To recap today's top stories. Anthropic tries to block Claude AI from being used to crack security systems. 'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. Microsoft calls for AI laws, warning that agents are slipping out of human control. Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding. Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling. Australia latest victim in global surge of AI-fuelled hacks.",
     "items": [
-      "✓ Bengaluru’s Isomorph AI Grabs 3.5 million dollar",
-      "✓ After Anthropic’s Quantum Warning, US Urges Tech",
-      "✓ Perplexity caught an autonomous AI hacker trying",
-      "✓ SCALEFORCE Launches Matrix OS 1.0 as an OS-Class",
-      "✓ Gnani AI Launches Evon v3.5 Language Model Suppo",
-      "✓ Cyber security and quantum warning",
-      "✓ Tech companies issue urgent call for advanced se"
+      "✓ Anthropic tries to block Claude AI from being us",
+      "✓ 'Machine-speed’ defense: FBI warns hackers can s",
+      "✓ Microsoft calls for AI laws, warning that agents",
+      "✓ Colossal-AI developer HPC-AI Tech reaches roughl",
+      "✓ Samsung's Biggest Acquisition is a 14.5 billion ",
+      "✓ Australia latest victim in global surge of AI-fu",
+      "✓ AI warning from doctors as families blame ChatGP"
     ]
   },
   "outro": {
@@ -367,31 +374,31 @@
   },
   "ticker": [
     "SanMitra AI News Wire v6.0",
-    "Bengaluru’s Isomorph AI Grabs 3.5 million dol",
-    "After Anthropic’s Quantum Warning, US Urges T",
-    "Perplexity caught an autonomous AI hacker try",
-    "SCALEFORCE Launches Matrix OS 1.0 as an OS-Cl",
-    "Gnani AI Launches Evon v3.5 Language Model Su",
-    "Cyber security and quantum warning",
-    "Tech companies issue urgent call for advanced",
-    "Xiaomi opens robotics model that edits traini",
-    "China’s robotaxi push puts its business model",
-    "Tesla scraps AI4.5 chip over memory bandwidth"
+    "Anthropic tries to block Claude AI from being",
+    "'Machine-speed’ defense: FBI warns hackers ca",
+    "Microsoft calls for AI laws, warning that age",
+    "Colossal-AI developer HPC-AI Tech reaches rou",
+    "Samsung's Biggest Acquisition is a 14.5 billi",
+    "Australia latest victim in global surge of AI",
+    "AI warning from doctors as families blame Cha",
+    "Google Pushes Into Canva’s Turf With Layer-Ba",
+    "Tencent WorkBuddy can now edit Apple Keynote,",
+    "What India’s VCs Really Wanted From AI Startu"
   ],
   "thumbnail": {
-    "date": "03 DECEMBER 2026",
-    "headline": "BENGALURU’S ISOMORPH AI GRABS 3.5 MILLION",
+    "date": "09 DECEMBER 2026",
+    "headline": "ANTHROPIC TRIES TO BLOCK CLAUDE AI FROM",
     "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
     "storyHighlights": [
-      "BENGALURU’S ISOMORPH AI GRABS 3.5",
-      "AFTER ANTHROPIC’S QUANTUM WARNING,",
-      "PERPLEXITY CAUGHT AN AUTONOMOUS AI",
-      "SCALEFORCE LAUNCHES MATRIX OS 1.0"
+      "ANTHROPIC TRIES TO BLOCK CLAUDE AI",
+      "'MACHINE-SPEED’ DEFENSE: FBI WARNS",
+      "MICROSOFT CALLS FOR AI LAWS,",
+      "COLOSSAL-AI DEVELOPER HPC-AI TECH"
     ]
   },
   "youtubeMetadata": {
-    "title": "Bengaluru’s Isomorph AI Grabs 3.5 | After Anthropic’s Quantum Warning, | Perplexity caught an autonomous AI | AI News 03 December 2026",
-    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 03 December 2026.",
+    "title": "Anthropic tries to block Claude AI | 'Machine-speed’ defense: FBI warns | Microsoft calls for AI laws, | AI News 09 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 09 December 2026.",
     "tags": [
       "AI",
       "ArtificialIntelligence",

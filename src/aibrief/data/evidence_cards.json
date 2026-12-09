@@ -1,159 +1,127 @@
 {
-  "s1_agibot_reportedly_raises_billion": [
+  "s1_emergent_launches_ai_agents_to_h": [
     {
-      "type": "compare",
-      "items": [
-        {
-          "shown": "¥60 BILLION",
-          "value": 60.0,
-          "label": "or about 9 billion dollars, TechNode reports…"
-        },
-        {
-          "shown": "¥$9 BILLION",
-          "value": 9.0,
-          "label": "TechNode reports, citing Caijing"
-        }
-      ],
-      "start": 9.28,
-      "end": 14.78
+      "type": "reported",
+      "text": "Emergent, a Bengaluru-based startup with an AI platform for building apps and websites, has released two AI agents for small businesses, Analytics India Magazine reports.",
+      "highlight": "two AI agents for small businesses, Analytics India Magazine reports",
+      "source": "Analytics India Magazine",
+      "start": 2.02,
+      "end": 7.52
     },
     {
       "type": "stat",
-      "shown": "1 BILLION",
-      "label": "and 1",
-      "start": 19.5,
-      "end": 25.0
+      "shown": "300+",
+      "label": "templates",
+      "start": 50.3,
+      "end": 54.94
     }
   ],
-  "s2_once_worth_over_1_billion_dollar": [],
-  "s3_ai_progress_astonishing_driving": [
+  "s2_instinct_and_doordash_team_up_fo": [],
+  "s3_inco_ai_wants_to_speed_up_ai_inf": [
     {
       "type": "reported",
-      "text": "OpenAI's Sam Altman has described progress in artificial intelligence as astonishing, The Economic Times reports.",
-      "highlight": "progress in artificial intelligence as astonishing, The Economic Times reports",
-      "source": "The Economic Times",
+      "text": "A new group of startups says it can make AI inference cheaper and faster, and they are relying on AI agents to do it, TechCrunch reports.",
+      "highlight": "it can make AI inference cheaper and faster",
+      "source": "TechCrunch",
+      "start": 2.0,
+      "end": 7.5
+    }
+  ],
+  "s4_minimax_open_sources_mflashkv_sh": [
+    {
+      "type": "reported",
+      "text": "MiniMax has released MFlashKV as open source, TechNode reports.",
+      "highlight": "MFlashKV as open source, TechNode reports",
+      "source": "TechNode",
+      "start": 2.0,
+      "end": 7.5
+    },
+    {
+      "type": "stat",
+      "shown": "768",
+      "label": "concurrent sessions",
+      "start": 41.94,
+      "end": 47.44
+    }
+  ],
+  "s5_gov_t_nvidia_join_hands_to_estab": [
+    {
+      "type": "dateline",
+      "place": "SEOUL",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
+    },
+    {
+      "type": "reported",
+      "text": "Korea's science ministry said on Tuesday that the government will work with Nvidia to set up a research and development hub, the Korea Times reports.",
+      "highlight": "the government will work with Nvidia to set up a research and development hub, the Korea Times reports",
+      "source": "The Korea Times",
+      "start": 2.0,
+      "end": 7.5
+    }
+  ],
+  "s6_cyient_semiconductors_taps_cg_se": [],
+  "s7_new_york_times_sues_elon_musk_s": [
+    {
+      "type": "dateline",
+      "place": "SAN FRANCISCO",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
+    },
+    {
+      "type": "reported",
+      "text": "The paper also says the company actively marketed Grok as a source of news.",
+      "highlight": "the company actively marketed Grok as a source of news",
+      "source": "The Guardian",
+      "start": 36.02,
+      "end": 41.52
+    }
+  ],
+  "s8_ai_is_helping_people_break_up_an": [
+    {
+      "type": "dateline",
+      "place": "LONDON",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
+    },
+    {
+      "type": "reported",
+      "text": "Nothing had gone wrong, she said, but her feelings for him had shifted.",
+      "highlight": "but her feelings for him had shifted",
+      "source": "The Guardian",
+      "start": 17.2,
+      "end": 22.7
+    },
+    {
+      "type": "quote",
+      "text": "hard for her to say.",
+      "speaker": null,
+      "source": "The Guardian",
+      "start": 28.8,
+      "end": 34.3
+    }
+  ],
+  "s9_openai_claims_breakthrough_on_ce": [
+    {
+      "type": "reported",
+      "text": "OpenAI says it has settled a question in topology that has puzzled mathematicians for more than a century, the Guardian reports.",
+      "highlight": "it has settled a question in topology that has puzzled mathematicians for more than a century, the Guardian reports",
+      "source": "The Guardian",
       "start": 2.0,
       "end": 7.5
     },
     {
       "type": "reported",
-      "text": "Progress sped up sharply this year, he said, and he expects it to quicken again next year, predicting expectations of AI will have completely shifted by the end of 2027.",
-      "highlight": "and he expects it to quicken again next year, predicting expectations of AI will have completely shifted by the end of 2027",
-      "source": "The Economic Times",
-      "start": 16.58,
-      "end": 22.08
-    }
-  ],
-  "s4_alibaba_s_qoder_launches_qbot_a": [],
-  "s5_oci_signs_608_dollars_mil_polysi": [
-    {
-      "type": "stat",
-      "shown": "806.5 BILLION",
-      "label": "won",
-      "start": 4.58,
-      "end": 10.08
-    },
-    {
-      "type": "stat",
-      "shown": "28.5 BILLION",
-      "label": "won",
-      "start": 30.4,
-      "end": 35.9
-    }
-  ],
-  "s6_celonis_unveils_enterprise_ai_pl": [
-    {
-      "type": "dateline",
-      "place": "MUNICH",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "reported",
-      "text": "The software company announced it on December 2 at its annual Celosphere conference in Munich.",
-      "highlight": "it on December 2 at its annual Celosphere conference in Munich",
-      "source": "Analytics India Magazine",
-      "start": 12.16,
-      "end": 17.66
-    },
-    {
-      "type": "reported",
-      "text": "Alongside the platform, Celonis announced Celonis Apollo and Delphi, a new family of specialised foundation models.",
-      "highlight": "Celonis Apollo and Delphi, a new family of specialised foundation models",
-      "source": "Analytics India Magazine",
-      "start": 46.98,
-      "end": 52.48
-    }
-  ],
-  "s7_institute_unsure_ai_assisted_mat": [
-    {
-      "type": "stat",
-      "shown": "£790,000",
-      "label": "to whoever solves the Riemann hypothesis, the…",
-      "start": 17.76,
-      "end": 23.26
-    },
-    {
-      "type": "reported",
-      "text": "In November, Turkish-American mathematician Levent Alpöge said he had solved it with help from an unreleased version of Anthropic's Claude chatbot.",
-      "highlight": "he had solved it with help from an unreleased version of Anthropic's Claude chatbot",
-      "source": "BBC",
-      "start": 25.74,
-      "end": 31.24
-    },
-    {
-      "type": "stat",
-      "shown": "160+",
-      "label": "years",
-      "start": 37.88,
-      "end": 43.38
-    }
-  ],
-  "s8_a_line_in_the_sand_how_andy_bur": [
-    {
-      "type": "dateline",
-      "place": "SILICON VALLEY",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "quote",
-      "text": "draw a line in the sand",
-      "speaker": null,
+      "text": "The claim follows several major mathematical advances this year.",
+      "highlight": "follows several major mathematical advances this year",
       "source": "The Guardian",
-      "start": 6.12,
-      "end": 11.62
-    },
-    {
-      "type": "reported",
-      "text": "Burnham spoke urgently about averting what he described as potentially significant harm.",
-      "highlight": "as potentially significant harm",
-      "source": "The Guardian",
-      "start": 20.92,
-      "end": 26.42
+      "start": 37.78,
+      "end": 43.28
     }
   ],
-  "s9_spacex_wants_to_power_starmind_d": [],
-  "s10_us_parents_sue_google_to_elimina": [
-    {
-      "type": "reported",
-      "text": "Lawmakers have also called for an investigation of Google.",
-      "highlight": "an investigation of Google",
-      "source": "The Guardian",
-      "start": 26.98,
-      "end": 32.48
-    }
-  ],
-  "s11_freehand_the_bitter_lesson_comes": [
-    {
-      "type": "reported",
-      "text": "The idea, called the Bitter Lesson, says knowledge hand-built into AI systems helps early on but is later overtaken by general methods.",
-      "highlight": "knowledge hand-built into AI systems helps early on but is later overtaken by general methods",
-      "source": "arXiv Pre-print",
-      "start": 16.34,
-      "end": 21.84
-    }
-  ]
+  "s10_british_fbi_may_fall_outside_fr": [],
+  "s11_vidu_s3_real_time_interaction_ed": []
 }

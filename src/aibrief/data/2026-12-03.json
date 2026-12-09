@@ -115,7 +115,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s2_cut1.jpg",
-          "badge": "LANGUAGES • OFFICIAL LOGO",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
@@ -142,7 +142,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s3_cut1.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "badge": "PERPLEXITY AI • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
@@ -169,7 +169,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s4_cut1.jpg",
-          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "badge": "MATRIX • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
@@ -196,7 +196,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s5_cut1.jpg",
-          "badge": "MATRIX • OFFICIAL LOGO",
+          "badge": "LANGUAGES • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
@@ -250,7 +250,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s7_cut1.jpg",
-          "badge": "GEMINI • OFFICIAL LOGO",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
           "panDirection": "panLeft"
         }
       ]
@@ -277,7 +277,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s8_cut1.jpg",
-          "badge": "TESLA • OFFICIAL LOGO",
+          "badge": "XIAOMI • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
@@ -304,7 +304,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s9_cut1.jpg",
-          "badge": "NVIDIA • OFFICIAL IMAGE",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
@@ -331,8 +331,35 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-03/s10_cut1.jpg",
-          "badge": "CAPITOL HILL • FEDERAL REGULATORY COMMITTEE",
+          "badge": "TESLA • OFFICIAL LOGO",
           "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_embodiverse_benchmarking_general",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 44,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.04362",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. The researchers introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies.",
+      "whyThisMatters": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodimen",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-03/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
         }
       ]
     }
@@ -376,7 +403,8 @@
     "Tech companies issue urgent call for advanced",
     "Xiaomi opens robotics model that edits traini",
     "China’s robotaxi push puts its business model",
-    "Tesla scraps AI4.5 chip over memory bandwidth"
+    "Tesla scraps AI4.5 chip over memory bandwidth",
+    "EmbodiVerse: Benchmarking General Physical In"
   ],
   "thumbnail": {
     "date": "03 DECEMBER 2026",

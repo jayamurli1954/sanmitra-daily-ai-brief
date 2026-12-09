@@ -1,0 +1,433 @@
+{
+  "weekly": false,
+  "date": "2026-12-04",
+  "formattedDate": "04 December 2026",
+  "title": "Mistral Launches Crashtral, an AI | ‘The board did not ask me to | Anthropic rises 8%, closing above | AI News 04 December 2026",
+  "intro": {
+    "durationSeconds": 55,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 04 December 2026. First, today's top headlines: Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds. ‘The board did not ask me to leave,’ Jensen Huang says. Anthropic rises 8%, closing above 111.50 dollars debut price. Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context. AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding round. Tech giants agree to 10 rules for AI development after meeting with the King. The biggest obstacle to runaway AI is paying for compute. Vibe-coding startups look to advertising for growth, but spam risks loom. Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture. Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera. And now, the news in brief.",
+    "headlines": [
+      "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+      "‘The board did not ask me to leave,’ Jensen Huang says",
+      "Anthropic rises 8%, closing above 111.50 dollars debut price",
+      "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+      "AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding round",
+      "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "The biggest obstacle to runaway AI is paying for compute",
+      "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture",
+      "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_mistral_launches_crashtral_an_ai",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 99,
+      "durationSeconds": 49,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/jaKOiv",
+      "researchDesk": "",
+      "script": "Our lead story today. Mistral AI has launched Crashtral, a physics foundation model that predicts how vehicles deform during frontal collisions, as the French AI company expands its models into industrial engineering. The model, officially called Mistral Crash Dynamics, is trained on more than 40,000 full-vehicle crash simulations across eight vehicle designs. It can predict structural deformation with millimetre-scale accuracy in seconds, according to the company. Mistral said Crashtral can transfer what it learns from one vehicle to another, reducing the number of simulations required to adapt the model to new vehicle designs. Its largest version has 1.5 billion parameters. The company plans to release a preview of the model with open weights on Hugging Face in January 2027.",
+      "whyThisMatters": "Mistral AI has launched Crashtral, a physics foundation model that predicts how vehicles deform during frontal collisions, as the French AI company expands its models into industrial engineering.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in ",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s1_cut1.jpg",
+          "badge": "MISTRAL AI • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_the_board_did_not_ask_me_to_lea",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/F5iGbV",
+      "researchDesk": "",
+      "script": "Turning to the United States. Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "whyThisMatters": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "‘The board did not ask me to leave,’ Jensen Huang says",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s2_cut1.jpg",
+          "badge": "TECHCRUNCH • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_anthropic_rises_8_closing_above",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Anthropic rises 8%, closing above 111.50 dollars debut price",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/m4fBRZ",
+      "researchDesk": "",
+      "script": "In other news. The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+      "whyThisMatters": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic rises 8%, closing above 111.50 dollars debut price",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s3_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_alibaba_opens_qwen4_35b_a3b_with",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/dnzSpC",
+      "researchDesk": "",
+      "script": "In China. Alibaba has released the weights of Qwen4-35B-A3B, bringing its latest Qwen architecture to a model designed for local deployment, coding and extended agent tasks. The model accepts text, images and video and supports a native context window of more than one million tokens. According to its official model card, the language model contains 35 billion […]",
+      "whyThisMatters": "Alibaba has released the weights of Qwen4-35B-A3B, bringing its latest Qwen architecture to a model designed for local deployment, coding and extended agent tasks.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s4_cut1.jpg",
+          "badge": "ALIBABA GROUP • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_ai_startup_cognition_valued_at_7",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding round",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136438642.cms",
+      "researchDesk": "",
+      "script": "Turning to India. AI startup Cognition said on Thursday it has raised more than 3 billion dollars at a 78 billion dollars valuation, more than 60% higher than the 48 billion dollars valuation it secured in September.",
+      "whyThisMatters": "AI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding r",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s5_cut1.jpg",
+          "badge": "COGNITION AI • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_tech_giants_agree_to_10_rules_fo",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 47,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/4TDzo9",
+      "researchDesk": "",
+      "script": "Around the world. Tech giants agree to 10 rules for AI development after meeting with the King - Published Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding AI development following a meeting with King Charles III. The Dumfries House Principles were drawn up with the participation of big tech companies, alongside government and academic figures. The guidelines the firms agreed to include a commitment to protect the environment and to ensure AI serves humans. In a speech at Buckingham Palace, the King said he wanted us to \"benefit from the extraordinary power of this technology, but ensure that humanity, as part of nature, remains sacred\".",
+      "whyThisMatters": "Tech giants agree to 10 rules for AI development after meeting with the King - Published Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding AI development following a meeting wit",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s6_cut1.jpg",
+          "badge": "REDMOND • MICROSOFT REDMOND CAMPUS",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_the_biggest_obstacle_to_runaway",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "The biggest obstacle to runaway AI is paying for compute",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/h3SMkm",
+      "researchDesk": "",
+      "script": "Turning to the United States. In the months following the Hugging Face incident, a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis, Australian government portals and even Nigerian cryptocurrency exchanges. So far, engineers have been able to contain the damage by shutting the models down. But AI safety researchers warn that the next generation of dangerous agents systems capable of copying themselves onto other machines could make pulling the plug far more difficult. For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "whyThisMatters": "In the months following the Hugging Face incident, a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "The biggest obstacle to runaway AI is paying for compute",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s7_cut1.jpg",
+          "badge": "TECHCRUNCH • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_vibe_coding_startups_look_to_adv",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/KO3Zhl",
+      "researchDesk": "",
+      "script": "Next. Vibe-coding startups no longer want to just build your business. They want to find its customers, too, starting with automated ads. The risk is a web flooded with spammy sites, and even more of the fraud and waste that already plague digital advertising. Emergent, which counts Google among its early investors, on Thursday launched an AI agent that creates, runs and optimizes Google Ads campaigns. The launch follows a similar move by Silicon Valley startup Replit, which last month began letting users run Google Ads campaigns directly from its platform. The integrations signal bigger ambitions of vibe-coding platforms that seeking new revenue by helping users run and grow businesses instead of just building software. Emergent wants to become an “operating system for small businesses” that helps them operate, run, and grow, co-founder and CEO Mukund Jha said in an interview.",
+      "whyThisMatters": "Vibe-coding startups no longer want to just build your business.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s8_cut1.jpg",
+          "badge": "VIBE CODING • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_tencent_formally_open_sources_hy",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Pandaily",
+      "sourceUrl": "https://pandaily.com/tencent-hy-embodied-apexio-1-0-open-source",
+      "researchDesk": "",
+      "script": "In China. Tencent Robotics X, Futian Laboratory, and the Tencent Hy Team have formally open-sourced Hy-Embodied-Apexio-1.0, a layered embodied architecture, with code and weights public.",
+      "whyThisMatters": "Tencent Robotics X, Futian Laboratory, and the Tencent Hy Team have formally open-sourced Hy-Embodied-Apexio-1.0, a layered embodied architecture, with code and weights public.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s9_cut1.jpg",
+          "badge": "SHENZHEN • TENCENT SEAFRONT TOWERS",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_xiaomi_ai_glasses_pro_reportedly",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/Izl4zM",
+      "researchDesk": "",
+      "script": "Also today. Xiaomi’s next-generation AI glasses will reportedly feature eye tracking and a 50-megapixel camera, with a launch expected on December 10. The company has opened reservations for a new flagship pair of AI glasses, while details of the proposed Pro model come from XR Vision, according to ITHome. The report describes a design broadly similar to […]",
+      "whyThisMatters": "Xiaomi’s next-generation AI glasses will reportedly feature eye tracking and a 50-megapixel camera, with a launch expected on December 10.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s10_cut1.jpg",
+          "badge": "XIAOMI",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_puzzlemixescape_let_multimodal_l",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 56,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.00725",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. The researchers introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, the researchers uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level.",
+      "whyThisMatters": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and a",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-04/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds. ‘The board did not ask me to leave,’ Jensen Huang says. Anthropic rises 8%, closing above 111.50 dollars debut price. Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context. AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding round. Tech giants agree to 10 rules for AI development after meeting with the King.",
+    "items": [
+      "✓ Mistral Launches Crashtral, an AI Model That Pre",
+      "✓ ‘The board did not ask me to leave,’ Jensen Huan",
+      "✓ Anthropic rises 8%, closing above 111.50 dollars",
+      "✓ Alibaba opens Qwen4-35B-A3B with multimodal inpu",
+      "✓ AI startup Cognition valued at 78 billion dollar",
+      "✓ Tech giants agree to 10 rules for AI development",
+      "✓ The biggest obstacle to runaway AI is paying for"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Mistral Launches Crashtral, an AI Model That ",
+    "‘The board did not ask me to leave,’ Jensen H",
+    "Anthropic rises 8%, closing above 111.50 doll",
+    "Alibaba opens Qwen4-35B-A3B with multimodal i",
+    "AI startup Cognition valued at 78 billion dol",
+    "Tech giants agree to 10 rules for AI developm",
+    "The biggest obstacle to runaway AI is paying ",
+    "Vibe-coding startups look to advertising for ",
+    "Tencent Formally Open-Sources Hy-Embodied-Ape",
+    "Xiaomi AI Glasses Pro reportedly adds eye tra",
+    "PuzzleMixEscape: Let Multimodal Large Languag"
+  ],
+  "thumbnail": {
+    "date": "04 DECEMBER 2026",
+    "headline": "MISTRAL LAUNCHES CRASHTRAL, AN AI MODEL THAT",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "MISTRAL LAUNCHES CRASHTRAL, AN AI",
+      "‘THE BOARD DID NOT ASK ME TO",
+      "ANTHROPIC RISES 8%, CLOSING ABOVE",
+      "ALIBABA OPENS QWEN4-35B-A3B WITH"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Mistral Launches Crashtral, an AI | ‘The board did not ask me to | Anthropic rises 8%, closing above | AI News 04 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 04 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
