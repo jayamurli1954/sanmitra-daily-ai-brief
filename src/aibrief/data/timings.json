@@ -1,41 +1,34 @@
 {
   "intro": {
     "audioFile": "audio/aibrief/s0_intro.mp3",
-    "audioDurationSeconds": 63.72,
-    "sceneDurationSeconds": 64.92,
-    "durationInFrames": 1948,
+    "audioDurationSeconds": 70.34,
+    "sceneDurationSeconds": 71.54,
+    "durationInFrames": 2146,
     "title": "Intro: Today's Biggest AI Developments",
     "voice": "en-US-ChristopherNeural"
   },
-  "s1_emergent_launches_ai_agents_to_h": {
-    "audioFile": "audio/aibrief/s1_s1_emergent_launches_ai_agents_to_h.mp3",
-    "audioDurationSeconds": 55.44,
-    "sceneDurationSeconds": 56.64,
-    "durationInFrames": 1699,
-    "title": "Story 1: Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+  "s1_anthropic_tries_to_block_claude": {
+    "audioFile": "audio/aibrief/s1_s1_anthropic_tries_to_block_claude.mp3",
+    "audioDurationSeconds": 44.9,
+    "sceneDurationSeconds": 46.1,
+    "durationInFrames": 1383,
+    "title": "Story 1: Anthropic tries to block Claude AI from being used to crack security systems",
     "voice": "en-US-AriaNeural"
   },
-  "transition_usa": {
-    "audioFile": "",
-    "audioDurationSeconds": 0.0,
-    "sceneDurationSeconds": 2.0,
-    "durationInFrames": 60,
-    "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
-  },
-  "s2_instinct_and_doordash_team_up_fo": {
-    "audioFile": "audio/aibrief/s2_s2_instinct_and_doordash_team_up_fo.mp3",
-    "audioDurationSeconds": 9.77,
-    "sceneDurationSeconds": 10.97,
-    "durationInFrames": 329,
-    "title": "Story 2: Instinct and DoorDash team up for agent-led deliveries",
+  "s2_machine_speed_defense_fbi_warns": {
+    "audioFile": "audio/aibrief/s2_s2_machine_speed_defense_fbi_warns.mp3",
+    "audioDurationSeconds": 14.35,
+    "sceneDurationSeconds": 15.55,
+    "durationInFrames": 467,
+    "title": "Story 2: 'Machine-speed\u2019 defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
     "voice": "en-US-ChristopherNeural"
   },
-  "s3_inco_ai_wants_to_speed_up_ai_inf": {
-    "audioFile": "audio/aibrief/s3_s3_inco_ai_wants_to_speed_up_ai_inf.mp3",
-    "audioDurationSeconds": 48.0,
-    "sceneDurationSeconds": 49.2,
-    "durationInFrames": 1476,
-    "title": "Story 3: Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "s3_microsoft_calls_for_ai_laws_warn": {
+    "audioFile": "audio/aibrief/s3_s3_microsoft_calls_for_ai_laws_warn.mp3",
+    "audioDurationSeconds": 19.94,
+    "sceneDurationSeconds": 21.14,
+    "durationInFrames": 634,
+    "title": "Story 3: Microsoft calls for AI laws, warning that agents are slipping out of human control",
     "voice": "en-US-AriaNeural"
   },
   "transition_china": {
@@ -45,12 +38,12 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
   },
-  "s4_minimax_open_sources_mflashkv_sh": {
-    "audioFile": "audio/aibrief/s4_s4_minimax_open_sources_mflashkv_sh.mp3",
-    "audioDurationSeconds": 56.57,
-    "sceneDurationSeconds": 57.77,
-    "durationInFrames": 1733,
-    "title": "Story 4: MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+  "s4_colossal_ai_developer_hpc_ai_tec": {
+    "audioFile": "audio/aibrief/s4_s4_colossal_ai_developer_hpc_ai_tec.mp3",
+    "audioDurationSeconds": 51.7,
+    "sceneDurationSeconds": 52.9,
+    "durationInFrames": 1587,
+    "title": "Story 4: Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
     "voice": "en-US-ChristopherNeural"
   },
   "transition_asia": {
@@ -60,12 +53,12 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
   },
-  "s5_gov_t_nvidia_join_hands_to_estab": {
-    "audioFile": "audio/aibrief/s5_s5_gov_t_nvidia_join_hands_to_estab.mp3",
-    "audioDurationSeconds": 52.1,
-    "sceneDurationSeconds": 53.3,
-    "durationInFrames": 1599,
-    "title": "Story 5: Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea",
+  "s5_samsung_s_biggest_acquisition_is": {
+    "audioFile": "audio/aibrief/s5_s5_samsung_s_biggest_acquisition_is.mp3",
+    "audioDurationSeconds": 12.86,
+    "sceneDurationSeconds": 14.06,
+    "durationInFrames": 422,
+    "title": "Story 5: Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
     "voice": "en-US-AriaNeural"
   },
   "transition_india": {
@@ -75,59 +68,66 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
   },
-  "s6_cyient_semiconductors_taps_cg_se": {
-    "audioFile": "audio/aibrief/s6_s6_cyient_semiconductors_taps_cg_se.mp3",
-    "audioDurationSeconds": 51.53,
-    "sceneDurationSeconds": 52.73,
-    "durationInFrames": 1582,
-    "title": "Story 6: Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India",
+  "s6_australia_latest_victim_in_globa": {
+    "audioFile": "audio/aibrief/s6_s6_australia_latest_victim_in_globa.mp3",
+    "audioDurationSeconds": 17.18,
+    "sceneDurationSeconds": 18.38,
+    "durationInFrames": 552,
+    "title": "Story 6: Australia latest victim in global surge of AI-fuelled hacks",
     "voice": "en-US-ChristopherNeural"
   },
-  "s7_new_york_times_sues_elon_musk_s": {
-    "audioFile": "audio/aibrief/s7_s7_new_york_times_sues_elon_musk_s.mp3",
-    "audioDurationSeconds": 48.94,
-    "sceneDurationSeconds": 50.14,
-    "durationInFrames": 1504,
-    "title": "Story 7: New York Times sues Elon Musk\u2019s AI company for copyright infringement",
+  "s7_ai_warning_from_doctors_as_famil": {
+    "audioFile": "audio/aibrief/s7_s7_ai_warning_from_doctors_as_famil.mp3",
+    "audioDurationSeconds": 36.62,
+    "sceneDurationSeconds": 37.82,
+    "durationInFrames": 1135,
+    "title": "Story 7: AI warning from doctors as families blame ChatGPT for sons' deaths",
     "voice": "en-US-AriaNeural"
   },
-  "s8_ai_is_helping_people_break_up_an": {
-    "audioFile": "audio/aibrief/s8_s8_ai_is_helping_people_break_up_an.mp3",
-    "audioDurationSeconds": 42.98,
-    "sceneDurationSeconds": 44.18,
-    "durationInFrames": 1326,
-    "title": "Story 8: AI is helping people break up - and also driving couples apart: \u2018Chat said, don\u2019t cheat on your girlfriend\u2019",
+  "transition_usa": {
+    "audioFile": "",
+    "audioDurationSeconds": 0.0,
+    "sceneDurationSeconds": 2.0,
+    "durationInFrames": 60,
+    "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
+  },
+  "s8_google_pushes_into_canva_s_turf": {
+    "audioFile": "audio/aibrief/s8_s8_google_pushes_into_canva_s_turf.mp3",
+    "audioDurationSeconds": 14.14,
+    "sceneDurationSeconds": 15.34,
+    "durationInFrames": 460,
+    "title": "Story 8: Google Pushes Into Canva\u2019s Turf With Layer-Based AI Image Editing in Nano Banana 3",
     "voice": "en-US-ChristopherNeural"
   },
-  "s9_openai_claims_breakthrough_on_ce": {
-    "audioFile": "audio/aibrief/s9_s9_openai_claims_breakthrough_on_ce.mp3",
-    "audioDurationSeconds": 53.66,
-    "sceneDurationSeconds": 54.86,
-    "durationInFrames": 1646,
-    "title": "Story 9: OpenAI claims breakthrough on century-old mathematics question",
+  "s9_tencent_workbuddy_can_now_edit_a": {
+    "audioFile": "audio/aibrief/s9_s9_tencent_workbuddy_can_now_edit_a.mp3",
+    "audioDurationSeconds": 28.82,
+    "sceneDurationSeconds": 30.02,
+    "durationInFrames": 901,
+    "title": "Story 9: Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
     "voice": "en-US-AriaNeural"
   },
-  "s10_british_fbi_may_fall_outside_fr": {
-    "audioFile": "audio/aibrief/s10_s10_british_fbi_may_fall_outside_fr.mp3",
-    "audioDurationSeconds": 48.46,
-    "sceneDurationSeconds": 49.66,
-    "durationInFrames": 1490,
-    "title": "Story 10: \u2018British FBI\u2019 may fall outside freedom of information laws, rights groups warn",
+  "s10_what_india_s_vcs_really_wanted_f": {
+    "audioFile": "audio/aibrief/s10_s10_what_india_s_vcs_really_wanted_f.mp3",
+    "audioDurationSeconds": 16.78,
+    "sceneDurationSeconds": 17.98,
+    "durationInFrames": 539,
+    "title": "Story 10: What India\u2019s VCs Really Wanted From AI Startups in 2026",
     "voice": "en-US-ChristopherNeural"
   },
-  "s11_vidu_s3_real_time_interaction_ed": {
-    "audioFile": "audio/aibrief/s11_s11_vidu_s3_real_time_interaction_ed.mp3",
-    "audioDurationSeconds": 53.33,
-    "sceneDurationSeconds": 54.53,
-    "durationInFrames": 1636,
-    "title": "Story 11: Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+  "s11_ecos_exploration_calibrated_on_p": {
+    "audioFile": "audio/aibrief/s11_s11_ecos_exploration_calibrated_on_p.mp3",
+    "audioDurationSeconds": 41.95,
+    "sceneDurationSeconds": 43.15,
+    "durationInFrames": 1295,
+    "title": "Story 11: ECOS: Exploration-Calibrated On-Policy Self-Distillation",
     "voice": "en-US-AriaNeural"
   },
   "recap": {
     "audioFile": "audio/aibrief/s_recap.mp3",
-    "audioDurationSeconds": 32.38,
-    "sceneDurationSeconds": 33.58,
-    "durationInFrames": 1007,
+    "audioDurationSeconds": 39.72,
+    "sceneDurationSeconds": 40.92,
+    "durationInFrames": 1228,
     "title": "Headlines Recap: Today's Critical Developments",
     "voice": "en-US-ChristopherNeural"
   },

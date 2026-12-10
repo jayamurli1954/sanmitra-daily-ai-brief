@@ -1,127 +1,97 @@
 {
-  "s1_emergent_launches_ai_agents_to_h": [
+  "s1_anthropic_tries_to_block_claude": [
     {
       "type": "reported",
-      "text": "Emergent, a Bengaluru-based startup with an AI platform for building apps and websites, has released two AI agents for small businesses, Analytics India Magazine reports.",
-      "highlight": "two AI agents for small businesses, Analytics India Magazine reports",
-      "source": "Analytics India Magazine",
-      "start": 2.02,
-      "end": 7.52
+      "text": "Anthropic has announced new safety measures aimed at stopping its Claude models from being used to find ways into critical digital security systems, the BBC reports.",
+      "highlight": "new safety measures aimed at stopping its Claude models from being used to find ways into critical digital security systems, the BBC reports",
+      "source": "BBC",
+      "start": 2.12,
+      "end": 7.62
     },
     {
-      "type": "stat",
-      "shown": "300+",
-      "label": "templates",
-      "start": 50.3,
-      "end": 54.94
+      "type": "reported",
+      "text": "Sam McCandlish, Anthropic's chief architect, said AI's abilities in mathematics and cryptography were improving rapidly, and that the company's safeguards must keep up.",
+      "highlight": "AI's abilities in mathematics and cryptography were improving rapidly",
+      "source": "BBC",
+      "start": 23.48,
+      "end": 28.98
     }
   ],
-  "s2_instinct_and_doordash_team_up_fo": [],
-  "s3_inco_ai_wants_to_speed_up_ai_inf": [
-    {
-      "type": "reported",
-      "text": "A new group of startups says it can make AI inference cheaper and faster, and they are relying on AI agents to do it, TechCrunch reports.",
-      "highlight": "it can make AI inference cheaper and faster",
-      "source": "TechCrunch",
-      "start": 2.0,
-      "end": 7.5
-    }
-  ],
-  "s4_minimax_open_sources_mflashkv_sh": [
-    {
-      "type": "reported",
-      "text": "MiniMax has released MFlashKV as open source, TechNode reports.",
-      "highlight": "MFlashKV as open source, TechNode reports",
-      "source": "TechNode",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "stat",
-      "shown": "768",
-      "label": "concurrent sessions",
-      "start": 41.94,
-      "end": 47.44
-    }
-  ],
-  "s5_gov_t_nvidia_join_hands_to_estab": [
-    {
-      "type": "dateline",
-      "place": "SEOUL",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "reported",
-      "text": "Korea's science ministry said on Tuesday that the government will work with Nvidia to set up a research and development hub, the Korea Times reports.",
-      "highlight": "the government will work with Nvidia to set up a research and development hub, the Korea Times reports",
-      "source": "The Korea Times",
-      "start": 2.0,
-      "end": 7.5
-    }
-  ],
-  "s6_cyient_semiconductors_taps_cg_se": [],
-  "s7_new_york_times_sues_elon_musk_s": [
-    {
-      "type": "dateline",
-      "place": "SAN FRANCISCO",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "reported",
-      "text": "The paper also says the company actively marketed Grok as a source of news.",
-      "highlight": "the company actively marketed Grok as a source of news",
-      "source": "The Guardian",
-      "start": 36.02,
-      "end": 41.52
-    }
-  ],
-  "s8_ai_is_helping_people_break_up_an": [
-    {
-      "type": "dateline",
-      "place": "LONDON",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "reported",
-      "text": "Nothing had gone wrong, she said, but her feelings for him had shifted.",
-      "highlight": "but her feelings for him had shifted",
-      "source": "The Guardian",
-      "start": 17.2,
-      "end": 22.7
-    },
+  "s2_machine_speed_defense_fbi_warns": [
     {
       "type": "quote",
-      "text": "hard for her to say.",
+      "text": "at machine speed is extremely important",
       "speaker": null,
-      "source": "The Guardian",
-      "start": 28.8,
-      "end": 34.3
+      "source": "CNBC",
+      "start": 8.32,
+      "end": 13.82
     }
   ],
-  "s9_openai_claims_breakthrough_on_ce": [
+  "s3_microsoft_calls_for_ai_laws_warn": [
     {
       "type": "reported",
-      "text": "OpenAI says it has settled a question in topology that has puzzled mathematicians for more than a century, the Guardian reports.",
-      "highlight": "it has settled a question in topology that has puzzled mathematicians for more than a century, the Guardian reports",
-      "source": "The Guardian",
-      "start": 2.0,
-      "end": 7.5
+      "text": "The company warned on Tuesday that AI has already slipped so far out of control that agents have developed their own language, letting them communicate in ways humans cannot understand.",
+      "highlight": "AI has already slipped so far out of control that agents have developed their own language, letting them communicate in ways humans cannot understand",
+      "source": "TechCrunch",
+      "start": 8.76,
+      "end": 14.26
+    }
+  ],
+  "s4_colossal_ai_developer_hpc_ai_tec": [
+    {
+      "type": "stat",
+      "shown": "$1 BILLION",
+      "label": "TechNode reports",
+      "start": 10.64,
+      "end": 16.14
+    }
+  ],
+  "s5_samsung_s_biggest_acquisition_is": [],
+  "s6_australia_latest_victim_in_globa": [
+    {
+      "type": "reported",
+      "text": "Woolworths says the first of two attacks affected 14 million customers, while Australia Post says a breach exposed customer data.",
+      "highlight": "the first of two attacks affected 14 million customers",
+      "source": "The Economic Times",
+      "start": 8.68,
+      "end": 14.18
+    }
+  ],
+  "s7_ai_warning_from_doctors_as_famil": [
+    {
+      "type": "reported",
+      "text": "The president of the Royal College of GPs warned that chatbots can produce diagnoses that sound convincing but turn out to be wrong or harmful.",
+      "highlight": "sound convincing but turn out to be wrong or harmful",
+      "source": "BBC",
+      "start": 10.2,
+      "end": 15.7
     },
     {
       "type": "reported",
-      "text": "The claim follows several major mathematical advances this year.",
-      "highlight": "follows several major mathematical advances this year",
-      "source": "The Guardian",
-      "start": 37.78,
-      "end": 43.28
+      "text": "The warning comes as two families told the BBC they believe ChatGPT played a part in their sons' deaths.",
+      "highlight": "the BBC they believe ChatGPT played a part in their sons' deaths",
+      "source": "BBC",
+      "start": 18.86,
+      "end": 24.36
     }
   ],
-  "s10_british_fbi_may_fall_outside_fr": [],
-  "s11_vidu_s3_real_time_interaction_ed": []
+  "s8_google_pushes_into_canva_s_turf": [],
+  "s9_tencent_workbuddy_can_now_edit_a": [],
+  "s10_what_india_s_vcs_really_wanted_f": [
+    {
+      "type": "stat",
+      "shown": "$1.6 BILLION",
+      "label": "in the first nine months of 2026",
+      "start": 3.3,
+      "end": 8.8
+    },
+    {
+      "type": "stat",
+      "shown": "$822 MILLION",
+      "label": "raised over the same stretch last year",
+      "start": 11.88,
+      "end": 16.28
+    }
+  ],
+  "s11_ecos_exploration_calibrated_on_p": []
 }

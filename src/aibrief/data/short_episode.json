@@ -1,189 +1,184 @@
 {
-  "date": "2026-12-08",
-  "dateLabel": "08 DECEMBER 2026",
+  "date": "2026-12-09",
+  "dateLabel": "09 DECEMBER 2026",
   "kicker": "BREAKING",
-  "headline": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+  "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
   "subhead": "",
-  "source": "Source: Analytics India Magazine",
-  "audioFile": "audio/aibrief/short_2026-12-08_lead.mp3",
-  "voiceFrames": 1524,
+  "source": "Source: BBC",
+  "audioFile": "audio/aibrief/short_2026-12-09_lead.mp3",
+  "voiceFrames": 1401,
   "endCardFrames": 75,
   "images": [
     {
-      "src": "aibrief/assets/editorial/2026-12-08/s1_cut1.jpg",
-      "label": "EMERGENT LINE • OFFICIAL IMAGE"
+      "src": "aibrief/assets/editorial/2026-12-09/s1_cut1.jpg",
+      "label": "CLAUDE • OFFICIAL LOGO"
     }
   ],
   "cues": [
     {
-      "text": "Emergent, a",
+      "text": "Anthropic has announced",
       "start": 0,
-      "end": 29
+      "end": 35
     },
     {
-      "text": "Bengaluru-based startup",
-      "start": 29,
-      "end": 64
+      "text": "new safety measures aimed",
+      "start": 35,
+      "end": 80
     },
     {
-      "text": "with an AI platform for",
-      "start": 64,
-      "end": 113
+      "text": "at stopping its Claude",
+      "start": 80,
+      "end": 112
     },
     {
-      "text": "building apps and",
-      "start": 113,
-      "end": 137
+      "text": "models from being used to",
+      "start": 112,
+      "end": 152
     },
     {
-      "text": "websites, has released two",
-      "start": 137,
-      "end": 192
+      "text": "find ways into critical",
+      "start": 152,
+      "end": 184
     },
     {
-      "text": "AI agents for small",
-      "start": 192,
-      "end": 229
+      "text": "digital security systems,",
+      "start": 184,
+      "end": 227
     },
     {
-      "text": "businesses, Analytics",
-      "start": 229,
-      "end": 270
+      "text": "the BBC reports.",
+      "start": 240,
+      "end": 267
     },
     {
-      "text": "India Magazine reports.",
-      "start": 270,
-      "end": 311
+      "text": "The company and its rival",
+      "start": 307,
+      "end": 341
     },
     {
-      "text": "The agents are meant to",
-      "start": 350,
-      "end": 385
+      "text": "OpenAI have both recently",
+      "start": 341,
+      "end": 388
     },
     {
-      "text": "help these businesses make",
-      "start": 385,
-      "end": 421
+      "text": "cautioned that artificial",
+      "start": 388,
+      "end": 424
     },
     {
-      "text": "video ads and run their",
-      "start": 421,
-      "end": 464
+      "text": "intelligence could be",
+      "start": 424,
+      "end": 463
     },
     {
-      "text": "social media without",
-      "start": 464,
+      "text": "turned against newly",
+      "start": 463,
       "end": 491
     },
     {
-      "text": "hiring marketing staff.",
+      "text": "discovered weaknesses",
       "start": 491,
-      "end": 532
+      "end": 520
     },
     {
-      "text": "The first, Video Agent,",
-      "start": 566,
-      "end": 607
+      "text": "across the internet,",
+      "start": 520,
+      "end": 550
     },
     {
-      "text": "turns text prompts into",
-      "start": 619,
-      "end": 653
+      "text": "and have called for urgent",
+      "start": 567,
+      "end": 596
     },
     {
-      "text": "video ads.",
-      "start": 653,
-      "end": 674
+      "text": "action.",
+      "start": 596,
+      "end": 611
     },
     {
-      "text": "The second, Social Media",
-      "start": 697,
-      "end": 747
+      "text": "Sam McCandlish,",
+      "start": 641,
+      "end": 670
     },
     {
-      "text": "Manager, creates and",
-      "start": 747,
-      "end": 794
+      "text": "Anthropic's chief",
+      "start": 686,
+      "end": 703
     },
     {
-      "text": "schedules posts on",
-      "start": 794,
-      "end": 825
+      "text": "architect, said AI's",
+      "start": 703,
+      "end": 752
     },
     {
-      "text": "Instagram, Facebook,",
-      "start": 825,
-      "end": 859
+      "text": "abilities in mathematics",
+      "start": 752,
+      "end": 779
     },
     {
-      "text": "LinkedIn, YouTube and X.",
-      "start": 889,
-      "end": 926
+      "text": "and cryptography were",
+      "start": 779,
+      "end": 824
     },
     {
-      "text": "Video Agent can be found",
-      "start": 926,
-      "end": 973
+      "text": "improving rapidly, and",
+      "start": 824,
+      "end": 870
     },
     {
-      "text": "under the Video tab on",
-      "start": 973,
-      "end": 1009
+      "text": "that the company's",
+      "start": 870,
+      "end": 892
     },
     {
-      "text": "Emergent's platform.",
-      "start": 1009,
-      "end": 1037
+      "text": "safeguards must keep up.",
+      "start": 892,
+      "end": 933
     },
     {
-      "text": "Social Media Manager is",
-      "start": 1069,
-      "end": 1112
+      "text": "Cryptography relies on",
+      "start": 962,
+      "end": 1002
     },
     {
-      "text": "available to users who",
-      "start": 1112,
-      "end": 1150
+      "text": "complex mathematics to",
+      "start": 1002,
+      "end": 1047
     },
     {
-      "text": "have already deployed an",
-      "start": 1150,
-      "end": 1182
+      "text": "shield data from",
+      "start": 1047,
+      "end": 1072
     },
     {
-      "text": "app on Emergent.",
-      "start": 1182,
-      "end": 1211
+      "text": "unauthorised access,",
+      "start": 1072,
+      "end": 1105
     },
     {
-      "text": "Video Agent handles",
-      "start": 1234,
-      "end": 1274
+      "text": "including information held",
+      "start": 1121,
+      "end": 1166
     },
     {
-      "text": "scripting, visuals and",
-      "start": 1274,
-      "end": 1324
+      "text": "or sent by banking apps",
+      "start": 1166,
+      "end": 1207
     },
     {
-      "text": "production in a single",
-      "start": 1324,
-      "end": 1353
-    },
-    {
-      "text": "process.",
-      "start": 1353,
-      "end": 1368
+      "text": "and online databases.",
+      "start": 1207,
+      "end": 1240
     },
     {
       "text": "Watch the full episode on",
-      "start": 1402,
-      "end": 1445
+      "start": 1279,
+      "end": 1322
     },
     {
       "text": "SanMitra AI News Wire.",
-      "start": 1445,
-      "end": 1492
+      "start": 1322,
+      "end": 1369
     }
   ],
   "ctaTitle": "Full episode on YouTube",

@@ -3,2133 +3,1386 @@
     "index": 1,
     "sceneId": "intro",
     "startFrame": 0,
-    "endFrame": 44,
+    "endFrame": 45,
     "startSeconds": 0.0,
-    "endSeconds": 1.48,
+    "endSeconds": 1.5,
     "text": "From the SanMitra Newsroom,"
   },
   {
     "index": 2,
     "sceneId": "intro",
-    "startFrame": 53,
-    "endFrame": 161,
-    "startSeconds": 1.78,
-    "endSeconds": 5.36,
-    "text": "this is the Daily AI Brief for 08 December 2026."
+    "startFrame": 54,
+    "endFrame": 163,
+    "startSeconds": 1.8,
+    "endSeconds": 5.42,
+    "text": "this is the Daily AI Brief for 09 December 2026."
   },
   {
     "index": 3,
     "sceneId": "intro",
-    "startFrame": 186,
-    "endFrame": 247,
-    "startSeconds": 6.2,
-    "endSeconds": 8.22,
+    "startFrame": 197,
+    "endFrame": 249,
+    "startSeconds": 6.56,
+    "endSeconds": 8.3,
     "text": "First, today's top headlines:"
   },
   {
     "index": 4,
     "sceneId": "intro",
-    "startFrame": 265,
-    "endFrame": 369,
-    "startSeconds": 8.84,
-    "endSeconds": 12.3,
-    "text": "Emergent Launches AI Agents to Help SMBs Create Videos"
+    "startFrame": 267,
+    "endFrame": 359,
+    "startSeconds": 8.9,
+    "endSeconds": 11.98,
+    "text": "Anthropic tries to block Claude AI from being used to"
   },
   {
     "index": 5,
     "sceneId": "intro",
-    "startFrame": 369,
-    "endFrame": 410,
-    "startSeconds": 12.3,
-    "endSeconds": 13.68,
-    "text": "and Manage Social Media."
+    "startFrame": 359,
+    "endFrame": 395,
+    "startSeconds": 11.98,
+    "endSeconds": 13.18,
+    "text": "crack security systems."
   },
   {
     "index": 6,
     "sceneId": "intro",
-    "startFrame": 444,
-    "endFrame": 525,
-    "startSeconds": 14.8,
-    "endSeconds": 17.5,
-    "text": "Instinct and DoorDash team up for agent-led deliveries."
+    "startFrame": 423,
+    "endFrame": 533,
+    "startSeconds": 14.1,
+    "endSeconds": 17.76,
+    "text": "'Machine-speed\u2019 defense: FBI warns hackers can strike in"
   },
   {
     "index": 7,
     "sceneId": "intro",
-    "startFrame": 560,
-    "endFrame": 647,
-    "startSeconds": 18.66,
-    "endSeconds": 21.58,
-    "text": "Inco AI wants to speed up AI inference using,"
+    "startFrame": 533,
+    "endFrame": 610,
+    "startSeconds": 17.76,
+    "endSeconds": 20.34,
+    "text": "under three hours as AI speeds up attacks."
   },
   {
     "index": 8,
     "sceneId": "intro",
-    "startFrame": 660,
-    "endFrame": 704,
-    "startSeconds": 22.0,
-    "endSeconds": 23.48,
-    "text": "you guessed it, AI agents."
+    "startFrame": 645,
+    "endFrame": 703,
+    "startSeconds": 21.5,
+    "endSeconds": 23.44,
+    "text": "Microsoft calls for AI laws,"
   },
   {
     "index": 9,
     "sceneId": "intro",
-    "startFrame": 738,
-    "endFrame": 789,
-    "startSeconds": 24.6,
-    "endSeconds": 26.3,
-    "text": "MiniMax open-."
+    "startFrame": 716,
+    "endFrame": 784,
+    "startSeconds": 23.86,
+    "endSeconds": 26.12,
+    "text": "warning that agents are slipping out of human control."
   },
   {
     "index": 10,
     "sceneId": "intro",
-    "startFrame": 789,
-    "endFrame": 917,
-    "startSeconds": 26.3,
-    "endSeconds": 30.58,
-    "text": "Gov't, Nvidia join hands to establish AI-RAN research"
+    "startFrame": 808,
+    "endFrame": 934,
+    "startSeconds": 26.94,
+    "endSeconds": 31.14,
+    "text": "Colossal-AI developer HPC-AI Tech reaches roughly 1"
   },
   {
     "index": 11,
     "sceneId": "intro",
-    "startFrame": 917,
-    "endFrame": 958,
-    "startSeconds": 30.58,
-    "endSeconds": 31.94,
-    "text": "and testing hub in Korea."
+    "startFrame": 934,
+    "endFrame": 999,
+    "startSeconds": 31.14,
+    "endSeconds": 33.3,
+    "text": "billion dollars valuation in new funding."
   },
   {
     "index": 12,
     "sceneId": "intro",
-    "startFrame": 994,
-    "endFrame": 1099,
-    "startSeconds": 33.14,
-    "endSeconds": 36.62,
-    "text": "Cyient Semiconductors Taps CG Semi to Bring Chip Testing"
+    "startFrame": 1030,
+    "endFrame": 1135,
+    "startSeconds": 34.34,
+    "endSeconds": 37.84,
+    "text": "Samsung's Biggest Acquisition is a 14.5 billion dollars"
   },
   {
     "index": 13,
     "sceneId": "intro",
-    "startFrame": 1099,
-    "endFrame": 1115,
-    "startSeconds": 36.62,
-    "endSeconds": 37.18,
-    "text": "to India."
+    "startFrame": 1135,
+    "endFrame": 1201,
+    "startSeconds": 37.84,
+    "endSeconds": 40.02,
+    "text": "Bet on AI Data Centre Cooling."
   },
   {
     "index": 14,
     "sceneId": "intro",
-    "startFrame": 1147,
-    "endFrame": 1244,
-    "startSeconds": 38.22,
-    "endSeconds": 41.46,
-    "text": "New York Times sues Elon Musk\u2019s AI company for copyright"
+    "startFrame": 1231,
+    "endFrame": 1327,
+    "startSeconds": 41.02,
+    "endSeconds": 44.22,
+    "text": "Australia latest victim in global surge of AI-fuelled"
   },
   {
     "index": 15,
     "sceneId": "intro",
-    "startFrame": 1244,
-    "endFrame": 1260,
-    "startSeconds": 41.46,
-    "endSeconds": 42.0,
-    "text": "infringement."
+    "startFrame": 1327,
+    "endFrame": 1333,
+    "startSeconds": 44.22,
+    "endSeconds": 44.44,
+    "text": "hacks."
   },
   {
     "index": 16,
     "sceneId": "intro",
-    "startFrame": 1293,
-    "endFrame": 1393,
-    "startSeconds": 43.1,
-    "endSeconds": 46.42,
-    "text": "AI is helping people break up - and also driving couples"
+    "startFrame": 1359,
+    "endFrame": 1475,
+    "startSeconds": 45.3,
+    "endSeconds": 49.18,
+    "text": "AI warning from doctors as families blame ChatGPT for"
   },
   {
     "index": 17,
     "sceneId": "intro",
-    "startFrame": 1393,
-    "endFrame": 1479,
-    "startSeconds": 46.42,
-    "endSeconds": 49.3,
-    "text": "apart: \u2018Chat said, don\u2019t cheat on your girlfriend\u2019."
+    "startFrame": 1475,
+    "endFrame": 1493,
+    "startSeconds": 49.18,
+    "endSeconds": 49.76,
+    "text": "sons' deaths."
   },
   {
     "index": 18,
     "sceneId": "intro",
-    "startFrame": 1510,
-    "endFrame": 1597,
-    "startSeconds": 50.32,
-    "endSeconds": 53.24,
-    "text": "OpenAI claims breakthrough on century-old mathematics"
+    "startFrame": 1514,
+    "endFrame": 1613,
+    "startSeconds": 50.48,
+    "endSeconds": 53.76,
+    "text": "Google Pushes Into Canva\u2019s Turf With Layer-Based AI"
   },
   {
     "index": 19,
     "sceneId": "intro",
-    "startFrame": 1597,
-    "endFrame": 1613,
-    "startSeconds": 53.24,
-    "endSeconds": 53.76,
-    "text": "question."
+    "startFrame": 1613,
+    "endFrame": 1679,
+    "startSeconds": 53.76,
+    "endSeconds": 55.98,
+    "text": "Image Editing in Nano Banana 3."
   },
   {
     "index": 20,
     "sceneId": "intro",
-    "startFrame": 1637,
-    "endFrame": 1741,
-    "startSeconds": 54.56,
-    "endSeconds": 58.04,
-    "text": "\u2018British FBI\u2019 may fall outside freedom of information"
+    "startFrame": 1705,
+    "endFrame": 1778,
+    "startSeconds": 56.84,
+    "endSeconds": 59.28,
+    "text": "Tencent WorkBuddy can now edit Apple Keynote,"
   },
   {
     "index": 21,
     "sceneId": "intro",
-    "startFrame": 1741,
-    "endFrame": 1798,
-    "startSeconds": 58.04,
-    "endSeconds": 59.94,
-    "text": "laws, rights groups warn."
+    "startFrame": 1794,
+    "endFrame": 1834,
+    "startSeconds": 59.8,
+    "endSeconds": 61.14,
+    "text": "Pages and Numbers files."
   },
   {
     "index": 22,
     "sceneId": "intro",
-    "startFrame": 1823,
-    "endFrame": 1876,
-    "startSeconds": 60.76,
-    "endSeconds": 62.54,
-    "text": "And now, the news in brief."
+    "startFrame": 1872,
+    "endFrame": 1995,
+    "startSeconds": 62.4,
+    "endSeconds": 66.5,
+    "text": "What India\u2019s VCs Really Wanted From AI Startups in 2026."
   },
   {
     "index": 23,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 1948,
-    "endFrame": 1986,
-    "startSeconds": 64.92,
-    "endSeconds": 66.2,
-    "text": "Our lead story today."
+    "sceneId": "intro",
+    "startFrame": 2030,
+    "endFrame": 2075,
+    "startSeconds": 67.68,
+    "endSeconds": 69.16,
+    "text": "And now, the news in brief."
   },
   {
     "index": 24,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2014,
-    "endFrame": 2116,
-    "startSeconds": 67.14,
-    "endSeconds": 70.52,
-    "text": "Emergent, a Bengaluru-based startup with an AI platform"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2146,
+    "endFrame": 2185,
+    "startSeconds": 71.54,
+    "endSeconds": 72.82,
+    "text": "Our lead story today."
   },
   {
     "index": 25,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2116,
-    "endFrame": 2158,
-    "startSeconds": 70.52,
-    "endSeconds": 71.92,
-    "text": "for building apps and websites,"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2216,
+    "endFrame": 2300,
+    "startSeconds": 73.86,
+    "endSeconds": 76.68,
+    "text": "Anthropic has announced new safety measures aimed at"
   },
   {
     "index": 26,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2178,
-    "endFrame": 2258,
-    "startSeconds": 72.6,
-    "endSeconds": 75.28,
-    "text": "has released two AI agents for small businesses,"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2300,
+    "endFrame": 2381,
+    "startSeconds": 76.68,
+    "endSeconds": 79.36,
+    "text": "stopping its Claude models from being used to find ways"
   },
   {
     "index": 27,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2273,
-    "endFrame": 2326,
-    "startSeconds": 75.78,
-    "endSeconds": 77.52,
-    "text": "Analytics India Magazine reports."
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2381,
+    "endFrame": 2440,
+    "startSeconds": 79.36,
+    "endSeconds": 81.32,
+    "text": "into critical digital security systems,"
   },
   {
     "index": 28,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2363,
-    "endFrame": 2446,
-    "startSeconds": 78.78,
-    "endSeconds": 81.52,
-    "text": "The agents are meant to help these businesses make video"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2452,
+    "endFrame": 2480,
+    "startSeconds": 81.74,
+    "endSeconds": 82.66,
+    "text": "the BBC reports."
   },
   {
     "index": 29,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2446,
-    "endFrame": 2532,
-    "startSeconds": 81.52,
-    "endSeconds": 84.4,
-    "text": "ads and run their social media without hiring marketing"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2518,
+    "endFrame": 2601,
+    "startSeconds": 83.94,
+    "endSeconds": 86.7,
+    "text": "The company and its rival OpenAI have both recently"
   },
   {
     "index": 30,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2532,
-    "endFrame": 2545,
-    "startSeconds": 84.4,
-    "endSeconds": 84.84,
-    "text": "staff."
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2601,
+    "endFrame": 2684,
+    "startSeconds": 86.7,
+    "endSeconds": 89.46,
+    "text": "cautioned that artificial intelligence could be turned"
   },
   {
     "index": 31,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2578,
-    "endFrame": 2621,
-    "startSeconds": 85.94,
-    "endSeconds": 87.38,
-    "text": "The first, Video Agent,"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2684,
+    "endFrame": 2762,
+    "startSeconds": 89.46,
+    "endSeconds": 92.08,
+    "text": "against newly discovered weaknesses across the internet,"
   },
   {
     "index": 32,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2631,
-    "endFrame": 2687,
-    "startSeconds": 87.7,
-    "endSeconds": 89.58,
-    "text": "turns text prompts into video ads."
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2780,
+    "endFrame": 2824,
+    "startSeconds": 92.66,
+    "endSeconds": 94.12,
+    "text": "and have called for urgent action."
   },
   {
     "index": 33,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2712,
-    "endFrame": 2776,
-    "startSeconds": 90.4,
-    "endSeconds": 92.54,
-    "text": "The second, Social Media Manager,"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2857,
+    "endFrame": 2928,
+    "startSeconds": 95.22,
+    "endSeconds": 97.6,
+    "text": "Sam McCandlish, Anthropic's chief architect,"
   },
   {
     "index": 34,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2792,
-    "endFrame": 2847,
-    "startSeconds": 93.06,
-    "endSeconds": 94.9,
-    "text": "creates and schedules posts on Instagram,"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 2945,
+    "endFrame": 3037,
+    "startSeconds": 98.16,
+    "endSeconds": 101.24,
+    "text": "said AI's abilities in mathematics and cryptography were"
   },
   {
     "index": 35,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2847,
-    "endFrame": 2939,
-    "startSeconds": 94.9,
-    "endSeconds": 97.98,
-    "text": "Facebook, LinkedIn, YouTube and X."
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 3037,
+    "endFrame": 3113,
+    "startSeconds": 101.24,
+    "endSeconds": 103.78,
+    "text": "improving rapidly, and that the company's safeguards"
   },
   {
     "index": 36,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 2939,
-    "endFrame": 3023,
-    "startSeconds": 97.98,
-    "endSeconds": 100.76,
-    "text": "Video Agent can be found under the Video tab on"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 3113,
+    "endFrame": 3143,
+    "startSeconds": 103.78,
+    "endSeconds": 104.76,
+    "text": "must keep up."
   },
   {
     "index": 37,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3023,
-    "endFrame": 3047,
-    "startSeconds": 100.76,
-    "endSeconds": 101.56,
-    "text": "Emergent's platform."
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 3171,
+    "endFrame": 3266,
+    "startSeconds": 105.7,
+    "endSeconds": 108.88,
+    "text": "Cryptography relies on complex mathematics to shield"
   },
   {
     "index": 38,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3080,
-    "endFrame": 3167,
-    "startSeconds": 102.68,
-    "endSeconds": 105.58,
-    "text": "Social Media Manager is available to users who have"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 3266,
+    "endFrame": 3318,
+    "startSeconds": 108.88,
+    "endSeconds": 110.6,
+    "text": "data from unauthorised access,"
   },
   {
     "index": 39,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3167,
-    "endFrame": 3226,
-    "startSeconds": 105.58,
-    "endSeconds": 107.52,
-    "text": "already deployed an app on Emergent."
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 3334,
+    "endFrame": 3428,
+    "startSeconds": 111.14,
+    "endSeconds": 114.26,
+    "text": "including information held or sent by banking apps and"
   },
   {
     "index": 40,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3245,
-    "endFrame": 3298,
-    "startSeconds": 108.16,
-    "endSeconds": 109.94,
-    "text": "Video Agent handles scripting,"
+    "sceneId": "s1_anthropic_tries_to_block_claude",
+    "startFrame": 3428,
+    "endFrame": 3453,
+    "startSeconds": 114.26,
+    "endSeconds": 115.1,
+    "text": "online databases."
   },
   {
     "index": 41,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3313,
-    "endFrame": 3382,
-    "startSeconds": 110.42,
-    "endSeconds": 112.74,
-    "text": "visuals and production in a single process."
-  },
-  {
-    "index": 42,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3412,
-    "endFrame": 3510,
-    "startSeconds": 113.74,
-    "endSeconds": 117.0,
-    "text": "Users can pick from more than 300 templates and upload"
-  },
-  {
-    "index": 43,
-    "sceneId": "s1_emergent_launches_ai_agents_to_h",
-    "startFrame": 3510,
-    "endFrame": 3574,
-    "startSeconds": 117.0,
-    "endSeconds": 119.14,
-    "text": "their brand assets and product images."
-  },
-  {
-    "index": 44,
-    "sceneId": "s2_instinct_and_doordash_team_up_fo",
-    "startFrame": 3707,
-    "endFrame": 3752,
-    "startSeconds": 123.56,
-    "endSeconds": 125.08,
-    "text": "Turning to the United States."
-  },
-  {
-    "index": 45,
-    "sceneId": "s2_instinct_and_doordash_team_up_fo",
-    "startFrame": 3778,
-    "endFrame": 3835,
-    "startSeconds": 125.92,
-    "endSeconds": 127.84,
-    "text": "DoorDash is partnering with Instinct,"
-  },
-  {
-    "index": 46,
-    "sceneId": "s2_instinct_and_doordash_team_up_fo",
-    "startFrame": 3847,
-    "endFrame": 3922,
-    "startSeconds": 128.22,
-    "endSeconds": 130.74,
-    "text": "TechCrunch reports, in a deal that could bring greater"
-  },
-  {
-    "index": 47,
-    "sceneId": "s2_instinct_and_doordash_team_up_fo",
-    "startFrame": 3922,
-    "endFrame": 3967,
-    "startSeconds": 130.74,
-    "endSeconds": 132.24,
-    "text": "automation to food delivery."
-  },
-  {
-    "index": 48,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4036,
-    "endFrame": 4059,
-    "startSeconds": 134.53,
-    "endSeconds": 135.31,
-    "text": "In other news."
-  },
-  {
-    "index": 49,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4077,
-    "endFrame": 4169,
-    "startSeconds": 135.89,
-    "endSeconds": 138.97,
-    "text": "A new group of startups says it can make AI inference"
-  },
-  {
-    "index": 50,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4169,
-    "endFrame": 4275,
-    "startSeconds": 138.97,
-    "endSeconds": 142.51,
-    "text": "cheaper and faster, and they are relying on AI agents to"
-  },
-  {
-    "index": 51,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4275,
-    "endFrame": 4316,
-    "startSeconds": 142.51,
-    "endSeconds": 143.85,
-    "text": "do it, TechCrunch reports."
-  },
-  {
-    "index": 52,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4350,
-    "endFrame": 4436,
-    "startSeconds": 144.99,
-    "endSeconds": 147.87,
-    "text": "Inference is the process of running an AI model to"
-  },
-  {
-    "index": 53,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4436,
-    "endFrame": 4456,
-    "startSeconds": 147.87,
-    "endSeconds": 148.55,
-    "text": "produce answers."
-  },
-  {
-    "index": 54,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4495,
-    "endFrame": 4538,
-    "startSeconds": 149.83,
-    "endSeconds": 151.25,
-    "text": "For companies deploying agents,"
-  },
-  {
-    "index": 55,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4552,
-    "endFrame": 4630,
-    "startSeconds": 151.75,
-    "endSeconds": 154.35,
-    "text": "the most important way to improve performance is to"
-  },
-  {
-    "index": 56,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4630,
-    "endFrame": 4697,
-    "startSeconds": 154.35,
-    "endSeconds": 156.57,
-    "text": "reduce the computing power each task uses."
-  },
-  {
-    "index": 57,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4723,
-    "endFrame": 4772,
-    "startSeconds": 157.43,
-    "endSeconds": 159.07,
-    "text": "That is difficult to achieve."
-  },
-  {
-    "index": 58,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4801,
-    "endFrame": 4861,
-    "startSeconds": 160.03,
-    "endSeconds": 162.03,
-    "text": "No single approach works everywhere."
-  },
-  {
-    "index": 59,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4893,
-    "endFrame": 4953,
-    "startSeconds": 163.11,
-    "endSeconds": 165.09,
-    "text": "Efficiency depends on many factors,"
-  },
-  {
-    "index": 60,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 4966,
-    "endFrame": 5015,
-    "startSeconds": 165.53,
-    "endSeconds": 167.17,
-    "text": "including how a model is designed,"
-  },
-  {
-    "index": 61,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 5029,
-    "endFrame": 5108,
-    "startSeconds": 167.63,
-    "endSeconds": 170.25,
-    "text": "which chips it runs on and how much memory is available"
-  },
-  {
-    "index": 62,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 5108,
-    "endFrame": 5144,
-    "startSeconds": 170.25,
-    "endSeconds": 171.47,
-    "text": "to store its results."
-  },
-  {
-    "index": 63,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 5179,
-    "endFrame": 5256,
-    "startSeconds": 172.63,
-    "endSeconds": 175.21,
-    "text": "The startups aim to get the most performance out of AI"
-  },
-  {
-    "index": 64,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 5256,
-    "endFrame": 5347,
-    "startSeconds": 175.21,
-    "endSeconds": 178.23,
-    "text": "chips by adjusting how models run to fit the needs of"
-  },
-  {
-    "index": 65,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 5347,
-    "endFrame": 5362,
-    "startSeconds": 178.23,
-    "endSeconds": 178.75,
-    "text": "each task."
-  },
-  {
-    "index": 66,
-    "sceneId": "s3_inco_ai_wants_to_speed_up_ai_inf",
-    "startFrame": 5394,
-    "endFrame": 5444,
-    "startSeconds": 179.81,
-    "endSeconds": 181.45,
-    "text": "Agents handle that tuning work."
-  },
-  {
-    "index": 67,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 5572,
-    "endFrame": 5595,
-    "startSeconds": 185.73,
-    "endSeconds": 186.49,
-    "text": "In China."
-  },
-  {
-    "index": 68,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 5620,
-    "endFrame": 5731,
-    "startSeconds": 187.33,
-    "endSeconds": 191.03,
-    "text": "MiniMax has released MFlashKV as open ."
-  },
-  {
-    "index": 69,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 5731,
-    "endFrame": 5809,
-    "startSeconds": 191.03,
-    "endSeconds": 193.63,
-    "text": "The component is used by the company's M4 model."
-  },
-  {
-    "index": 70,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 5840,
-    "endFrame": 5926,
-    "startSeconds": 194.67,
-    "endSeconds": 197.55,
-    "text": "It stores long-context inference data on solid-state"
-  },
-  {
-    "index": 71,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 5926,
-    "endFrame": 6045,
-    "startSeconds": 197.55,
-    "endSeconds": 201.51,
-    "text": "drives, or SSDs, instead of keeping the entire cache in"
-  },
-  {
-    "index": 72,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6045,
-    "endFrame": 6125,
-    "startSeconds": 201.51,
-    "endSeconds": 204.17,
-    "text": "costly high-bandwidth memory, known as HBM."
-  },
-  {
-    "index": 73,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6154,
-    "endFrame": 6228,
-    "startSeconds": 205.13,
-    "endSeconds": 207.59,
-    "text": "It is designed for long AI agent sessions,"
-  },
-  {
-    "index": 74,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6228,
-    "endFrame": 6309,
-    "startSeconds": 207.59,
-    "endSeconds": 210.29,
-    "text": "where conversation history can take up a lot of"
-  },
-  {
-    "index": 75,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6309,
-    "endFrame": 6393,
-    "startSeconds": 210.29,
-    "endSeconds": 213.11,
-    "text": "accelerator memory and limit how many requests can run"
-  },
-  {
-    "index": 76,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6393,
-    "endFrame": 6404,
-    "startSeconds": 213.11,
-    "endSeconds": 213.47,
-    "text": "at once."
-  },
-  {
-    "index": 77,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6428,
-    "endFrame": 6513,
-    "startSeconds": 214.25,
-    "endSeconds": 217.11,
-    "text": "According to MiniMax's technical report and code,"
-  },
-  {
-    "index": 78,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6524,
-    "endFrame": 6604,
-    "startSeconds": 217.45,
-    "endSeconds": 220.15,
-    "text": "the system works out which cache blocks it will need two"
-  },
-  {
-    "index": 79,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6604,
-    "endFrame": 6639,
-    "startSeconds": 220.15,
-    "endSeconds": 221.29,
-    "text": "model layers in advance."
-  },
-  {
-    "index": 80,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6676,
-    "endFrame": 6739,
-    "startSeconds": 222.53,
-    "endSeconds": 224.63,
-    "text": "It then loads them from the drives while computation"
-  },
-  {
-    "index": 81,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6739,
-    "endFrame": 6766,
-    "startSeconds": 224.63,
-    "endSeconds": 225.55,
-    "text": "continues."
-  },
-  {
-    "index": 82,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6791,
-    "endFrame": 6898,
-    "startSeconds": 226.37,
-    "endSeconds": 229.95,
-    "text": "In a replay test with 768 concurrent sessions,"
-  },
-  {
-    "index": 83,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 6915,
-    "endFrame": 7040,
-    "startSeconds": 230.51,
-    "endSeconds": 234.65,
-    "text": "the SSD-based setup delivered throughput equal to 99.3%"
-  },
-  {
-    "index": 84,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 7040,
-    "endFrame": 7082,
-    "startSeconds": 234.65,
-    "endSeconds": 236.05,
-    "text": "of an all-HBM setup."
-  },
-  {
-    "index": 85,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 7113,
-    "endFrame": 7215,
-    "startSeconds": 237.09,
-    "endSeconds": 240.49,
-    "text": "The median stayed the same at 14.2 milliseconds per"
-  },
-  {
-    "index": 86,
-    "sceneId": "s4_minimax_open_sources_mflashkv_sh",
-    "startFrame": 7215,
-    "endFrame": 7237,
-    "startSeconds": 240.49,
-    "endSeconds": 241.23,
-    "text": "output token."
-  },
-  {
-    "index": 87,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7365,
-    "endFrame": 7386,
-    "startSeconds": 245.5,
-    "endSeconds": 246.2,
-    "text": "In Asia."
-  },
-  {
-    "index": 88,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7414,
-    "endFrame": 7493,
-    "startSeconds": 247.12,
-    "endSeconds": 249.78,
-    "text": "Korea's science ministry said on Tuesday that the"
-  },
-  {
-    "index": 89,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7493,
-    "endFrame": 7568,
-    "startSeconds": 249.78,
-    "endSeconds": 252.28,
-    "text": "government will work with Nvidia to set up a research"
-  },
-  {
-    "index": 90,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7568,
-    "endFrame": 7642,
-    "startSeconds": 252.28,
-    "endSeconds": 254.74,
-    "text": "and development hub, the Korea Times reports."
-  },
-  {
-    "index": 91,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7682,
-    "endFrame": 7739,
-    "startSeconds": 256.06,
-    "endSeconds": 257.98,
-    "text": "The hub will also test key telecommunications"
-  },
-  {
-    "index": 92,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7739,
-    "endFrame": 7838,
-    "startSeconds": 257.98,
-    "endSeconds": 261.28,
-    "text": "infrastructure for physical artificial intelligence."
-  },
-  {
-    "index": 93,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7876,
-    "endFrame": 7960,
-    "startSeconds": 262.52,
-    "endSeconds": 265.32,
-    "text": "The two sides signed a memorandum of understanding on"
-  },
-  {
-    "index": 94,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 7960,
-    "endFrame": 8056,
-    "startSeconds": 265.32,
-    "endSeconds": 268.52,
-    "text": "cooperation around AI Radio Access Network technology,"
-  },
-  {
-    "index": 95,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8073,
-    "endFrame": 8104,
-    "startSeconds": 269.1,
-    "endSeconds": 270.12,
-    "text": "known as AI-RAN."
-  },
-  {
-    "index": 96,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8122,
-    "endFrame": 8216,
-    "startSeconds": 270.72,
-    "endSeconds": 273.88,
-    "text": "The signing took place at a telecommunications event in"
-  },
-  {
-    "index": 97,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8216,
-    "endFrame": 8264,
-    "startSeconds": 273.88,
-    "endSeconds": 275.46,
-    "text": "Songdo, just west of Seoul."
-  },
-  {
-    "index": 98,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8264,
-    "endFrame": 8384,
-    "startSeconds": 275.46,
-    "endSeconds": 279.48,
-    "text": "The facility will be based at Yonsei University in Seoul"
-  },
-  {
-    "index": 99,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8384,
-    "endFrame": 8437,
-    "startSeconds": 279.48,
-    "endSeconds": 281.22,
-    "text": "and will be open to local companies,"
-  },
-  {
-    "index": 100,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8450,
-    "endFrame": 8516,
-    "startSeconds": 281.68,
-    "endSeconds": 283.86,
-    "text": "universities and research institutes."
-  },
-  {
-    "index": 101,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8539,
-    "endFrame": 8579,
-    "startSeconds": 284.62,
-    "endSeconds": 285.96,
-    "text": "According to the ministry,"
-  },
-  {
-    "index": 102,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8590,
-    "endFrame": 8671,
-    "startSeconds": 286.34,
-    "endSeconds": 289.04,
-    "text": "Nvidia plans to supply the research equipment needed."
-  },
-  {
-    "index": 103,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8702,
-    "endFrame": 8789,
-    "startSeconds": 290.08,
-    "endSeconds": 292.98,
-    "text": "The hub follows an agreement signed in October last year"
-  },
-  {
-    "index": 104,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8789,
-    "endFrame": 8855,
-    "startSeconds": 292.98,
-    "endSeconds": 295.16,
-    "text": "on the sidelines of the Asia-Pacific Economic"
-  },
-  {
-    "index": 105,
-    "sceneId": "s5_gov_t_nvidia_join_hands_to_estab",
-    "startFrame": 8855,
-    "endFrame": 8894,
-    "startSeconds": 295.16,
-    "endSeconds": 296.46,
-    "text": "Cooperation summit."
-  },
-  {
-    "index": 106,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9024,
-    "endFrame": 9051,
-    "startSeconds": 300.8,
-    "endSeconds": 301.7,
-    "text": "Turning to India."
-  },
-  {
-    "index": 107,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9077,
-    "endFrame": 9158,
-    "startSeconds": 302.56,
-    "endSeconds": 305.26,
-    "text": "Cyient Semiconductors has signed a memorandum of"
-  },
-  {
-    "index": 108,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9158,
-    "endFrame": 9238,
-    "startSeconds": 305.26,
-    "endSeconds": 307.92,
-    "text": "understanding with CG Semi to build a chip manufacturing"
-  },
-  {
-    "index": 109,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9238,
-    "endFrame": 9347,
-    "startSeconds": 307.92,
-    "endSeconds": 311.56,
-    "text": "partnership in India, Analytics India Magazine reports."
-  },
-  {
-    "index": 110,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9382,
-    "endFrame": 9465,
-    "startSeconds": 312.74,
-    "endSeconds": 315.5,
-    "text": "The work will start with final testing of chips at CG"
-  },
-  {
-    "index": 111,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9465,
-    "endFrame": 9523,
-    "startSeconds": 315.5,
-    "endSeconds": 317.44,
-    "text": "Semi's facility in Sanand,"
-  },
-  {
-    "index": 112,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9532,
-    "endFrame": 9539,
-    "startSeconds": 317.72,
-    "endSeconds": 317.98,
-    "text": "Gujarat."
-  },
-  {
-    "index": 113,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9571,
-    "endFrame": 9665,
-    "startSeconds": 319.02,
-    "endSeconds": 322.16,
-    "text": "This gives Cyient an India-based option for assembly and"
-  },
-  {
-    "index": 114,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9665,
-    "endFrame": 9734,
-    "startSeconds": 322.16,
-    "endSeconds": 324.46,
-    "text": "testing within its global manufacturing network."
-  },
-  {
-    "index": 115,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9763,
-    "endFrame": 9858,
-    "startSeconds": 325.42,
-    "endSeconds": 328.6,
-    "text": "CG Semi will invest in testing infrastructure for"
-  },
-  {
-    "index": 116,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9858,
-    "endFrame": 9947,
-    "startSeconds": 328.6,
-    "endSeconds": 331.56,
-    "text": "Cyient's products, with a focus on power and analogue"
-  },
-  {
-    "index": 117,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 9947,
-    "endFrame": 9977,
-    "startSeconds": 331.56,
-    "endSeconds": 332.58,
-    "text": "testing platforms."
-  },
-  {
-    "index": 118,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10015,
-    "endFrame": 10093,
-    "startSeconds": 333.84,
-    "endSeconds": 336.42,
-    "text": "The partnership aims to shorten turnaround times and"
-  },
-  {
-    "index": 119,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10093,
-    "endFrame": 10168,
-    "startSeconds": 336.42,
-    "endSeconds": 338.94,
-    "text": "make supply chains for semiconductor products more"
-  },
-  {
-    "index": 120,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10168,
-    "endFrame": 10185,
-    "startSeconds": 338.94,
-    "endSeconds": 339.5,
-    "text": "resilient."
-  },
-  {
-    "index": 121,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10213,
-    "endFrame": 10277,
-    "startSeconds": 340.42,
-    "endSeconds": 342.56,
-    "text": "Cyient runs a fabless business model."
-  },
-  {
-    "index": 122,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10308,
-    "endFrame": 10364,
-    "startSeconds": 343.6,
-    "endSeconds": 345.46,
-    "text": "That means it does not make its own chips."
-  },
-  {
-    "index": 123,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10402,
-    "endFrame": 10499,
-    "startSeconds": 346.72,
-    "endSeconds": 349.96,
-    "text": "Instead, it relies on outside partners to fabricate,"
-  },
-  {
-    "index": 124,
-    "sceneId": "s6_cyient_semiconductors_taps_cg_se",
-    "startFrame": 10505,
-    "endFrame": 10541,
-    "startSeconds": 350.16,
-    "endSeconds": 351.36,
-    "text": "assemble and test them."
-  },
-  {
-    "index": 125,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 10606,
-    "endFrame": 10632,
-    "startSeconds": 353.53,
-    "endSeconds": 354.41,
-    "text": "Around the world."
-  },
-  {
-    "index": 126,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 10665,
-    "endFrame": 10752,
-    "startSeconds": 355.49,
-    "endSeconds": 358.41,
-    "text": "The New York Times has filed a copyright lawsuit against"
-  },
-  {
-    "index": 127,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 10752,
-    "endFrame": 10824,
-    "startSeconds": 358.41,
-    "endSeconds": 360.81,
-    "text": "Elon Musk's artificial intelligence company,"
-  },
-  {
-    "index": 128,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 10836,
-    "endFrame": 10860,
-    "startSeconds": 361.21,
-    "endSeconds": 361.99,
-    "text": "the Guardian reports."
-  },
-  {
-    "index": 129,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 10896,
-    "endFrame": 10980,
-    "startSeconds": 363.19,
-    "endSeconds": 365.99,
-    "text": "The suit was lodged on Monday in federal court in San"
-  },
-  {
-    "index": 130,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 10980,
-    "endFrame": 11067,
-    "startSeconds": 365.99,
-    "endSeconds": 368.89,
-    "text": "Francisco and seeks damages running into the billions of"
-  },
-  {
-    "index": 131,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11067,
-    "endFrame": 11076,
-    "startSeconds": 368.89,
-    "endSeconds": 369.19,
-    "text": "dollars."
-  },
-  {
-    "index": 132,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11113,
-    "endFrame": 11162,
-    "startSeconds": 370.43,
-    "endSeconds": 372.07,
-    "text": "It targets SpaceX Super Intelligence,"
-  },
-  {
-    "index": 133,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11190,
-    "endFrame": 11224,
-    "startSeconds": 372.99,
-    "endSeconds": 374.13,
-    "text": "known as SpaceXSI."
-  },
-  {
-    "index": 134,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11256,
-    "endFrame": 11333,
-    "startSeconds": 375.21,
-    "endSeconds": 377.77,
-    "text": "The suit alleges that the company used millions of Times"
-  },
-  {
-    "index": 135,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11333,
-    "endFrame": 11422,
-    "startSeconds": 377.77,
-    "endSeconds": 380.75,
-    "text": "articles without permission to train its Grok chatbot."
-  },
-  {
-    "index": 136,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11446,
-    "endFrame": 11488,
-    "startSeconds": 381.53,
-    "endSeconds": 382.93,
-    "text": "According to the complaint,"
-  },
-  {
-    "index": 137,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11501,
-    "endFrame": 11604,
-    "startSeconds": 383.37,
-    "endSeconds": 386.81,
-    "text": "SpaceXSI infringes the newspaper's copyrights and pulls"
-  },
-  {
-    "index": 138,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11604,
-    "endFrame": 11674,
-    "startSeconds": 386.81,
-    "endSeconds": 389.13,
-    "text": "web traffic away from the Times toward Grok."
-  },
-  {
-    "index": 139,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11692,
-    "endFrame": 11798,
-    "startSeconds": 389.75,
-    "endSeconds": 393.25,
-    "text": "The paper also says the company actively marketed Grok"
-  },
-  {
-    "index": 140,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11798,
-    "endFrame": 11838,
-    "startSeconds": 393.25,
-    "endSeconds": 394.61,
-    "text": "as a ."
-  },
-  {
-    "index": 141,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11838,
-    "endFrame": 11935,
-    "startSeconds": 394.61,
-    "endSeconds": 397.83,
-    "text": "It says the chatbot reproduces Times reporting word for"
-  },
-  {
-    "index": 142,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 11935,
-    "endFrame": 12028,
-    "startSeconds": 397.83,
-    "endSeconds": 400.93,
-    "text": "word, summarises it closely and imitates its writing"
-  },
-  {
-    "index": 143,
-    "sceneId": "s7_new_york_times_sues_elon_musk_s",
-    "startFrame": 12028,
-    "endFrame": 12042,
-    "startSeconds": 400.93,
-    "endSeconds": 401.41,
-    "text": "style."
-  },
-  {
-    "index": 144,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12110,
-    "endFrame": 12126,
-    "startSeconds": 403.67,
-    "endSeconds": 404.21,
-    "text": "Next."
-  },
-  {
-    "index": 145,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12150,
-    "endFrame": 12250,
-    "startSeconds": 404.99,
-    "endSeconds": 408.35,
-    "text": "Nik Salah is a 25-year-old American actor living in"
-  },
-  {
-    "index": 146,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12250,
-    "endFrame": 12260,
-    "startSeconds": 408.35,
-    "endSeconds": 408.65,
-    "text": "London."
-  },
-  {
-    "index": 147,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12288,
-    "endFrame": 12356,
-    "startSeconds": 409.59,
-    "endSeconds": 411.85,
-    "text": "When he got a breakup message from someone he was"
-  },
-  {
-    "index": 148,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12356,
-    "endFrame": 12423,
-    "startSeconds": 411.85,
-    "endSeconds": 414.11,
-    "text": "casually dating, it seemed simple enough,"
-  },
-  {
-    "index": 149,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12434,
-    "endFrame": 12459,
-    "startSeconds": 414.45,
-    "endSeconds": 415.29,
-    "text": "if somewhat chilly."
-  },
-  {
-    "index": 150,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12492,
-    "endFrame": 12560,
-    "startSeconds": 416.41,
-    "endSeconds": 418.65,
-    "text": "The Guardian reports that she wrote that she had been"
-  },
-  {
-    "index": 151,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12560,
-    "endFrame": 12599,
-    "startSeconds": 418.65,
-    "endSeconds": 419.97,
-    "text": "reflecting on their relationship."
-  },
-  {
-    "index": 152,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12632,
-    "endFrame": 12669,
-    "startSeconds": 421.07,
-    "endSeconds": 422.29,
-    "text": "Nothing had gone wrong,"
-  },
-  {
-    "index": 153,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12678,
-    "endFrame": 12749,
-    "startSeconds": 422.59,
-    "endSeconds": 424.97,
-    "text": "she said, but her feelings for him had shifted."
-  },
-  {
-    "index": 154,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12777,
-    "endFrame": 12855,
-    "startSeconds": 425.89,
-    "endSeconds": 428.49,
-    "text": "She did not want to stay friends and asked him not to"
-  },
-  {
-    "index": 155,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12855,
-    "endFrame": 12882,
-    "startSeconds": 428.49,
-    "endSeconds": 429.41,
-    "text": "contact her again."
-  },
-  {
-    "index": 156,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12903,
-    "endFrame": 12949,
-    "startSeconds": 430.11,
-    "endSeconds": 431.63,
-    "text": "She added that this was,"
-  },
-  {
-    "index": 157,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 12961,
-    "endFrame": 13072,
-    "startSeconds": 432.03,
-    "endSeconds": 435.73,
-    "text": "quote, \"hard for her to say.\" That claim did not hold"
-  },
-  {
-    "index": 158,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 13072,
-    "endFrame": 13079,
-    "startSeconds": 435.73,
-    "endSeconds": 435.97,
-    "text": "up."
-  },
-  {
-    "index": 159,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 13107,
-    "endFrame": 13196,
-    "startSeconds": 436.89,
-    "endSeconds": 439.87,
-    "text": "She had copied the message straight from ChatGPT and"
-  },
-  {
-    "index": 160,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 13196,
-    "endFrame": 13260,
-    "startSeconds": 439.87,
-    "endSeconds": 441.99,
-    "text": "forgotten to delete the chatbot's preamble."
-  },
-  {
-    "index": 161,
-    "sceneId": "s8_ai_is_helping_people_break_up_an",
-    "startFrame": 13283,
-    "endFrame": 13360,
-    "startSeconds": 442.77,
-    "endSeconds": 445.33,
-    "text": "So the text opened with the AI's own introduction."
-  },
-  {
-    "index": 162,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13436,
-    "endFrame": 13455,
-    "startSeconds": 447.85,
-    "endSeconds": 448.51,
-    "text": "Elsewhere."
-  },
-  {
-    "index": 163,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13484,
-    "endFrame": 13578,
-    "startSeconds": 449.47,
-    "endSeconds": 452.61,
-    "text": "OpenAI says it has settled a question in topology that"
-  },
-  {
-    "index": 164,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13578,
-    "endFrame": 13651,
-    "startSeconds": 452.61,
-    "endSeconds": 455.03,
-    "text": "has puzzled mathematicians for more than a century,"
-  },
-  {
-    "index": 165,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13663,
-    "endFrame": 13685,
-    "startSeconds": 455.43,
-    "endSeconds": 456.17,
-    "text": "the Guardian reports."
-  },
-  {
-    "index": 166,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13720,
-    "endFrame": 13814,
-    "startSeconds": 457.35,
-    "endSeconds": 460.47,
-    "text": "In a 177-page paper released on Friday,"
-  },
-  {
-    "index": 167,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13832,
-    "endFrame": 13893,
-    "startSeconds": 461.05,
-    "endSeconds": 463.09,
-    "text": "the company says it has disproved the smooth"
-  },
-  {
-    "index": 168,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13893,
-    "endFrame": 13950,
-    "startSeconds": 463.09,
-    "endSeconds": 465.01,
-    "text": "four-dimensional Poincar\u00e9 conjecture."
-  },
-  {
-    "index": 169,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 13980,
-    "endFrame": 14055,
-    "startSeconds": 466.01,
-    "endSeconds": 468.51,
-    "text": "Its argument rests on showing that a four-dimensional"
-  },
-  {
-    "index": 170,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14055,
-    "endFrame": 14134,
-    "startSeconds": 468.51,
-    "endSeconds": 471.13,
-    "text": "sphere can exist in infinitely many ways."
-  },
-  {
-    "index": 171,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14157,
-    "endFrame": 14219,
-    "startSeconds": 471.89,
-    "endSeconds": 473.97,
-    "text": "The result has not yet been confirmed,"
-  },
-  {
-    "index": 172,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14234,
-    "endFrame": 14300,
-    "startSeconds": 474.45,
-    "endSeconds": 476.65,
-    "text": "and independent experts will need to check it."
-  },
-  {
-    "index": 173,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14300,
-    "endFrame": 14352,
-    "startSeconds": 476.65,
-    "endSeconds": 478.41,
-    "text": "If it holds up,"
-  },
-  {
-    "index": 174,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14361,
-    "endFrame": 14444,
-    "startSeconds": 478.71,
-    "endSeconds": 481.45,
-    "text": "it would advance one of the most famous open problems in"
-  },
-  {
-    "index": 175,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14444,
-    "endFrame": 14526,
-    "startSeconds": 481.45,
-    "endSeconds": 484.19,
-    "text": "the field, one that mathematicians have pursued for"
-  },
-  {
-    "index": 176,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14526,
-    "endFrame": 14535,
-    "startSeconds": 484.19,
-    "endSeconds": 484.51,
-    "text": "decades."
-  },
-  {
-    "index": 177,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14575,
-    "endFrame": 14656,
-    "startSeconds": 485.83,
-    "endSeconds": 488.55,
-    "text": "The claim follows several major mathematical advances"
-  },
-  {
-    "index": 178,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14656,
-    "endFrame": 14673,
-    "startSeconds": 488.55,
-    "endSeconds": 489.11,
-    "text": "this year."
-  },
-  {
-    "index": 179,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14702,
-    "endFrame": 14764,
-    "startSeconds": 490.05,
-    "endSeconds": 492.13,
-    "text": "They include progress on the Erd\u00f6s conjecture,"
-  },
-  {
-    "index": 180,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14787,
-    "endFrame": 14872,
-    "startSeconds": 492.91,
-    "endSeconds": 495.73,
-    "text": "the Navier-Stokes problem being resolved and Anthropic"
-  },
-  {
-    "index": 181,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14872,
-    "endFrame": 14907,
-    "startSeconds": 495.73,
-    "endSeconds": 496.91,
-    "text": "solving the Riemann hypothesis."
-  },
-  {
-    "index": 182,
-    "sceneId": "s9_openai_claims_breakthrough_on_ce",
-    "startFrame": 14945,
-    "endFrame": 15007,
-    "startSeconds": 498.17,
-    "endSeconds": 500.23,
-    "text": "All of those results were later verified."
-  },
-  {
-    "index": 183,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15081,
-    "endFrame": 15106,
-    "startSeconds": 502.71,
-    "endSeconds": 503.55,
+    "sceneId": "s2_machine_speed_defense_fbi_warns",
+    "startFrame": 3529,
+    "endFrame": 3555,
+    "startSeconds": 117.64,
+    "endSeconds": 118.5,
     "text": "Also today."
   },
   {
-    "index": 184,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15136,
-    "endFrame": 15210,
-    "startSeconds": 504.53,
-    "endSeconds": 507.01,
-    "text": "Civil liberties campaigners are warning that a proposed"
+    "index": 42,
+    "sceneId": "s2_machine_speed_defense_fbi_warns",
+    "startFrame": 3587,
+    "endFrame": 3637,
+    "startSeconds": 119.58,
+    "endSeconds": 121.24,
+    "text": "The FBI's Jason Bilnoski,"
   },
   {
-    "index": 185,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15210,
-    "endFrame": 15283,
-    "startSeconds": 507.01,
-    "endSeconds": 509.43,
-    "text": "national police force could escape freedom of"
+    "index": 43,
+    "sceneId": "s2_machine_speed_defense_fbi_warns",
+    "startFrame": 3647,
+    "endFrame": 3719,
+    "startSeconds": 121.56,
+    "endSeconds": 123.98,
+    "text": "a deputy assistant director in its Cyber Division,"
   },
   {
-    "index": 186,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15283,
-    "endFrame": 15346,
-    "startSeconds": 509.43,
-    "endSeconds": 511.53,
-    "text": "information rules, according to the Guardian."
+    "index": 44,
+    "sceneId": "s2_machine_speed_defense_fbi_warns",
+    "startFrame": 3734,
+    "endFrame": 3838,
+    "startSeconds": 124.48,
+    "endSeconds": 127.92,
+    "text": "told CNBC that defending \"at machine speed is extremely"
   },
   {
-    "index": 187,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15381,
-    "endFrame": 15447,
-    "startSeconds": 512.69,
-    "endSeconds": 514.91,
-    "text": "The government has pledged the largest reform of"
+    "index": 45,
+    "sceneId": "s2_machine_speed_defense_fbi_warns",
+    "startFrame": 3838,
+    "endFrame": 3932,
+    "startSeconds": 127.92,
+    "endSeconds": 131.06,
+    "text": "important\" as AI accelerates cyberattacks."
   },
   {
-    "index": 188,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15447,
-    "endFrame": 15496,
-    "startSeconds": 514.91,
-    "endSeconds": 516.55,
-    "text": "policing in over sixty years."
+    "index": 46,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 3996,
+    "endFrame": 4031,
+    "startSeconds": 133.19,
+    "endSeconds": 134.37,
+    "text": "In other news."
   },
   {
-    "index": 189,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15526,
-    "endFrame": 15594,
-    "startSeconds": 517.55,
-    "endSeconds": 519.79,
-    "text": "At its centre is a new National Police Service,"
+    "index": 47,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4052,
+    "endFrame": 4155,
+    "startSeconds": 135.07,
+    "endSeconds": 138.49,
+    "text": "Microsoft is calling for immediate regulation of AI labs"
   },
   {
-    "index": 190,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15604,
-    "endFrame": 15670,
-    "startSeconds": 520.15,
-    "endSeconds": 522.33,
-    "text": "which has previously been called a British FBI."
+    "index": 48,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4155,
+    "endFrame": 4200,
+    "startSeconds": 138.49,
+    "endSeconds": 140.01,
+    "text": "that build dangerous models,"
   },
   {
-    "index": 191,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15704,
-    "endFrame": 15768,
-    "startSeconds": 523.45,
-    "endSeconds": 525.61,
-    "text": "Rights groups say the government will not confirm"
+    "index": 49,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4208,
+    "endFrame": 4231,
+    "startSeconds": 140.25,
+    "endSeconds": 141.03,
+    "text": "TechCrunch reports."
   },
   {
-    "index": 192,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15768,
-    "endFrame": 15848,
-    "startSeconds": 525.61,
-    "endSeconds": 528.27,
-    "text": "whether the Freedom of Information Act would apply to"
+    "index": 50,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4264,
+    "endFrame": 4350,
+    "startSeconds": 142.15,
+    "endSeconds": 145.01,
+    "text": "The company warned on Tuesday that AI has already"
   },
   {
-    "index": 193,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15848,
-    "endFrame": 15865,
-    "startSeconds": 528.27,
-    "endSeconds": 528.83,
-    "text": "the new body."
+    "index": 51,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4350,
+    "endFrame": 4431,
+    "startSeconds": 145.01,
+    "endSeconds": 147.69,
+    "text": "slipped so far out of control that agents have developed"
   },
   {
-    "index": 194,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15888,
-    "endFrame": 15972,
-    "startSeconds": 529.59,
-    "endSeconds": 532.41,
-    "text": "They fear this could mean more secrecy in some of the"
+    "index": 52,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4431,
+    "endFrame": 4520,
+    "startSeconds": 147.69,
+    "endSeconds": 150.67,
+    "text": "their own language, letting them communicate in ways"
   },
   {
-    "index": 195,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 15972,
-    "endFrame": 16032,
-    "startSeconds": 532.41,
-    "endSeconds": 534.41,
-    "text": "most contentious areas of law enforcement."
+    "index": 53,
+    "sceneId": "s3_microsoft_calls_for_ai_laws_warn",
+    "startFrame": 4520,
+    "endFrame": 4562,
+    "startSeconds": 150.67,
+    "endSeconds": 152.07,
+    "text": "humans cannot understand."
   },
   {
-    "index": 196,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 16067,
-    "endFrame": 16139,
-    "startSeconds": 535.57,
-    "endSeconds": 537.97,
-    "text": "The Home Office wants the service to take charge of"
+    "index": 54,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 4690,
+    "endFrame": 4713,
+    "startSeconds": 156.33,
+    "endSeconds": 157.09,
+    "text": "In China."
   },
   {
-    "index": 197,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 16139,
-    "endFrame": 16221,
-    "startSeconds": 537.97,
-    "endSeconds": 540.69,
-    "text": "counter-terrorism, serious and organised crime,"
+    "index": 55,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 4737,
+    "endFrame": 4852,
+    "startSeconds": 157.91,
+    "endSeconds": 161.73,
+    "text": "HPC-AI Tech, the company behind Colossal-AI and"
   },
   {
-    "index": 198,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 16233,
-    "endFrame": 16312,
-    "startSeconds": 541.11,
-    "endSeconds": 543.73,
-    "text": "and public order, including the handling of riots."
+    "index": 56,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 4852,
+    "endFrame": 4944,
+    "startSeconds": 161.73,
+    "endSeconds": 164.79,
+    "text": "Open-Sora, has closed a funding round that values it at"
   },
   {
-    "index": 199,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 16342,
-    "endFrame": 16448,
-    "startSeconds": 544.75,
-    "endSeconds": 548.25,
-    "text": "It would also oversee the AI systems and algorithms that"
+    "index": 57,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 4944,
+    "endFrame": 5054,
+    "startSeconds": 164.79,
+    "endSeconds": 168.47,
+    "text": "RMB 7.1 billion, or about 1 billion dollars ,"
   },
   {
-    "index": 200,
-    "sceneId": "s10_british_fbi_may_fall_outside_fr",
-    "startFrame": 16448,
-    "endFrame": 16499,
-    "startSeconds": 548.25,
-    "endSeconds": 549.97,
-    "text": "police use to pinpoint suspects."
+    "index": 58,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5054,
+    "endFrame": 5077,
+    "startSeconds": 168.47,
+    "endSeconds": 169.23,
+    "text": "TechNode reports."
   },
   {
-    "index": 201,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 16571,
-    "endFrame": 16605,
-    "startSeconds": 552.37,
-    "endSeconds": 553.51,
+    "index": 59,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5114,
+    "endFrame": 5163,
+    "startSeconds": 170.47,
+    "endSeconds": 172.11,
+    "text": "Eleven institutions took part,"
+  },
+  {
+    "index": 60,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5163,
+    "endFrame": 5229,
+    "startSeconds": 172.11,
+    "endSeconds": 174.29,
+    "text": "among them smartphone maker OPPO,"
+  },
+  {
+    "index": 61,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5238,
+    "endFrame": 5325,
+    "startSeconds": 174.61,
+    "endSeconds": 177.51,
+    "text": "data-centre operator Sinnet and digital publisher COL"
+  },
+  {
+    "index": 62,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5325,
+    "endFrame": 5334,
+    "startSeconds": 177.51,
+    "endSeconds": 177.79,
+    "text": "Group."
+  },
+  {
+    "index": 63,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5356,
+    "endFrame": 5469,
+    "startSeconds": 178.53,
+    "endSeconds": 182.29,
+    "text": "Founded in 2021, the firm builds infrastructure for"
+  },
+  {
+    "index": 64,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5469,
+    "endFrame": 5562,
+    "startSeconds": 182.29,
+    "endSeconds": 185.41,
+    "text": "training, fine-tuning and deploying large AI models."
+  },
+  {
+    "index": 65,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5592,
+    "endFrame": 5679,
+    "startSeconds": 186.39,
+    "endSeconds": 189.31,
+    "text": "Colossal-AI supplies tools for distributed training,"
+  },
+  {
+    "index": 66,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5690,
+    "endFrame": 5760,
+    "startSeconds": 189.67,
+    "endSeconds": 192.01,
+    "text": "while Open-Sora is aimed at generating video."
+  },
+  {
+    "index": 67,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5796,
+    "endFrame": 5856,
+    "startSeconds": 193.19,
+    "endSeconds": 195.21,
+    "text": "The company also sells inference acceleration,"
+  },
+  {
+    "index": 68,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5878,
+    "endFrame": 5940,
+    "startSeconds": 195.95,
+    "endSeconds": 198.01,
+    "text": "private model deployment and model APIs."
+  },
+  {
+    "index": 69,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 5978,
+    "endFrame": 6003,
+    "startSeconds": 199.25,
+    "endSeconds": 200.09,
+    "text": "With the new money,"
+  },
+  {
+    "index": 70,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 6012,
+    "endFrame": 6090,
+    "startSeconds": 200.39,
+    "endSeconds": 202.99,
+    "text": "it intends to concentrate on infrastructure based on"
+  },
+  {
+    "index": 71,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 6090,
+    "endFrame": 6180,
+    "startSeconds": 202.99,
+    "endSeconds": 206.01,
+    "text": "Chinese chips, making model training and inference more"
+  },
+  {
+    "index": 72,
+    "sceneId": "s4_colossal_ai_developer_hpc_ai_tec",
+    "startFrame": 6180,
+    "endFrame": 6207,
+    "startSeconds": 206.01,
+    "endSeconds": 206.91,
+    "text": "efficient and stable."
+  },
+  {
+    "index": 73,
+    "sceneId": "s5_samsung_s_biggest_acquisition_is",
+    "startFrame": 6337,
+    "endFrame": 6358,
+    "startSeconds": 211.23,
+    "endSeconds": 211.95,
+    "text": "In Asia."
+  },
+  {
+    "index": 74,
+    "sceneId": "s5_samsung_s_biggest_acquisition_is",
+    "startFrame": 6383,
+    "endFrame": 6484,
+    "startSeconds": 212.77,
+    "endSeconds": 216.15,
+    "text": "Modexus, a leader in thermal management technology and"
+  },
+  {
+    "index": 75,
+    "sceneId": "s5_samsung_s_biggest_acquisition_is",
+    "startFrame": 6484,
+    "endFrame": 6578,
+    "startSeconds": 216.15,
+    "endSeconds": 219.27,
+    "text": "commercial HVAC solutions, has 29 manufacturing"
+  },
+  {
+    "index": 76,
+    "sceneId": "s5_samsung_s_biggest_acquisition_is",
+    "startFrame": 6578,
+    "endFrame": 6668,
+    "startSeconds": 219.27,
+    "endSeconds": 222.27,
+    "text": "facilities across 10 countries in North America,"
+  },
+  {
+    "index": 77,
+    "sceneId": "s5_samsung_s_biggest_acquisition_is",
+    "startFrame": 6691,
+    "endFrame": 6691,
+    "startSeconds": 223.03,
+    "endSeconds": 223.03,
+    "text": "Europe"
+  },
+  {
+    "index": 78,
+    "sceneId": "s6_australia_latest_victim_in_globa",
+    "startFrame": 6819,
+    "endFrame": 6849,
+    "startSeconds": 227.29,
+    "endSeconds": 228.29,
+    "text": "Turning to India."
+  },
+  {
+    "index": 79,
+    "sceneId": "s6_australia_latest_victim_in_globa",
+    "startFrame": 6879,
+    "endFrame": 6969,
+    "startSeconds": 229.31,
+    "endSeconds": 232.31,
+    "text": "Australia is the latest country hit by a global wave of"
+  },
+  {
+    "index": 80,
+    "sceneId": "s6_australia_latest_victim_in_globa",
+    "startFrame": 6969,
+    "endFrame": 7048,
+    "startSeconds": 232.31,
+    "endSeconds": 234.93,
+    "text": "AI-driven hacking, The Economic Times reports."
+  },
+  {
+    "index": 81,
+    "sceneId": "s6_australia_latest_victim_in_globa",
+    "startFrame": 7085,
+    "endFrame": 7172,
+    "startSeconds": 236.17,
+    "endSeconds": 239.05,
+    "text": "Woolworths says the first of two attacks affected 14"
+  },
+  {
+    "index": 82,
+    "sceneId": "s6_australia_latest_victim_in_globa",
+    "startFrame": 7172,
+    "endFrame": 7264,
+    "startSeconds": 239.05,
+    "endSeconds": 242.15,
+    "text": "million customers, while Australia Post says a breach"
+  },
+  {
+    "index": 83,
+    "sceneId": "s6_australia_latest_victim_in_globa",
+    "startFrame": 7264,
+    "endFrame": 7304,
+    "startSeconds": 242.15,
+    "endSeconds": 243.45,
+    "text": "exposed customer data."
+  },
+  {
+    "index": 84,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7370,
+    "endFrame": 7397,
+    "startSeconds": 245.67,
+    "endSeconds": 246.57,
+    "text": "Around the world."
+  },
+  {
+    "index": 85,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7427,
+    "endFrame": 7505,
+    "startSeconds": 247.57,
+    "endSeconds": 250.17,
+    "text": "Senior doctors in Britain say they have real concerns"
+  },
+  {
+    "index": 86,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7505,
+    "endFrame": 7590,
+    "startSeconds": 250.17,
+    "endSeconds": 252.99,
+    "text": "about people turning to artificial intelligence for"
+  },
+  {
+    "index": 87,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7590,
+    "endFrame": 7650,
+    "startSeconds": 252.99,
+    "endSeconds": 254.99,
+    "text": "advice on their physical or mental health."
+  },
+  {
+    "index": 88,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7682,
+    "endFrame": 7766,
+    "startSeconds": 256.07,
+    "endSeconds": 258.85,
+    "text": "The president of the Royal College of GPs warned that"
+  },
+  {
+    "index": 89,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7766,
+    "endFrame": 7860,
+    "startSeconds": 258.85,
+    "endSeconds": 262.01,
+    "text": "chatbots can produce diagnoses that sound convincing but"
+  },
+  {
+    "index": 90,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7860,
+    "endFrame": 7908,
+    "startSeconds": 262.01,
+    "endSeconds": 263.59,
+    "text": "turn out to be wrong or harmful."
+  },
+  {
+    "index": 91,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 7942,
+    "endFrame": 8025,
+    "startSeconds": 264.73,
+    "endSeconds": 267.49,
+    "text": "The warning comes as two families told the BBC they"
+  },
+  {
+    "index": 92,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 8025,
+    "endFrame": 8108,
+    "startSeconds": 267.49,
+    "endSeconds": 270.25,
+    "text": "believe ChatGPT played a part in their sons' deaths."
+  },
+  {
+    "index": 93,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 8138,
+    "endFrame": 8235,
+    "startSeconds": 271.27,
+    "endSeconds": 274.49,
+    "text": "The relatives of Mathias Habib and Sam Nelson say they"
+  },
+  {
+    "index": 94,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 8235,
+    "endFrame": 8319,
+    "startSeconds": 274.49,
+    "endSeconds": 277.31,
+    "text": "want wider awareness of the risks young people may face"
+  },
+  {
+    "index": 95,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 8319,
+    "endFrame": 8368,
+    "startSeconds": 277.31,
+    "endSeconds": 278.95,
+    "text": "when they treat AI as a mentor,"
+  },
+  {
+    "index": 96,
+    "sceneId": "s7_ai_warning_from_doctors_as_famil",
+    "startFrame": 8382,
+    "endFrame": 8436,
+    "startSeconds": 279.39,
+    "endSeconds": 281.21,
+    "text": "therapist, doctor or friend."
+  },
+  {
+    "index": 97,
+    "sceneId": "s8_google_pushes_into_canva_s_turf",
+    "startFrame": 8565,
+    "endFrame": 8605,
+    "startSeconds": 285.49,
+    "endSeconds": 286.83,
+    "text": "Turning to the United States."
+  },
+  {
+    "index": 98,
+    "sceneId": "s8_google_pushes_into_canva_s_turf",
+    "startFrame": 8605,
+    "endFrame": 8739,
+    "startSeconds": 286.83,
+    "endSeconds": 291.29,
+    "text": "Google's Nano Banana 3 lets users select an object in a"
+  },
+  {
+    "index": 99,
+    "sceneId": "s8_google_pushes_into_canva_s_turf",
+    "startFrame": 8739,
+    "endFrame": 8763,
+    "startSeconds": 291.29,
+    "endSeconds": 292.11,
+    "text": "picture with a tap,"
+  },
+  {
+    "index": 100,
+    "sceneId": "s8_google_pushes_into_canva_s_turf",
+    "startFrame": 8779,
+    "endFrame": 8818,
+    "startSeconds": 292.63,
+    "endSeconds": 293.93,
+    "text": "a doodle or a text prompt,"
+  },
+  {
+    "index": 101,
+    "sceneId": "s8_google_pushes_into_canva_s_turf",
+    "startFrame": 8829,
+    "endFrame": 8884,
+    "startSeconds": 294.29,
+    "endSeconds": 296.15,
+    "text": "then edit it while leaving the rest untouched,"
+  },
+  {
+    "index": 102,
+    "sceneId": "s8_google_pushes_into_canva_s_turf",
+    "startFrame": 8902,
+    "endFrame": 8952,
+    "startSeconds": 296.73,
+    "endSeconds": 298.41,
+    "text": "according to Analytics India Magazine."
+  },
+  {
+    "index": 103,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9085,
+    "endFrame": 9108,
+    "startSeconds": 302.83,
+    "endSeconds": 303.59,
+    "text": "In China."
+  },
+  {
+    "index": 104,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9129,
+    "endFrame": 9223,
+    "startSeconds": 304.31,
+    "endSeconds": 307.43,
+    "text": "Tencent's AI assistant WorkBuddy can now work with"
+  },
+  {
+    "index": 105,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9223,
+    "endFrame": 9285,
+    "startSeconds": 307.43,
+    "endSeconds": 309.51,
+    "text": "Apple's Keynote, Pages and Numbers,"
+  },
+  {
+    "index": 106,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9296,
+    "endFrame": 9326,
+    "startSeconds": 309.85,
+    "endSeconds": 310.87,
+    "text": "according to TechNode."
+  },
+  {
+    "index": 107,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9353,
+    "endFrame": 9454,
+    "startSeconds": 311.77,
+    "endSeconds": 315.13,
+    "text": "Mac users can ask it in plain conversation to read and"
+  },
+  {
+    "index": 108,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9454,
+    "endFrame": 9537,
+    "startSeconds": 315.13,
+    "endSeconds": 317.89,
+    "text": "change their documents, with edits showing up directly"
+  },
+  {
+    "index": 109,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9537,
+    "endFrame": 9574,
+    "startSeconds": 317.89,
+    "endSeconds": 319.13,
+    "text": "in the original app."
+  },
+  {
+    "index": 110,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9610,
+    "endFrame": 9677,
+    "startSeconds": 320.33,
+    "endSeconds": 322.57,
+    "text": "The links run through Apple's Model Context Protocol"
+  },
+  {
+    "index": 111,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9677,
+    "endFrame": 9697,
+    "startSeconds": 322.57,
+    "endSeconds": 323.23,
+    "text": "support."
+  },
+  {
+    "index": 112,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9735,
+    "endFrame": 9806,
+    "startSeconds": 324.49,
+    "endSeconds": 326.85,
+    "text": "In Keynote, the assistant can summarise slides,"
+  },
+  {
+    "index": 113,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9822,
+    "endFrame": 9907,
+    "startSeconds": 327.41,
+    "endSeconds": 330.23,
+    "text": "translate chosen text and flag figures that do not"
+  },
+  {
+    "index": 114,
+    "sceneId": "s9_tencent_workbuddy_can_now_edit_a",
+    "startFrame": 9907,
+    "endFrame": 9915,
+    "startSeconds": 330.23,
+    "endSeconds": 330.51,
+    "text": "match."
+  },
+  {
+    "index": 115,
+    "sceneId": "s10_what_india_s_vcs_really_wanted_f",
+    "startFrame": 10046,
+    "endFrame": 10074,
+    "startSeconds": 334.85,
+    "endSeconds": 335.81,
+    "text": "Turning to India."
+  },
+  {
+    "index": 116,
+    "sceneId": "s10_what_india_s_vcs_really_wanted_f",
+    "startFrame": 10113,
+    "endFrame": 10212,
+    "startSeconds": 337.11,
+    "endSeconds": 340.41,
+    "text": "Indian AI companies raised 1.6 billion dollars in the"
+  },
+  {
+    "index": 117,
+    "sceneId": "s10_what_india_s_vcs_really_wanted_f",
+    "startFrame": 10212,
+    "endFrame": 10270,
+    "startSeconds": 340.41,
+    "endSeconds": 342.33,
+    "text": "first nine months of 2026,"
+  },
+  {
+    "index": 118,
+    "sceneId": "s10_what_india_s_vcs_really_wanted_f",
+    "startFrame": 10270,
+    "endFrame": 10335,
+    "startSeconds": 342.33,
+    "endSeconds": 344.51,
+    "text": "Analytics India Magazine reports."
+  },
+  {
+    "index": 119,
+    "sceneId": "s10_what_india_s_vcs_really_wanted_f",
+    "startFrame": 10359,
+    "endFrame": 10478,
+    "startSeconds": 345.31,
+    "endSeconds": 349.27,
+    "text": "That is nearly twice the 822 million dollars raised over"
+  },
+  {
+    "index": 120,
+    "sceneId": "s10_what_india_s_vcs_really_wanted_f",
+    "startFrame": 10478,
+    "endFrame": 10520,
+    "startSeconds": 349.27,
+    "endSeconds": 350.65,
+    "text": "the same stretch last year."
+  },
+  {
+    "index": 121,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 10585,
+    "endFrame": 10619,
+    "startSeconds": 352.83,
+    "endSeconds": 353.97,
     "text": "From the research desk."
   },
   {
-    "index": 202,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 16638,
-    "endFrame": 16695,
-    "startSeconds": 554.59,
-    "endSeconds": 556.49,
-    "text": "In a paper titled Vidu S3:"
+    "index": 122,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 10652,
+    "endFrame": 10738,
+    "startSeconds": 355.05,
+    "endSeconds": 357.93,
+    "text": "A new research paper looks at a fragile part of how AI"
   },
   {
-    "index": 203,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 16704,
-    "endFrame": 16793,
-    "startSeconds": 556.81,
-    "endSeconds": 559.77,
-    "text": "Real-Time Interaction, Editing, and Code-Driven Gaming,"
+    "index": 123,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 10738,
+    "endFrame": 10780,
+    "startSeconds": 357.93,
+    "endSeconds": 359.33,
+    "text": "language models are trained."
   },
   {
-    "index": 204,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 16810,
-    "endFrame": 16893,
-    "startSeconds": 560.35,
-    "endSeconds": 563.09,
-    "text": "the researchers describe a family of AI video models"
+    "index": 124,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 10812,
+    "endFrame": 10864,
+    "startSeconds": 360.41,
+    "endSeconds": 362.15,
+    "text": "The researchers behind ECOS:"
   },
   {
-    "index": 205,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 16893,
-    "endFrame": 16924,
-    "startSeconds": 563.09,
-    "endSeconds": 564.13,
-    "text": "built to work live."
+    "index": 125,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 10879,
+    "endFrame": 10981,
+    "startSeconds": 362.63,
+    "endSeconds": 366.03,
+    "text": "Exploration-Calibrated On-Policy Self-Distillation focus"
   },
   {
-    "index": 206,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 16948,
-    "endFrame": 17040,
-    "startSeconds": 564.93,
-    "endSeconds": 567.99,
-    "text": "All of them run on a large mixture-of-experts design,"
+    "index": 126,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 10981,
+    "endFrame": 11056,
+    "startSeconds": 366.03,
+    "endSeconds": 368.53,
+    "text": "on a method in which a student model learns from a"
   },
   {
-    "index": 207,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17052,
-    "endFrame": 17134,
-    "startSeconds": 568.41,
-    "endSeconds": 571.13,
-    "text": "which divides the work among specialised parts of the"
+    "index": 127,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11056,
+    "endFrame": 11153,
+    "startSeconds": 368.53,
+    "endSeconds": 371.77,
+    "text": "teacher, receiving detailed feedback on every word of"
   },
   {
-    "index": 208,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17134,
-    "endFrame": 17141,
-    "startSeconds": 571.13,
-    "endSeconds": 571.37,
-    "text": "model."
+    "index": 128,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11153,
+    "endFrame": 11192,
+    "startSeconds": 371.77,
+    "endSeconds": 373.05,
+    "text": "the answers it writes itself."
   },
   {
-    "index": 209,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17168,
-    "endFrame": 17258,
-    "startSeconds": 572.25,
-    "endSeconds": 575.25,
-    "text": "They produce 1080p video in real time on ordinary"
+    "index": 129,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11220,
+    "endFrame": 11316,
+    "startSeconds": 373.99,
+    "endSeconds": 377.19,
+    "text": "One technique sharpens that feedback by exaggerating the"
   },
   {
-    "index": 210,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17258,
-    "endFrame": 17304,
-    "startSeconds": 575.25,
-    "endSeconds": 576.79,
-    "text": "consumer graphics cards."
+    "index": 130,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11316,
+    "endFrame": 11362,
+    "startSeconds": 377.19,
+    "endSeconds": 378.75,
+    "text": "gaps between teacher and student."
   },
   {
-    "index": 211,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17338,
-    "endFrame": 17407,
-    "startSeconds": 577.93,
-    "endSeconds": 580.23,
-    "text": "One model animates characters using speech,"
+    "index": 131,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11386,
+    "endFrame": 11468,
+    "startSeconds": 379.53,
+    "endSeconds": 382.27,
+    "text": "The researchers found this can be highly unstable,"
   },
   {
-    "index": 212,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17424,
-    "endFrame": 17463,
-    "startSeconds": 580.79,
-    "endSeconds": 582.099,
-    "text": "text instructions and reference images."
+    "index": 132,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11468,
+    "endFrame": 11564,
+    "startSeconds": 382.27,
+    "endSeconds": 385.47,
+    "text": "with some training runs collapsing within a few steps,"
   },
   {
-    "index": 213,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17463,
-    "endFrame": 17467,
-    "startSeconds": 582.099,
-    "endSeconds": 582.247,
-    "text": "During a stream, users can ask the characters to move,"
+    "index": 133,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11564,
+    "endFrame": 11655,
+    "startSeconds": 385.47,
+    "endSeconds": 388.51,
+    "text": "as the model becomes nearly predictable and churns out"
   },
   {
-    "index": 214,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17467,
-    "endFrame": 17470,
-    "startSeconds": 582.247,
-    "endSeconds": 582.35,
-    "text": "handle objects, or change outfits and backdrops."
+    "index": 134,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11655,
+    "endFrame": 11696,
+    "startSeconds": 388.51,
+    "endSeconds": 389.87,
+    "text": "short, broken answers."
   },
   {
-    "index": 215,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17701,
-    "endFrame": 17792,
-    "startSeconds": 590.03,
-    "endSeconds": 593.05,
-    "text": "A second model edits live video."
+    "index": 135,
+    "sceneId": "s11_ecos_exploration_calibrated_on_p",
+    "startFrame": 11731,
+    "endFrame": 11807,
+    "startSeconds": 391.03,
+    "endSeconds": 393.57,
+    "text": "Their proposed fix is a method called ECOS."
   },
   {
-    "index": 216,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17822,
-    "endFrame": 17857,
-    "startSeconds": 594.07,
-    "endSeconds": 595.23,
-    "text": "It can swap clothing,"
-  },
-  {
-    "index": 217,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17868,
-    "endFrame": 17926,
-    "startSeconds": 595.59,
-    "endSeconds": 597.55,
-    "text": "styles, backgrounds or subjects,"
-  },
-  {
-    "index": 218,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 17926,
-    "endFrame": 18012,
-    "startSeconds": 597.55,
-    "endSeconds": 600.41,
-    "text": "edit specific areas and add visual effects."
-  },
-  {
-    "index": 219,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 18031,
-    "endFrame": 18121,
-    "startSeconds": 601.03,
-    "endSeconds": 604.03,
-    "text": "A third turns written game descriptions into playable"
-  },
-  {
-    "index": 220,
-    "sceneId": "s11_vidu_s3_real_time_interaction_ed",
-    "startFrame": 18121,
-    "endFrame": 18135,
-    "startSeconds": 604.03,
-    "endSeconds": 604.51,
-    "text": "worlds."
-  },
-  {
-    "index": 221,
+    "index": 136,
     "sceneId": "recap",
-    "startFrame": 18207,
-    "endFrame": 18265,
-    "startSeconds": 606.9,
-    "endSeconds": 608.82,
+    "startFrame": 11879,
+    "endFrame": 11937,
+    "startSeconds": 395.98,
+    "endSeconds": 397.9,
     "text": "To recap today's top stories."
   },
   {
-    "index": 222,
+    "index": 137,
     "sceneId": "recap",
-    "startFrame": 18296,
-    "endFrame": 18402,
-    "startSeconds": 609.86,
-    "endSeconds": 613.4,
-    "text": "Emergent Launches AI Agents to Help SMBs Create Videos"
+    "startFrame": 11968,
+    "endFrame": 12062,
+    "startSeconds": 398.92,
+    "endSeconds": 402.08,
+    "text": "Anthropic tries to block Claude AI from being used to"
   },
   {
-    "index": 223,
+    "index": 138,
     "sceneId": "recap",
-    "startFrame": 18402,
-    "endFrame": 18444,
-    "startSeconds": 613.4,
-    "endSeconds": 614.8,
-    "text": "and Manage Social Media."
+    "startFrame": 12062,
+    "endFrame": 12101,
+    "startSeconds": 402.08,
+    "endSeconds": 403.38,
+    "text": "crack security systems."
   },
   {
-    "index": 224,
+    "index": 139,
     "sceneId": "recap",
-    "startFrame": 18470,
-    "endFrame": 18558,
-    "startSeconds": 615.66,
-    "endSeconds": 618.6,
-    "text": "Instinct and DoorDash team up for agent-led deliveries."
+    "startFrame": 12124,
+    "endFrame": 12236,
+    "startSeconds": 404.14,
+    "endSeconds": 407.86,
+    "text": "'Machine-speed\u2019 defense: FBI warns hackers can strike in"
   },
   {
-    "index": 225,
+    "index": 140,
     "sceneId": "recap",
-    "startFrame": 18587,
-    "endFrame": 18681,
-    "startSeconds": 619.58,
-    "endSeconds": 622.7,
-    "text": "Inco AI wants to speed up AI inference using,"
+    "startFrame": 12236,
+    "endFrame": 12314,
+    "startSeconds": 407.86,
+    "endSeconds": 410.46,
+    "text": "under three hours as AI speeds up attacks."
   },
   {
-    "index": 226,
+    "index": 141,
     "sceneId": "recap",
-    "startFrame": 18692,
-    "endFrame": 18737,
-    "startSeconds": 623.08,
-    "endSeconds": 624.58,
-    "text": "you guessed it, AI agents."
+    "startFrame": 12349,
+    "endFrame": 12407,
+    "startSeconds": 411.64,
+    "endSeconds": 413.58,
+    "text": "Microsoft calls for AI laws,"
   },
   {
-    "index": 227,
+    "index": 142,
     "sceneId": "recap",
-    "startFrame": 18772,
-    "endFrame": 18821,
-    "startSeconds": 625.72,
-    "endSeconds": 627.38,
-    "text": "MiniMax open-."
+    "startFrame": 12418,
+    "endFrame": 12487,
+    "startSeconds": 413.94,
+    "endSeconds": 416.24,
+    "text": "warning that agents are slipping out of human control."
   },
   {
-    "index": 228,
+    "index": 143,
     "sceneId": "recap",
-    "startFrame": 18821,
-    "endFrame": 18950,
-    "startSeconds": 627.38,
-    "endSeconds": 631.66,
-    "text": "Gov't, Nvidia join hands to establish AI-RAN research"
+    "startFrame": 12517,
+    "endFrame": 12637,
+    "startSeconds": 417.24,
+    "endSeconds": 421.22,
+    "text": "Colossal-AI developer HPC-AI Tech reaches roughly 1"
   },
   {
-    "index": 229,
+    "index": 144,
     "sceneId": "recap",
-    "startFrame": 18950,
-    "endFrame": 18991,
-    "startSeconds": 631.66,
-    "endSeconds": 633.02,
-    "text": "and testing hub in Korea."
+    "startFrame": 12637,
+    "endFrame": 12700,
+    "startSeconds": 421.22,
+    "endSeconds": 423.34,
+    "text": "billion dollars valuation in new funding."
   },
   {
-    "index": 230,
+    "index": 145,
     "sceneId": "recap",
-    "startFrame": 19024,
-    "endFrame": 19130,
-    "startSeconds": 634.14,
-    "endSeconds": 637.68,
-    "text": "Cyient Semiconductors Taps CG Semi to Bring Chip Testing"
+    "startFrame": 12733,
+    "endFrame": 12838,
+    "startSeconds": 424.44,
+    "endSeconds": 427.94,
+    "text": "Samsung's Biggest Acquisition is a 14.5 billion dollars"
   },
   {
-    "index": 231,
+    "index": 146,
     "sceneId": "recap",
-    "startFrame": 19130,
-    "endFrame": 19145,
-    "startSeconds": 637.68,
-    "endSeconds": 638.18,
-    "text": "to India."
+    "startFrame": 12838,
+    "endFrame": 12905,
+    "startSeconds": 427.94,
+    "endSeconds": 430.16,
+    "text": "Bet on AI Data Centre Cooling."
   },
   {
-    "index": 232,
+    "index": 147,
+    "sceneId": "recap",
+    "startFrame": 12935,
+    "endFrame": 13030,
+    "startSeconds": 431.16,
+    "endSeconds": 434.32,
+    "text": "Australia latest victim in global surge of AI-fuelled"
+  },
+  {
+    "index": 148,
+    "sceneId": "recap",
+    "startFrame": 13030,
+    "endFrame": 13036,
+    "startSeconds": 434.32,
+    "endSeconds": 434.54,
+    "text": "hacks."
+  },
+  {
+    "index": 149,
     "sceneId": "outro",
-    "startFrame": 19214,
-    "endFrame": 19292,
-    "startSeconds": 640.48,
-    "endSeconds": 643.06,
+    "startFrame": 13107,
+    "endFrame": 13185,
+    "startSeconds": 436.9,
+    "endSeconds": 439.5,
     "text": "Those were today's critical developments across global"
   },
   {
-    "index": 233,
+    "index": 150,
     "sceneId": "outro",
-    "startFrame": 19292,
-    "endFrame": 19331,
-    "startSeconds": 643.06,
-    "endSeconds": 644.38,
+    "startFrame": 13185,
+    "endFrame": 13222,
+    "startSeconds": 439.5,
+    "endSeconds": 440.72,
     "text": "artificial intelligence."
   },
   {
-    "index": 234,
+    "index": 151,
     "sceneId": "outro",
-    "startFrame": 19363,
-    "endFrame": 19409,
-    "startSeconds": 645.42,
-    "endSeconds": 646.96,
+    "startFrame": 13255,
+    "endFrame": 13302,
+    "startSeconds": 441.84,
+    "endSeconds": 443.4,
     "text": "From our bureaus covering World,"
   },
   {
-    "index": 235,
+    "index": 152,
     "sceneId": "outro",
-    "startFrame": 19420,
-    "endFrame": 19507,
-    "startSeconds": 647.34,
-    "endSeconds": 650.24,
+    "startFrame": 13313,
+    "endFrame": 13400,
+    "startSeconds": 443.76,
+    "endSeconds": 446.66,
     "text": "USA, China, Asia, and India,"
   },
   {
-    "index": 236,
+    "index": 153,
     "sceneId": "outro",
-    "startFrame": 19519,
-    "endFrame": 19597,
-    "startSeconds": 650.62,
-    "endSeconds": 653.22,
+    "startFrame": 13412,
+    "endFrame": 13489,
+    "startSeconds": 447.06,
+    "endSeconds": 449.64,
     "text": "thank you for watching SanMitra AI News Wire."
   },
   {
-    "index": 237,
+    "index": 154,
     "sceneId": "outro",
-    "startFrame": 19633,
-    "endFrame": 19719,
-    "startSeconds": 654.44,
-    "endSeconds": 657.3,
+    "startFrame": 13526,
+    "endFrame": 13612,
+    "startSeconds": 450.86,
+    "endSeconds": 453.74,
     "text": "Subscribe now for daily institutional AI intelligence."
   }
 ]

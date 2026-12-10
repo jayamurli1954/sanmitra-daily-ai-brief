@@ -1,53 +1,32 @@
 {
   "weekly": false,
-  "date": "2026-12-09",
-  "formattedDate": "09 December 2026",
-  "title": "Anthropic tries to block Claude AI | 'Machine-speed’ defense: FBI warns | Microsoft calls for AI laws, | AI News 09 December 2026",
+  "date": "2026-12-10",
+  "formattedDate": "10 December 2026",
+  "title": "Horizon Robotics unveils HWM-0 | World Mechanics launches with 30 | Scared of getting fired by AI? In | AI News 10 December 2026",
   "intro": {
-    "durationSeconds": 62,
+    "durationSeconds": 59,
     "headline": "GLOBAL AI INTELLIGENCE WIRE",
     "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
-    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 09 December 2026. First, today's top headlines: Anthropic tries to block Claude AI from being used to crack security systems. 'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. Microsoft calls for AI laws, warning that agents are slipping out of human control. Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding. Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling. Australia latest victim in global surge of AI-fuelled hacks. AI warning from doctors as families blame ChatGPT for sons' deaths. Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3. Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files. What India’s VCs Really Wanted From AI Startups in 2026. And now, the news in brief.",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 10 December 2026. First, today's top headlines: Horizon Robotics unveils HWM-0 world model trained largely on human video. World Mechanics launches with 30 million dollars to peer inside the AI that powers robots. Scared of getting fired by AI? In Europe, it could soon be banned. WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds. NuSummit launches cloud offerings for regulated industries, combining AWS expertise with AI-driven orchestration. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger. Nscale funding squeeze halts work on giant US data center. Kunlun Tech's SkyProduction Launches Dubbing Desk for 38-Language Short-Drama Localization. Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoid. Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, and Editing. And now, the news in brief.",
     "headlines": [
-      "Anthropic tries to block Claude AI from being used to crack security systems",
-      "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-      "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
-      "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
-      "Australia latest victim in global surge of AI-fuelled hacks",
-      "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3",
-      "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
-      "What India’s VCs Really Wanted From AI Startups in 2026"
+      "Horizon Robotics unveils HWM-0 world model trained largely on human video",
+      "World Mechanics launches with 30 million dollars to peer inside the AI that powers robots",
+      "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds",
+      "NuSummit launches cloud offerings for regulated industries, combining AWS expertise with AI-driven orchestration",
+      "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "Nscale funding squeeze halts work on giant US data center",
+      "Kunlun Tech's SkyProduction Launches Dubbing Desk for 38-Language Short-Drama Localization",
+      "Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoid",
+      "Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, and Editing"
     ]
   },
   "transitions": [
     {
-      "id": "transition_usa",
-      "region": "USA",
-      "title": "NEXT: USA & REGIONAL STRATEGY",
-      "display": "NEXT: USA",
-      "durationSeconds": 2
-    },
-    {
       "id": "transition_china",
       "region": "CHINA",
       "title": "NEXT: CHINA & REGIONAL STRATEGY",
       "display": "NEXT: CHINA",
-      "durationSeconds": 2
-    },
-    {
-      "id": "transition_asia",
-      "region": "ASIA",
-      "title": "NEXT: ASIA & REGIONAL STRATEGY",
-      "display": "NEXT: ASIA",
-      "durationSeconds": 2
-    },
-    {
-      "id": "transition_india",
-      "region": "INDIA",
-      "title": "NEXT: INDIA & REGIONAL STRATEGY",
-      "display": "NEXT: INDIA",
       "durationSeconds": 2
     },
     {
@@ -69,276 +48,290 @@
       "region": "INDIA",
       "title": "NEXT: INDIA & REGIONAL STRATEGY",
       "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
       "durationSeconds": 2
     }
   ],
   "stories": [
     {
-      "id": "s1_anthropic_tries_to_block_claude",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "subheadline": "Source: BBC",
+      "id": "s1_horizon_robotics_unveils_hwm_0_w",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Horizon Robotics unveils HWM-0 world model trained largely on human video",
+      "subheadline": "Source: TechNode",
       "importanceScore": 99,
-      "durationSeconds": 43,
-      "source": "BBC",
-      "sourceUrl": "https://is.gd/XTdYX0",
+      "durationSeconds": 42,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/JiFqNm",
       "researchDesk": "",
-      "script": "Our lead story today. Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems. Anthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action. Sam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were \"improving rapidly\" and its safeguards \"need to keep pace\". Cryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.",
-      "whyThisMatters": "Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.",
+      "script": "Our lead story today. Horizon Robotics has introduced HWM-0, a robot foundation world model that combines task understanding, prediction of physical changes and action generation. The system learns from approximately 107,000 hours of physical interaction data, most of it first-person video of people performing everyday activities. The training mix includes around 98,000 hours of human video, 7,000 hours of robot data and 2,200 hours of simulation. Robot demonstrations cover 15 different embodiments. Additional visual question-answering supervision helps connect language instructions with objects, locations and actions. Horizon demonstrated tasks such as hanging clothes, which require coordinated arms and handling deformable fabric.",
+      "whyThisMatters": "Horizon Robotics has introduced HWM-0, a robot foundation world model that combines task understanding, prediction of physical changes and action generation.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Anthropic tries to block Claude AI from being used to crack security systems",
-        "BBC"
+        "Horizon Robotics unveils HWM-0 world model trained largely on human video",
+        "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-09/s1_cut1.jpg",
-          "badge": "CLAUDE • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-10/s1_cut1.jpg",
+          "badge": "JENSEN HUANG",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s2_machine_speed_defense_fbi_warns",
+      "id": "s2_world_mechanics_launches_with_30",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-      "subheadline": "Source: CNBC",
-      "importanceScore": 95,
-      "durationSeconds": 24,
-      "source": "CNBC",
-      "sourceUrl": "https://is.gd/YOh3ml",
-      "researchDesk": "",
-      "script": "Also today. \"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-      "whyThisMatters": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI",
-        "CNBC"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-09/s2_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
-          "panDirection": "zoomOut"
-        }
-      ]
-    },
-    {
-      "id": "s3_microsoft_calls_for_ai_laws_warn",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "headline": "World Mechanics launches with 30 million dollars to peer inside the AI that powers robots",
       "subheadline": "Source: TechCrunch",
       "importanceScore": 95,
       "durationSeconds": 24,
       "source": "TechCrunch",
-      "sourceUrl": "https://is.gd/3fQuhd",
+      "sourceUrl": "https://is.gd/vp0wu8",
       "researchDesk": "",
-      "script": "In other news. Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "whyThisMatters": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+      "script": "Turning to the United States. A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "whyThisMatters": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Microsoft calls for AI laws, warning that agents are slipping out of human contr",
+        "World Mechanics launches with 30 million dollars to peer inside the AI that powe",
         "TechCrunch"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-09/s3_cut1.jpg",
-          "badge": "SUWON • SAMSUNG DIGITAL CITY HEADQUARTERS",
-          "panDirection": "panLeft"
-        }
-      ]
-    },
-    {
-      "id": "s4_colossal_ai_developer_hpc_ai_tec",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
-      "subheadline": "Source: TechNode",
-      "importanceScore": 90,
-      "durationSeconds": 44,
-      "source": "TechNode",
-      "sourceUrl": "https://is.gd/GZ3553",
-      "researchDesk": "",
-      "script": "In China. HPC-AI Tech, the developer of Colossal-AI and Open-Sora, has completed a financing round valuing the company at RMB 7.1 billion, or roughly 1 billion dollars . Eleven institutions participated, including smartphone maker OPPO, data-center operator Sinnet and digital publishing company COL Group. Founded in 2021, HPC-AI Tech develops infrastructure for training, fine-tuning and deploying large AI models. Colossal-AI provides distributed training tools, while Open-Sora focuses on video generation. The company also offers inference acceleration, private model deployment and model APIs. Following the financing, HPC-AI Tech plans to focus on infrastructure built around Chinese chips, improving the efficiency and stability of model training and inference.",
-      "whyThisMatters": "HPC-AI Tech, the developer of Colossal-AI and Open-Sora, has completed a financing round valuing the company at RMB 7.1 billion, or roughly $1 billion.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in",
-        "TechNode"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-09/s4_cut1.jpg",
-          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
-          "panDirection": "panRight"
-        }
-      ]
-    },
-    {
-      "id": "s5_samsung_s_biggest_acquisition_is",
-      "region": "ASIA",
-      "category": "ASIA Intelligence",
-      "categoryTag": "ASIA • SPECIAL REPORT",
-      "headline": "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
-      "subheadline": "Source: Analytics India Magazine",
-      "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/NT0oMz",
-      "researchDesk": "",
-      "script": "In Asia. Modexus, a leader in thermal management technology and commercial HVAC solutions, has 29 manufacturing facilities across 10 countries in North America, Europe",
-      "whyThisMatters": "Modexus, a leader in thermal management technology and commercial HVAC solutions, has 29 manufacturing facilities across 10 countries in North America, Europe",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Co",
-        "Analytics India Magazine"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-09/s5_cut1.jpg",
-          "badge": "CNBC • OFFICIAL LOGO",
-          "panDirection": "zoomIn"
-        }
-      ]
-    },
-    {
-      "id": "s6_australia_latest_victim_in_globa",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Australia latest victim in global surge of AI-fuelled hacks",
-      "subheadline": "Source: The Economic Times",
-      "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136579374.cms",
-      "researchDesk": "",
-      "script": "Turning to India. (Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) Woolworths says first of two attacks affected 14 million customers Australia Post says hack exposed data of",
-      "whyThisMatters": "(Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) * Woolworths says first of two attacks affected 14 million customers * Australia Post says hack exposed data of",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Australia latest victim in global surge of AI-fuelled hacks",
-        "The Economic Times"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-09/s6_cut1.jpg",
-          "badge": "CHATGPT • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-10/s2_cut1.jpg",
+          "badge": "HORIZON ROBOTICS",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s7_ai_warning_from_doctors_as_famil",
-      "region": "WORLD",
-      "category": "WORLD Intelligence",
-      "categoryTag": "WORLD • SPECIAL REPORT",
-      "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "subheadline": "Source: BBC",
-      "importanceScore": 90,
-      "durationSeconds": 41,
-      "source": "BBC",
-      "sourceUrl": "https://is.gd/8Yqm9C",
+      "id": "s3_scared_of_getting_fired_by_ai_in",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/1nH9f8",
       "researchDesk": "",
-      "script": "Around the world. The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health. The president of the Royal College of GPs said chatbots can give \"seemingly convincing\" diagnoses that are inaccurate or harmful. It comes as two families have told the BBC about the role they claim ChatGPT played in their sons' deaths.",
-      "whyThisMatters": "The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend Senior doctors have warned of t",
+      "script": "In other news. \"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
+      "whyThisMatters": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
       "sourceType": "reporting",
       "keyPoints": [
-        "AI warning from doctors as families blame ChatGPT for sons' deaths",
-        "BBC"
+        "Scared of getting fired by AI? In Europe, it could soon be banned",
+        "CNBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-09/s7_cut1.jpg",
-          "badge": "MICROSOFT • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-10/s3_cut1.jpg",
+          "badge": "SPACEX",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s8_google_pushes_into_canva_s_turf",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s4_weride_launches_genesis_2_0_to_t",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds",
+      "subheadline": "Source: TechNode",
       "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/Sr6oSl",
+      "durationSeconds": 51,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/lTbkvp",
       "researchDesk": "",
-      "script": "Turning to the United States. Nano Banana 3 allows users to isolate objects in an image through a tap, doodle or text prompt and edit them without changing the rest of the composition.",
-      "whyThisMatters": "Nano Banana 3 allows users to isolate objects in an image through a tap, doodle or text prompt and edit them without changing the rest of the composition.",
+      "script": "In China. WeRide has introduced GENESIS 2.0, a world model that generates driving scenarios and simulates different outcomes from the same starting conditions. The system supports both robotaxi development and advanced driver-assistance testing, allowing engineers to vary road layouts, weather, traffic behavior and the vehicle’s driving strategy. In its release announcement , WeRide describes generating scenarios from text or reference images, then changing individual variables for controlled comparisons. Engineers could adjust when a pedestrian appears or compare braking with changing lanes. The system produces 3D scene structures and sensor views for configurations of up to 11 cameras and four lidars. Each simulated branch can run in a closed loop for up to two minutes, exposing vehicles to sequences of rare or difficult events.",
+      "whyThisMatters": "WeRide has introduced GENESIS 2.0, a world model that generates driving scenarios and simulates different outcomes from the same starting conditions.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana",
-        "Analytics India Magazine"
+        "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable paralle",
+        "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-09/s8_cut1.jpg",
-          "badge": "CUPERTINO • APPLE PARK",
+          "image": "aibrief/assets/editorial/2026-12-10/s4_cut1.jpg",
+          "badge": "DEEPSEEK • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s9_tencent_workbuddy_can_now_edit_a",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
-      "subheadline": "Source: TechNode",
+      "id": "s5_nusummit_launches_cloud_offering",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "NuSummit launches cloud offerings for regulated industries, combining AWS expertise with AI-driven orchestration",
+      "subheadline": "Source: The Economic Times",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "TechNode",
-      "sourceUrl": "https://is.gd/IDlW9C",
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136614447.cms",
       "researchDesk": "",
-      "script": "In China. Tencent’s WorkBuddy AI assistant has added connections to Apple’s Keynote, Pages and Numbers applications, enabling Mac users to read and modify documents through conversational instructions. Changes appear directly in the original application window, with connections handled through Apple’s Model Context Protocol support. For Keynote, WorkBuddy can summarize slides, translate selected text and identify inconsistent figures […]",
-      "whyThisMatters": "Tencent’s WorkBuddy AI assistant has added connections to Apple’s Keynote, Pages and Numbers applications, enabling Mac users to read and modify documents through conversational instructions.",
+      "script": "Turning to India. NuSummit has launched a new suite of cloud offerings for regulated industries, helping enterprises unify cloud modernization, security, governance, FinOps, and AI readiness through its AWS expertise and Cloud Orchestrate platform.",
+      "whyThisMatters": "NuSummit has launched a new suite of cloud offerings for regulated industries, helping enterprises unify cloud modernization, security, governance, FinOps, and AI readiness through its AWS expertise and Cloud Orchestrate",
       "sourceType": "reporting",
       "keyPoints": [
-        "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
-        "TechNode"
+        "NuSummit launches cloud offerings for regulated industries, combining AWS expert",
+        "The Economic Times"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-09/s9_cut1.jpg",
-          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-10/s5_cut1.jpg",
+          "badge": "WERIDE • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s10_what_india_s_vcs_really_wanted_f",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "What India’s VCs Really Wanted From AI Startups in 2026",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s6_as_google_launches_its_ai_agent",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "subheadline": "Source: TechCrunch",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/NdJhi2",
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/rPDIi4",
       "researchDesk": "",
-      "script": "Turning to India. In the first nine months of 2026, Indian AI companies raised 1.6 billion dollars , almost double the 822 million dollars raised during the same period last year.",
-      "whyThisMatters": "In the first nine months of 2026, Indian AI companies raised $1.6 billion, almost double the $822 million raised during the same period last year.",
+      "script": "Turning to the United States. The expansion will put Muse in front of more people in a format that already feels familiar to them a messaging app rather than requiring them to download a separate application just to run the AI assistant.",
+      "whyThisMatters": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
       "sourceType": "reporting",
       "keyPoints": [
-        "What India’s VCs Really Wanted From AI Startups in 2026",
-        "Analytics India Magazine"
+        "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "TechCrunch"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-09/s10_cut1.jpg",
-          "badge": "CANVA • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-10/s6_cut1.jpg",
+          "badge": "TENCENT",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_nscale_funding_squeeze_halts_wor",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Nscale funding squeeze halts work on giant US data center",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 25,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136610451.cms",
+      "researchDesk": "",
+      "script": "In other news. Construction on one of the largest AI data center projects in the United States is being paused for lack of funding, its developer said Wednesday, as talks with chip giant Nvidia over a key loan guarantee reportedly drag on. Nscale has been trying to arrange a bridge loan for the project backed by credit guarantees from Nvidia.",
+      "whyThisMatters": "Construction on one of the largest AI data center projects in the United States is being paused for lack of funding, its developer said Wednesday, as talks with chip giant Nvidia over a key loan guarantee reportedly drag",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Nscale funding squeeze halts work on giant US data center",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-10/s7_cut1.jpg",
+          "badge": "TECHCRUNCH • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_kunlun_tech_s_skyproduction_laun",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Kunlun Tech's SkyProduction Launches Dubbing Desk for 38-Language Short-Drama Localization",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Pandaily",
+      "sourceUrl": "https://pandaily.com/kunlun-tech-skyproduction-dubbing-desk",
+      "researchDesk": "",
+      "script": "In China. Kunlun Tech's SkyProduction workbench launched a dubbing desk linking 38-language translation, AI dubbing, review and delivery for short dramas, with dubbing from 2 yuan per minute.",
+      "whyThisMatters": "Kunlun Tech's SkyProduction workbench launched a dubbing desk linking 38-language translation, AI dubbing, review and delivery for short dramas, with dubbing from 2 yuan per minute.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Kunlun Tech's SkyProduction Launches Dubbing Desk for 38-Language Short-Drama Lo",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-10/s8_cut1.jpg",
+          "badge": "AMAZON WEB SERVICES • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_galbot_unveils_astrabrain_embodi",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoid",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/kfmJwe",
+      "researchDesk": "",
+      "script": "Elsewhere. Galbot unveiled AstraBrain, including WAM 0.5 and AstraBrain URA, and revealed a next-generation full-size humanoid without name, specs, or production timing.",
+      "whyThisMatters": "Galbot unveiled AstraBrain, including WAM 0.5 and AstraBrain URA, and revealed a next-generation full-size humanoid without name, specs, or production timing.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoi",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-10/s9_cut1.jpg",
+          "badge": "NSCALE • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_kunlun_tech_s_skywork_ai_release",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, and Editing",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/GIwRO8",
+      "researchDesk": "",
+      "script": "Also today. The GitHub repo has eval code and the SkyAudio-EditBench benchmark; access is via hosted API.",
+      "whyThisMatters": "Kunlun Tech’s Skywork AI released SkyAudio, combining audio understanding, generation, and editing.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, ",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-10/s10_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomOut"
         }
       ]
@@ -347,15 +340,15 @@
   "recap": {
     "durationSeconds": 12,
     "headline": "TODAY'S CRITICAL DEVELOPMENTS",
-    "script": "To recap today's top stories. Anthropic tries to block Claude AI from being used to crack security systems. 'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. Microsoft calls for AI laws, warning that agents are slipping out of human control. Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding. Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling. Australia latest victim in global surge of AI-fuelled hacks.",
+    "script": "To recap today's top stories. Horizon Robotics unveils HWM-0 world model trained largely on human video. World Mechanics launches with 30 million dollars to peer inside the AI that powers robots. Scared of getting fired by AI? In Europe, it could soon be banned. WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds. NuSummit launches cloud offerings for regulated industries, combining AWS expertise with AI-driven orchestration. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger.",
     "items": [
-      "✓ Anthropic tries to block Claude AI from being us",
-      "✓ 'Machine-speed’ defense: FBI warns hackers can s",
-      "✓ Microsoft calls for AI laws, warning that agents",
-      "✓ Colossal-AI developer HPC-AI Tech reaches roughl",
-      "✓ Samsung's Biggest Acquisition is a 14.5 billion ",
-      "✓ Australia latest victim in global surge of AI-fu",
-      "✓ AI warning from doctors as families blame ChatGP"
+      "✓ Horizon Robotics unveils HWM-0 world model train",
+      "✓ World Mechanics launches with 30 million dollars",
+      "✓ Scared of getting fired by AI? In Europe, it cou",
+      "✓ WeRide launches GENESIS 2.0 to train autonomous ",
+      "✓ NuSummit launches cloud offerings for regulated ",
+      "✓ As Google launches its AI agent ‘minis,’ Meta’s ",
+      "✓ Nscale funding squeeze halts work on giant US da"
     ]
   },
   "outro": {
@@ -374,31 +367,31 @@
   },
   "ticker": [
     "SanMitra AI News Wire v6.0",
-    "Anthropic tries to block Claude AI from being",
-    "'Machine-speed’ defense: FBI warns hackers ca",
-    "Microsoft calls for AI laws, warning that age",
-    "Colossal-AI developer HPC-AI Tech reaches rou",
-    "Samsung's Biggest Acquisition is a 14.5 billi",
-    "Australia latest victim in global surge of AI",
-    "AI warning from doctors as families blame Cha",
-    "Google Pushes Into Canva’s Turf With Layer-Ba",
-    "Tencent WorkBuddy can now edit Apple Keynote,",
-    "What India’s VCs Really Wanted From AI Startu"
+    "Horizon Robotics unveils HWM-0 world model tr",
+    "World Mechanics launches with 30 million doll",
+    "Scared of getting fired by AI? In Europe, it ",
+    "WeRide launches GENESIS 2.0 to train autonomo",
+    "NuSummit launches cloud offerings for regulat",
+    "As Google launches its AI agent ‘minis,’ Meta",
+    "Nscale funding squeeze halts work on giant US",
+    "Kunlun Tech's SkyProduction Launches Dubbing ",
+    "Galbot Unveils AstraBrain Embodied Stack and ",
+    "Kunlun Tech’s Skywork AI Releases SkyAudio fo"
   ],
   "thumbnail": {
-    "date": "09 DECEMBER 2026",
-    "headline": "ANTHROPIC TRIES TO BLOCK CLAUDE AI FROM",
+    "date": "10 DECEMBER 2026",
+    "headline": "HORIZON ROBOTICS UNVEILS HWM-0 WORLD MODEL",
     "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
     "storyHighlights": [
-      "ANTHROPIC TRIES TO BLOCK CLAUDE AI",
-      "'MACHINE-SPEED’ DEFENSE: FBI WARNS",
-      "MICROSOFT CALLS FOR AI LAWS,",
-      "COLOSSAL-AI DEVELOPER HPC-AI TECH"
+      "HORIZON ROBOTICS UNVEILS HWM-0",
+      "WORLD MECHANICS LAUNCHES WITH 30",
+      "SCARED OF GETTING FIRED BY AI? IN",
+      "WERIDE LAUNCHES GENESIS 2.0 TO"
     ]
   },
   "youtubeMetadata": {
-    "title": "Anthropic tries to block Claude AI | 'Machine-speed’ defense: FBI warns | Microsoft calls for AI laws, | AI News 09 December 2026",
-    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 09 December 2026.",
+    "title": "Horizon Robotics unveils HWM-0 | World Mechanics launches with 30 | Scared of getting fired by AI? In | AI News 10 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 10 December 2026.",
     "tags": [
       "AI",
       "ArtificialIntelligence",
