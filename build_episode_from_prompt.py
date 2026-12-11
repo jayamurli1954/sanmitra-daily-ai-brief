@@ -24,7 +24,7 @@ from src.aibrief.crew.fact_checker import (
     FEATURE_DESK, FEATURE_MAX_SENTENCES, FEATURE_MAX_WORDS, MAX_EPISODE_STORIES, MIN_EPISODE_STORIES,
     STORY_MAX_SENTENCES, STORY_MAX_WORDS, is_research_desk,
 )
-from src.aibrief.crew.text_utils import is_election_story, same_event, source_link_problem, split_sentences
+from src.aibrief.crew.text_utils import is_election_story, same_story_in_episode, source_link_problem, split_sentences
 from src.aibrief.paywall_detector import find_free_alternative, is_paywalled_url
 from src.aibrief.source_authority import is_company_source, score_source
 from src.aibrief.url_cleaner import clean_and_shorten_url
@@ -159,8 +159,9 @@ def deduplicate_stories(raw_stories: list) -> list:
         }
         
         # Same event under different wording ("Firmus pulls ASX float" /
-        # "Firmus withdraws historic IPO") is caught by same_event().
-        is_duplicate = any(same_event(story["headline"], kept["headline"]) for kept in unique_stories)
+        # "Firmus withdraws historic IPO") is caught by same_event(), and two
+        # outlets' takes on one event by the names their bodies share.
+        is_duplicate = any(same_story_in_episode(story, kept) for kept in unique_stories)
         for seen in seen_signatures:
             # Overlap threshold
             intersection = words & seen
