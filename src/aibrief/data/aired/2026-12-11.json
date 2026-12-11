@@ -1,0 +1,426 @@
+{
+  "weekly": false,
+  "date": "2026-12-11",
+  "formattedDate": "11 December 2026",
+  "title": "Blocked on WhatsApp, Instinct | Google engineer resigns over | Gemini in Chrome can now | AI News 11 December 2026",
+  "intro": {
+    "durationSeconds": 58,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 11 December 2026. First, today's top headlines: Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants. Google engineer resigns over ‘reckless pace of AI development’. Gemini in Chrome can now automatically apply saved AI skills. PETKIT wants to be the “DJI” of pet tech by making pet care smarter with hard-to-replicate technology. AI firms want Australia to change copyright laws - artists are crying foul. Australian researchers create font to frustrate AI bots. ChatGPT spots man is having stroke in chat about tech support. AI is about to bestow income inequality we’ve never seen before. Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates. AI agent Instinct rolls out its own app ahead of WhatsApp removal. And now, the news in brief.",
+    "headlines": [
+      "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants",
+      "Google engineer resigns over ‘reckless pace of AI development’",
+      "Gemini in Chrome can now automatically apply saved AI skills",
+      "PETKIT wants to be the “DJI” of pet tech by making pet care smarter with hard-to-replicate technology",
+      "AI firms want Australia to change copyright laws - artists are crying foul",
+      "Australian researchers create font to frustrate AI bots",
+      "ChatGPT spots man is having stroke in chat about tech support",
+      "AI is about to bestow income inequality we’ve never seen before",
+      "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_blocked_on_whatsapp_instinct_loo",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 99,
+      "durationSeconds": 50,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/hwSzty",
+      "researchDesk": "",
+      "script": "Our lead story today. Instinct, the maker of an AI personal assistant, is moving onto other messaging services after Meta limited how outside AI assistants can operate on WhatsApp, Analytics India Magazine reports. Founder Noah Shinn said the restrictions take effect on December 14. Writing on X, he said the assistant would stay on WhatsApp in Europe, Brazil and Turkey. In other affected markets, users can reach it through Signal, Telegram, Rich Communication Services, known as RCS, and Instinct's own mobile apps. Meta first set out the limits last year by revising its WhatsApp Business terms. That policy came into force in January and bars companies from the WhatsApp Business Platform if their main offering is a general-purpose AI assistant.",
+      "whyThisMatters": "Instinct, the maker of an AI personal assistant, is moving onto other messaging services after Meta limited how outside AI assistants can operate on WhatsApp, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s1_cut1.jpg",
+          "badge": "WHATSAPP • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_google_engineer_resigns_over_rec",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/2JZ6Tn",
+      "researchDesk": "",
+      "script": "Also today. Jeff Klingner, a Google engineer for 14 years, has publicly quit, TechCrunch reports, citing the company's shift away from its position on AI weapons and what he called a \"reckless pace of AI development.\"",
+      "whyThisMatters": "Jeff Klingner, a Google engineer for 14 years, has publicly quit, TechCrunch reports, citing the company's shift away from its position on AI weapons and what he called a \"reckless pace of AI development.\"",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Google engineer resigns over ‘reckless pace of AI development’",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s2_cut1.jpg",
+          "badge": "MOUNTAIN VIEW • GOOGLEPLEX HEADQUARTERS",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_gemini_in_chrome_can_now_automat",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Gemini in Chrome can now automatically apply saved AI skills",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/lzGep5",
+      "researchDesk": "",
+      "script": "In other news. Users can also create skills by chatting with Gemini and attach reference files to their instructions.",
+      "whyThisMatters": "Chrome can now apply saved AI skills automatically, TechCrunch reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Gemini in Chrome can now automatically apply saved AI skills",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s3_cut1.jpg",
+          "badge": "GEMINI • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_petkit_wants_to_be_the_dji_of_pe",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "PETKIT wants to be the “DJI” of pet tech by making pet care smarter with hard-to-replicate technology",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/Adjb2G",
+      "researchDesk": "",
+      "script": "In China. PETKIT, founded in 2013, posted revenue of about RMB 1.1 billion in 2024, with close to half earned abroad, TechNode reports. The pet tech company now counts 6 million users in more than 60 countries. In October 2026 it launched PETKIT TRACE, an AI platform linking data from daily pet care with veterinary expertise.",
+      "whyThisMatters": "PETKIT, founded in 2013, posted revenue of about RMB 1.1 billion in 2024, with close to half earned abroad, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "PETKIT wants to be the “DJI” of pet tech by making pet care smarter with hard-to",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s4_cut1.jpg",
+          "badge": "DJI • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_ai_firms_want_australia_to_chang",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 57,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/KzmHNL",
+      "researchDesk": "",
+      "script": "In Asia. Some of Australia's best-known musicians are campaigning against possible changes to the country's copyright laws sought by AI companies, the BBC reports. Nearly 40 years ago, Sir Elton John hosted the first edition of the Arias, Australia's biggest music awards. Last month he returned to the ceremony in Sydney by video, carrying a message for the government: it should not let AI use any Australian artist's work unless full permission has been given. His appeal has been taken up by leading figures in Australian music, among them Jimmy Barnes, Spiderbait and Paul Kelly, who have helped start a campaign against reported government proposals. Those proposals follow lobbying by firms such as OpenAI and Anthropic. If adopted, the changes would make it much simpler for such companies to use copyrighted material to train their models.",
+      "whyThisMatters": "Some of Australia's best-known musicians are campaigning against possible changes to the country's copyright laws sought by AI companies, the BBC reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI firms want Australia to change copyright laws - artists are crying foul",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s5_cut1.jpg",
+          "badge": "ASIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_australian_researchers_create_fo",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Australian researchers create font to frustrate AI bots",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 26,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136645552.cms",
+      "researchDesk": "",
+      "script": "Turning to India. RMIT University in Melbourne has launched a typeface designed to be easy for people to read but hard for AI crawlers to scrape, The Economic Times reports. Called Sans AI, the font was released earlier this month with the aim of protecting original work. It is the newest attempt to make written text what is described as \"resistant to machines\".",
+      "whyThisMatters": "RMIT University in Melbourne has launched a typeface designed to be easy for people to read but hard for AI crawlers to scrape, The Economic Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Australian researchers create font to frustrate AI bots",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s6_cut1.jpg",
+          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_chatgpt_spots_man_is_having_stro",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "ChatGPT spots man is having stroke in chat about tech support",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/gzmHGo",
+      "researchDesk": "",
+      "script": "Around the world. A conversation with an AI chatbot about computer trouble ended with a 60-year-old man being treated for a stroke, the BBC reports. The man, identified only as A., had asked OpenAI's ChatGPT for help with technical problems. The chatbot picked up on garbled wording in his messages, told him he could be having a neurological episode, and advised him to contact emergency services. He went to Shaare Zedek Medical Center in Jerusalem, where a mini-stroke was confirmed, and he stayed in hospital for several days. Afterwards he said he had been \"very lucky\" to follow the chatbot's guidance, adding that he now regards ChatGPT as a good friend. He said he had realised that what he intended to write did not match what appeared on the screen, and that he had noticed similar trouble with his speech.",
+      "whyThisMatters": "A conversation with an AI chatbot about computer trouble ended with a 60-year-old man being treated for a stroke, the BBC reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ChatGPT spots man is having stroke in chat about tech support",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s7_cut1.jpg",
+          "badge": "CHATGPT",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_ai_is_about_to_bestow_income_ine",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "AI is about to bestow income inequality we’ve never seen before",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/X2cVCj",
+      "researchDesk": "",
+      "script": "Next. Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines. The last big leap of income inequality in the United States, the first since some of the colossal fortunes of the roaring 20s were brought low by a stock market crash, the Great Depression and war, took off in the administration of Ronald Reagan and lasted roughly through the presidency of George W Bush.",
+      "whyThisMatters": "Are Americans ready for the wave of inequality that is about to overcome them?",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI is about to bestow income inequality we’ve never seen before",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s8_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_bill_gates_says_cyberattacks_wil",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/h0Lmda",
+      "researchDesk": "",
+      "script": "Turning to the United States. Microsoft co-founder Bill Gates expects weekly cyberattacks as AI spreads, CNBC reports, amid growing industry calls for AI regulation.",
+      "whyThisMatters": "Microsoft co-founder Bill Gates expects weekly cyberattacks as AI spreads, CNBC reports, amid growing industry calls for AI regulation.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s9_cut1.jpg",
+          "badge": "BILL GATES",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_ai_agent_instinct_rolls_out_its",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/QmfuDo",
+      "researchDesk": "",
+      "script": "Also today. Meta-owned WhatsApp is tightening its rules again, this time targeting AI agents after earlier limits on general-purpose chatbots, TechCrunch reports. Noah Shinn, chief executive of the AI startup Instinct, said the company's personal agent will be pulled from WhatsApp on December 14. Exceptions include Europe, Brazil and Turkey, where regulators have stepped in to prevent Meta from excluding competing AI assistants from the app. Shinn said users will still have other routes to the agent. Instinct went live this week in the US on RCS, short for Rich Communication Services, an enhanced version of text messaging, and plans to bring that option to more countries. The startup has also released an Android app and is offering early access to a test build of an iPhone app.",
+      "whyThisMatters": "Meta-owned WhatsApp is tightening its rules again, this time targeting AI agents after earlier limits on general-purpose chatbots, TechCrunch reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s10_cut1.jpg",
+          "badge": "META PLATFORMS • CONTEXTUAL REPORTING",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_object_anchor_scaling_instance_c",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 57,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.14777",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. Researchers have proposed a way to keep objects looking consistent in AI-generated video, in a paper titled Object Anchor: Scaling Instance-Centric Generative Video Rendering. Generative rendering turns rough 3D graphics into lifelike video, combining the precise layout and motion control of 3D tools with the realism of video generation models. But, the researchers say, geometric guidance only fixes where objects sit, without linking how each object looks across viewpoints and over time, so appearances can drift during motion or when a scene is revisited. Their framework gives every object a persistent spatial anchor as a shared reference point. Its core component, InstRoPE, extends a standard position-encoding technique called rotary position embeddings by adding each object's identity and the camera's full position and orientation, known as six degrees of freedom, relative to that anchor.",
+      "whyThisMatters": "Researchers have proposed a way to keep objects looking consistent in AI-generated video, in a paper titled Object Anchor: Scaling Instance-Centric Generative Video Rendering.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-11/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants. Google engineer resigns over ‘reckless pace of AI development’. Gemini in Chrome can now automatically apply saved AI skills. PETKIT wants to be the “DJI” of pet tech by making pet care smarter with hard-to-replicate technology. AI firms want Australia to change copyright laws - artists are crying foul. Australian researchers create font to frustrate AI bots.",
+    "items": [
+      "✓ Blocked on WhatsApp, Instinct Looks to Other Pla",
+      "✓ Google engineer resigns over ‘reckless pace of A",
+      "✓ Gemini in Chrome can now automatically apply sav",
+      "✓ PETKIT wants to be the “DJI” of pet tech by maki",
+      "✓ AI firms want Australia to change copyright laws",
+      "✓ Australian researchers create font to frustrate ",
+      "✓ ChatGPT spots man is having stroke in chat about"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Blocked on WhatsApp, Instinct Looks to Other ",
+    "Google engineer resigns over ‘reckless pace o",
+    "Gemini in Chrome can now automatically apply ",
+    "PETKIT wants to be the “DJI” of pet tech by m",
+    "AI firms want Australia to change copyright l",
+    "Australian researchers create font to frustra",
+    "ChatGPT spots man is having stroke in chat ab",
+    "AI is about to bestow income inequality we’ve",
+    "Bill Gates says cyberattacks will be ‘happeni",
+    "AI agent Instinct rolls out its own app ahead",
+    "Object Anchor:Scaling Instance-Centric Genera"
+  ],
+  "thumbnail": {
+    "date": "11 DECEMBER 2026",
+    "headline": "BLOCKED ON WHATSAPP, INSTINCT LOOKS TO OTHER",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "BLOCKED ON WHATSAPP, INSTINCT LOOKS",
+      "GOOGLE ENGINEER RESIGNS OVER",
+      "GEMINI IN CHROME CAN NOW",
+      "PETKIT WANTS TO BE THE “DJI” OF PET"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Blocked on WhatsApp, Instinct | Google engineer resigns over | Gemini in Chrome can now | AI News 11 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 11 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
