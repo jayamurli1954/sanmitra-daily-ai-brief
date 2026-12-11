@@ -433,6 +433,53 @@ def _entity_words(text):
     return words
 
 
+_CALENDAR = {"january", "february", "march", "april", "may", "june", "july", "august", "september",
+             "october", "november", "december", "monday", "tuesday", "wednesday", "thursday",
+             "friday", "saturday", "sunday"}
+
+
+def _headline_entities(title):
+    """Names in a sentence-case headline; none for a Title Case one, where every
+    word is capitalised ("Instinct Looks to Other Platforms")."""
+    words = re.findall(r"[A-Za-z][A-Za-z0-9'-]{3,}", title or "")
+    if not words or sum(w[0].isupper() for w in words) / len(words) >= 0.6:
+        return set()
+    return {e for e in named_entities(title) if e not in _CALENDAR}
+
+
+def _body_name_words(body, skip):
+    words = set()
+    for entity in named_entities(body):
+        words.update(w for w in re.findall(r"[a-z0-9]{3,}", entity) if w not in _STOPWORDS)
+    return words - skip - _CALENDAR
+
+
+def same_story_in_episode(a, b):
+    """Two stories in one episode ({headline, body, sources}) that are one event.
+
+    same_event on the headlines, or: the headlines share two names, and the bodies
+    share at least four more name words (people, places, products), outlets not
+    counted. 11 Dec 2026 aired "Blocked on WhatsApp, Instinct Looks to Other
+    Platforms" and "AI agent Instinct rolls out its own app ahead of WhatsApp
+    removal": no shared action word, but both bodies name Noah Shinn, Europe,
+    Brazil, Turkey and RCS. Two shared names alone are not enough ("FTC subpoenas
+    OpenAI and Anthropic" vs "Simons, OpenAI and Anthropic put 15 million dollars
+    behind maths"), and neither is a shared outlet name in the bodies.
+    """
+    if same_event(a["headline"], b["headline"]):
+        return True
+    head_a, head_b = a["headline"].lower(), b["headline"].lower()
+    shared = {e for e in _headline_entities(a["headline"]) if re.search(rf"\b{re.escape(e)}\b", head_b)}
+    shared |= {e for e in _headline_entities(b["headline"]) if re.search(rf"\b{re.escape(e)}\b", head_a)}
+    if len(shared) < 2:
+        return False
+    skip = {w for e in shared for w in e.split()}
+    for src in list(a.get("sources") or []) + list(b.get("sources") or []):
+        skip.update(re.findall(r"[a-z0-9]{3,}", str(src).lower()))
+    common = _body_name_words(a.get("body", ""), skip) & _body_name_words(b.get("body", ""), skip)
+    return len(common) >= 4
+
+
 def same_event(title_a, title_b):
     """True if two headlines describe the same news event.
 
