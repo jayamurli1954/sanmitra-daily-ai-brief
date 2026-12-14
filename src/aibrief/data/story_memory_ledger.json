@@ -1,337 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "stories": [
-    {
-      "story_id": "story_20261127_uae_launches_fedai_to_run_half_of_g",
-      "story_chain_id": "chain_global_uae_launches_fedai_t",
-      "headline": "UAE launches FedAI to run half of government work with AI agents within two years",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/42IOn7"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261127_openai_fixes_a_usage_bug_so_gpt_6_2",
-      "story_chain_id": "chain_global_openai_fixes_a_usage",
-      "headline": "OpenAI fixes a usage bug, so GPT-6.2 limits now arrive sooner",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/S7lsrh"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261127_openai_s_gpt_live_1_1_takes_first_p",
-      "story_chain_id": "chain_global_openai_s_gpt_live_1_",
-      "headline": "OpenAI's GPT-Live-1.1 takes first place on a live phone-call benchmark",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://voicearena.com/jarvis-bench"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261127_nvidia_blackwell_racks_reported_at_",
-      "story_chain_id": "chain_global_nvidia_blackwell_rac",
-      "headline": "Nvidia Blackwell racks reported at a Shanghai site tied to blacklisted Megaspeed",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/82pF4X"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_south_korea_declares_an_emergency_r",
-      "story_chain_id": "chain_global_south_korea_declares",
-      "headline": "South Korea declares an emergency response to AI-powered cyberattacks",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://is.gd/WNT8oB"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_bhargavastra_counter_drone_swarm_sy",
-      "story_chain_id": "chain_global_bhargavastra_counter",
-      "headline": "Bhargavastra counter-drone-swarm system clears trials at Pokhran",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/TrRvdA"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_canada_adds_c700_million_dollars_to",
-      "story_chain_id": "chain_global_canada_adds_c700_mil",
-      "headline": "Canada adds C700 million dollars to help small firms pay for AI compute",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/JeYHZx"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_nebius_starts_invisible_watermarks_",
-      "story_chain_id": "chain_global_nebius_starts_invisi",
-      "headline": "Nebius starts invisible watermarks on AI-generated text for the EU AI Act",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/N8xEwu"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_ai_agent_s_cardless_pizza_order_is_",
-      "story_chain_id": "chain_global_ai_agent_s_cardless_",
-      "headline": "AI agent's cardless pizza order is a first for the UK",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/obNv8K"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_anthropic_rebuilds_its_messages_api",
-      "story_chain_id": "chain_global_anthropic_rebuilds_i",
-      "headline": "Anthropic rebuilds its Messages API in Rust, cutting CPU use by 70 percent",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/EkyZC0"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261127_stable_gated_deltanet_2_understandi",
-      "story_chain_id": "chain_global_stable_gated_deltane",
-      "headline": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.34051"
-      ],
-      "first_covered": "2026-11-27",
-      "last_major_update": "2026-11-27",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_meity_s_ai_consultation_paper_is_in",
-      "story_chain_id": "chain_global_meity_s_ai_consultat",
-      "headline": "MeitY's AI consultation paper is in its final stages",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/y32Hn5"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261129_character_ai_s_plan_to_auction_off_",
-      "story_chain_id": "chain_global_character_ai_s_plan_",
-      "headline": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/HaE4Fd"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261129_anthropic_s_dario_amodei_calls_accu",
-      "story_chain_id": "chain_global_anthropic_s_dario_am",
-      "headline": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/UGceNi"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261129_china_says_its_ai_core_industry_pas",
-      "story_chain_id": "chain_global_china_says_its_ai_co",
-      "headline": "China says its AI core industry passed 750 billion yuan in the first half",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/uFtAqT"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_japan_s_jera_in_talks_to_put_us_hyp",
-      "story_chain_id": "chain_global_japan_s_jera_in_talk",
-      "headline": "Japan's JERA in talks to put US hyperscaler data centres beside Tokyo power plants",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://is.gd/SVuLKE"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_indian_companies_adopt_ai_faster_th",
-      "story_chain_id": "chain_global_indian_companies_ado",
-      "headline": "Indian companies adopt AI faster than they can measure or govern it",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/articleshow/136221444.cms"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_un_security_council_told_ai_is_shri",
-      "story_chain_id": "chain_global_un_security_council_",
-      "headline": "UN Security Council told AI is shrinking the time to head off escalation",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://press.un.org/en/2026/sc16518.doc.htm"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_openai_says_gpt_6_models_can_design",
-      "story_chain_id": "chain_global_openai_says_gpt_6_mo",
-      "headline": "OpenAI says GPT-6 models can design proteins without specialist tools",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/2iTo9u"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_cognition_releases_swe_2_1_a_coding",
-      "story_chain_id": "chain_global_cognition_releases_s",
-      "headline": "Cognition releases SWE-2.1, a coding agent model built on Kimi K3",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://cognition.com/blog/swe-2-1"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_japan_sets_out_to_be_the_leading_ai",
-      "story_chain_id": "chain_global_japan_sets_out_to_be",
-      "headline": "Japan sets out to be the leading AI nation after the US and China",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/11/25/japan/ai-nation-aim/"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261129_os_omni_benchmarking_generalist_com",
-      "story_chain_id": "chain_global_os_omni_benchmarking",
-      "headline": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.34232"
-      ],
-      "first_covered": "2026-11-29",
-      "last_major_update": "2026-11-29",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261130_ai_chipmaker_imvision_innovation_ra",
       "story_chain_id": "chain_global_ai_chipmaker_imvisio",
@@ -2714,6 +2384,171 @@
       ],
       "first_covered": "2026-12-11",
       "last_major_update": "2026-12-11",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_hit_shenzhen_led_team_releases_huma",
+      "story_chain_id": "chain_global_hit_shenzhen_led_tea",
+      "headline": "HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261214_isoftstone_and_huawei_launch_first_",
+      "story_chain_id": "chain_global_isoftstone_and_huawe",
+      "headline": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/isoftstone-huawei-mindagent-agent-appliance-ascend-950"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261214_claude_users_biggest_request_is_ai_",
+      "story_chain_id": "chain_global_claude_users_biggest",
+      "headline": "Claude users’ biggest request is AI safety",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/IGalSi"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261214_there_s_more_to_the_ai_viking_slop_",
+      "story_chain_id": "chain_global_there_s_more_to_the_",
+      "headline": "There’s more to the AI viking slop that’s circulating the internet",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/wACS6r"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261214_australia_pm_to_tell_ai_leaders_hum",
+      "story_chain_id": "chain_global_australia_pm_to_tell",
+      "headline": "Australia PM to tell AI leaders humans must stay in control",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/articleshow/136714817.cms"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_elevenlabs_opens_bengaluru_office_p",
+      "story_chain_id": "chain_global_elevenlabs_opens_ben",
+      "headline": "ElevenLabs Opens Bengaluru Office, Pledges 5.5 million dollars in AI Credits for Startups",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://is.gd/LHqsZy"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_anthropic_boss_says_we_don_t_know_h",
+      "story_chain_id": "chain_global_anthropic_boss_says_",
+      "headline": "Anthropic boss says 'we don't know how' AI models work",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/7V671k"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_ai_giants_urged_to_deliver_cyber_at",
+      "story_chain_id": "chain_global_ai_giants_urged_to_d",
+      "headline": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/XqqFPq"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_gambling_with_our_survival_greens_c",
+      "story_chain_id": "chain_global_gambling_with_our_su",
+      "headline": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/8gdOtt"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_ai_found_shortcut_through_classic_e",
+      "story_chain_id": "chain_global_ai_found_shortcut_th",
+      "headline": "AI Found Shortcut Through Classic Encryption And the Internet Isn’t Ready",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/Hf8qqY"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261214_lingsante_3_1_flash_pushing_the_fro",
+      "story_chain_id": "chain_global_lingsante_3_1_flash_",
+      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.16318"
+      ],
+      "first_covered": "2026-12-14",
+      "last_major_update": "2026-12-14",
       "update_phase": "initial_break",
       "impact_score": 90
     }
