@@ -74,12 +74,12 @@
       "headline": "Horizon Robotics unveils HWM-0 world model trained largely on human video",
       "subheadline": "Source: TechNode",
       "importanceScore": 99,
-      "durationSeconds": 42,
+      "durationSeconds": 45,
       "source": "TechNode",
       "sourceUrl": "https://is.gd/JiFqNm",
       "researchDesk": "",
-      "script": "Our lead story today. Horizon Robotics has introduced HWM-0, a robot foundation world model that combines task understanding, prediction of physical changes and action generation. The system learns from approximately 107,000 hours of physical interaction data, most of it first-person video of people performing everyday activities. The training mix includes around 98,000 hours of human video, 7,000 hours of robot data and 2,200 hours of simulation. Robot demonstrations cover 15 different embodiments. Additional visual question-answering supervision helps connect language instructions with objects, locations and actions. Horizon demonstrated tasks such as hanging clothes, which require coordinated arms and handling deformable fabric.",
-      "whyThisMatters": "Horizon Robotics has introduced HWM-0, a robot foundation world model that combines task understanding, prediction of physical changes and action generation.",
+      "script": "Our lead story today. Horizon Robotics has unveiled HWM-0, a foundation world model for robots, TechNode reports. The model brings together three abilities: understanding tasks, predicting physical changes and generating actions. It was trained on roughly 107,000 hours of physical interaction data. About 98,000 hours of that is first-person video of people going about daily activities. The rest is around 7,000 hours of robot data and 2,200 hours of simulation. The robot demonstrations cover 15 different embodiments. Visual question-answering training also helps the model link spoken instructions to objects, places and actions. In one demonstration, robots hung up clothes, which takes coordinated arms and the handling of soft fabric.",
+      "whyThisMatters": "Horizon Robotics has unveiled HWM-0, a foundation world model for robots, TechNode reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "Horizon Robotics unveils HWM-0 world model trained largely on human video",
@@ -88,7 +88,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s1_cut1.jpg",
-          "badge": "JENSEN HUANG",
+          "badge": "HORIZON ROBOTICS",
           "panDirection": "zoomIn"
         }
       ]
@@ -115,7 +115,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s2_cut1.jpg",
-          "badge": "HORIZON ROBOTICS",
+          "badge": "TECHCRUNCH • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
@@ -132,8 +132,8 @@
       "source": "CNBC",
       "sourceUrl": "https://is.gd/1nH9f8",
       "researchDesk": "",
-      "script": "In other news. \"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
-      "whyThisMatters": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
+      "script": "In other news. Europe could soon ban decisions to fire workers that are made by AI, CNBC reports. Antonio Aloisi of IE University Law School described keeping machines out of these decisions as \"a bare minimum of decency.\"",
+      "whyThisMatters": "Europe could soon ban decisions to fire workers that are made by AI, CNBC reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "Scared of getting fired by AI? In Europe, it could soon be banned",
@@ -142,7 +142,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s3_cut1.jpg",
-          "badge": "SPACEX",
+          "badge": "CNBC • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
@@ -155,12 +155,12 @@
       "headline": "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds",
       "subheadline": "Source: TechNode",
       "importanceScore": 90,
-      "durationSeconds": 51,
+      "durationSeconds": 58,
       "source": "TechNode",
       "sourceUrl": "https://is.gd/lTbkvp",
       "researchDesk": "",
-      "script": "In China. WeRide has introduced GENESIS 2.0, a world model that generates driving scenarios and simulates different outcomes from the same starting conditions. The system supports both robotaxi development and advanced driver-assistance testing, allowing engineers to vary road layouts, weather, traffic behavior and the vehicle’s driving strategy. In its release announcement , WeRide describes generating scenarios from text or reference images, then changing individual variables for controlled comparisons. Engineers could adjust when a pedestrian appears or compare braking with changing lanes. The system produces 3D scene structures and sensor views for configurations of up to 11 cameras and four lidars. Each simulated branch can run in a closed loop for up to two minutes, exposing vehicles to sequences of rare or difficult events.",
-      "whyThisMatters": "WeRide has introduced GENESIS 2.0, a world model that generates driving scenarios and simulates different outcomes from the same starting conditions.",
+      "script": "In China. WeRide has introduced GENESIS 2.0, a world model that creates driving scenarios and simulates different outcomes from the same starting point, TechNode reports. The system is meant for both robotaxi development and testing of advanced driver-assistance features. Engineers can change road layouts, weather, how other traffic behaves and the vehicle's own driving strategy. According to the company's announcement, scenarios can be generated from text or reference images. Engineers can then change one variable at a time to compare results, such as when a pedestrian steps out, or whether the car brakes or changes lanes. The model produces 3D scenes and sensor views for setups of up to 11 cameras and four lidars. Each simulated branch can run in a closed loop for up to two minutes, so vehicles can face a series of rare or challenging events.",
+      "whyThisMatters": "WeRide has introduced GENESIS 2.0, a world model that creates driving scenarios and simulates different outcomes from the same starting point, TechNode reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable paralle",
@@ -169,7 +169,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s4_cut1.jpg",
-          "badge": "DEEPSEEK • OFFICIAL LOGO",
+          "badge": "WERIDE • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
@@ -186,8 +186,8 @@
       "source": "The Economic Times",
       "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136614447.cms",
       "researchDesk": "",
-      "script": "Turning to India. NuSummit has launched a new suite of cloud offerings for regulated industries, helping enterprises unify cloud modernization, security, governance, FinOps, and AI readiness through its AWS expertise and Cloud Orchestrate platform.",
-      "whyThisMatters": "NuSummit has launched a new suite of cloud offerings for regulated industries, helping enterprises unify cloud modernization, security, governance, FinOps, and AI readiness through its AWS expertise and Cloud Orchestrate",
+      "script": "Turning to India. NuSummit has launched a set of cloud services for regulated industries, The Economic Times reports. The services draw on the company's AWS expertise and its Cloud Orchestrate platform. They aim to help businesses handle modernization, security, governance, FinOps and AI readiness in one place.",
+      "whyThisMatters": "NuSummit has launched a set of cloud services for regulated industries, The Economic Times reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "NuSummit launches cloud offerings for regulated industries, combining AWS expert",
@@ -196,7 +196,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s5_cut1.jpg",
-          "badge": "WERIDE • OFFICIAL LOGO",
+          "badge": "AMAZON WEB SERVICES • CONTEXTUAL REPORTING",
           "panDirection": "zoomIn"
         }
       ]
@@ -213,8 +213,8 @@
       "source": "TechCrunch",
       "sourceUrl": "https://is.gd/rPDIi4",
       "researchDesk": "",
-      "script": "Turning to the United States. The expansion will put Muse in front of more people in a format that already feels familiar to them a messaging app rather than requiring them to download a separate application just to run the AI assistant.",
-      "whyThisMatters": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "script": "Turning to the United States. Meta is bringing its Muse AI assistant to Messenger, TechCrunch reports. The move comes as Google launches its AI agent \"minis.\" Putting Muse inside a messaging app that people already use means they won't need a separate app, and should help the assistant reach a wider audience.",
+      "whyThisMatters": "Meta is bringing its Muse AI assistant to Messenger, TechCrunch reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -223,7 +223,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s6_cut1.jpg",
-          "badge": "TENCENT",
+          "badge": "MENLO PARK • META HEADQUARTERS",
           "panDirection": "zoomOut"
         }
       ]
@@ -240,8 +240,8 @@
       "source": "The Economic Times",
       "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136610451.cms",
       "researchDesk": "",
-      "script": "In other news. Construction on one of the largest AI data center projects in the United States is being paused for lack of funding, its developer said Wednesday, as talks with chip giant Nvidia over a key loan guarantee reportedly drag on. Nscale has been trying to arrange a bridge loan for the project backed by credit guarantees from Nvidia.",
-      "whyThisMatters": "Construction on one of the largest AI data center projects in the United States is being paused for lack of funding, its developer said Wednesday, as talks with chip giant Nvidia over a key loan guarantee reportedly drag",
+      "script": "In other news. Nscale says it is pausing construction on one of the largest AI data center projects in the United States because it lacks funding. The Economic Times reports that the developer made the announcement Wednesday. Nscale has been trying to arrange a bridge loan backed by credit guarantees from Nvidia, and talks with the chipmaker are reportedly dragging on.",
+      "whyThisMatters": "Nscale says it is pausing construction on one of the largest AI data center projects in the United States because it lacks funding.",
       "sourceType": "reporting",
       "keyPoints": [
         "Nscale funding squeeze halts work on giant US data center",
@@ -250,7 +250,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s7_cut1.jpg",
-          "badge": "TECHCRUNCH • OFFICIAL LOGO",
+          "badge": "NSCALE • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
@@ -267,8 +267,8 @@
       "source": "Pandaily",
       "sourceUrl": "https://pandaily.com/kunlun-tech-skyproduction-dubbing-desk",
       "researchDesk": "",
-      "script": "In China. Kunlun Tech's SkyProduction workbench launched a dubbing desk linking 38-language translation, AI dubbing, review and delivery for short dramas, with dubbing from 2 yuan per minute.",
-      "whyThisMatters": "Kunlun Tech's SkyProduction workbench launched a dubbing desk linking 38-language translation, AI dubbing, review and delivery for short dramas, with dubbing from 2 yuan per minute.",
+      "script": "In China. Kunlun Tech's SkyProduction workbench has added a dubbing desk for short dramas, Pandaily reports. It handles translation into 38 languages, AI dubbing, review and delivery, with prices starting at 2 yuan per minute.",
+      "whyThisMatters": "Kunlun Tech's SkyProduction workbench has added a dubbing desk for short dramas, Pandaily reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "Kunlun Tech's SkyProduction Launches Dubbing Desk for 38-Language Short-Drama Lo",
@@ -277,7 +277,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s8_cut1.jpg",
-          "badge": "AMAZON WEB SERVICES • CONTEXTUAL REPORTING",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "panRight"
         }
       ]
@@ -294,8 +294,8 @@
       "source": "Pandaily",
       "sourceUrl": "https://is.gd/kfmJwe",
       "researchDesk": "",
-      "script": "Elsewhere. Galbot unveiled AstraBrain, including WAM 0.5 and AstraBrain URA, and revealed a next-generation full-size humanoid without name, specs, or production timing.",
-      "whyThisMatters": "Galbot unveiled AstraBrain, including WAM 0.5 and AstraBrain URA, and revealed a next-generation full-size humanoid without name, specs, or production timing.",
+      "script": "Elsewhere. Galbot has unveiled AstraBrain, which includes WAM 0.5 and AstraBrain URA, Pandaily reports. The company also showed a next-generation full-size humanoid robot but did not give its name, specifications or a production date.",
+      "whyThisMatters": "Galbot has unveiled AstraBrain, which includes WAM 0.5 and AstraBrain URA, Pandaily reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoi",
@@ -304,7 +304,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s9_cut1.jpg",
-          "badge": "NSCALE • OFFICIAL LOGO",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
@@ -321,8 +321,8 @@
       "source": "Pandaily",
       "sourceUrl": "https://is.gd/GIwRO8",
       "researchDesk": "",
-      "script": "Also today. The GitHub repo has eval code and the SkyAudio-EditBench benchmark; access is via hosted API.",
-      "whyThisMatters": "Kunlun Tech’s Skywork AI released SkyAudio, combining audio understanding, generation, and editing.",
+      "script": "Also today. Kunlun Tech's Skywork AI has released SkyAudio, a system that can understand, generate and edit audio, Pandaily reports. Evaluation code and a benchmark called SkyAudio-EditBench are on GitHub, and the model itself is available through a hosted API.",
+      "whyThisMatters": "Kunlun Tech's Skywork AI has released SkyAudio, a system that can understand, generate and edit audio, Pandaily reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, ",
@@ -331,8 +331,35 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-10/s10_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "badge": "GENERATION • CONTEXTUAL REPORTING",
           "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_coding2anything",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Coding2Anything",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 48,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.11844",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. A new research paper says coding agents have moved past software development. The researchers behind \"Coding2Anything\" note that these agents now write code for producing media, building interactive worlds and controlling physical systems. In each case, the code works like a set of instructions. It tells specialised tools what to do, in which order and under which conditions. The researchers argue that all of this fits one shared approach, which they call Coding2Anything, where code is the interface used to create and steer results. They survey representative systems, methods and benchmarks in seven domains. For each, they look at what the code controls, how it runs and how its results are judged.",
+      "whyThisMatters": "A new research paper says coding agents have moved past software development.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Coding2Anything",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-10/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
         }
       ]
     }
@@ -376,7 +403,8 @@
     "Nscale funding squeeze halts work on giant US",
     "Kunlun Tech's SkyProduction Launches Dubbing ",
     "Galbot Unveils AstraBrain Embodied Stack and ",
-    "Kunlun Tech’s Skywork AI Releases SkyAudio fo"
+    "Kunlun Tech’s Skywork AI Releases SkyAudio fo",
+    "Coding2Anything"
   ],
   "thumbnail": {
     "date": "10 DECEMBER 2026",

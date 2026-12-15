@@ -1,87 +1,18 @@
 {
   "intro": {
     "audioFile": "audio/aibrief/s0_intro.mp3",
-    "audioDurationSeconds": 70.34,
-    "sceneDurationSeconds": 71.54,
-    "durationInFrames": 2146,
+    "audioDurationSeconds": 67.73,
+    "sceneDurationSeconds": 68.93,
+    "durationInFrames": 2068,
     "title": "Intro: Today's Biggest AI Developments",
     "voice": "en-US-ChristopherNeural"
   },
-  "s1_anthropic_tries_to_block_claude": {
-    "audioFile": "audio/aibrief/s1_s1_anthropic_tries_to_block_claude.mp3",
-    "audioDurationSeconds": 44.9,
-    "sceneDurationSeconds": 46.1,
-    "durationInFrames": 1383,
-    "title": "Story 1: Anthropic tries to block Claude AI from being used to crack security systems",
-    "voice": "en-US-AriaNeural"
-  },
-  "s2_machine_speed_defense_fbi_warns": {
-    "audioFile": "audio/aibrief/s2_s2_machine_speed_defense_fbi_warns.mp3",
-    "audioDurationSeconds": 14.35,
-    "sceneDurationSeconds": 15.55,
-    "durationInFrames": 467,
-    "title": "Story 2: 'Machine-speed\u2019 defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-    "voice": "en-US-ChristopherNeural"
-  },
-  "s3_microsoft_calls_for_ai_laws_warn": {
-    "audioFile": "audio/aibrief/s3_s3_microsoft_calls_for_ai_laws_warn.mp3",
-    "audioDurationSeconds": 19.94,
-    "sceneDurationSeconds": 21.14,
-    "durationInFrames": 634,
-    "title": "Story 3: Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "voice": "en-US-AriaNeural"
-  },
-  "transition_china": {
-    "audioFile": "",
-    "audioDurationSeconds": 0.0,
-    "sceneDurationSeconds": 2.0,
-    "durationInFrames": 60,
-    "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
-  },
-  "s4_colossal_ai_developer_hpc_ai_tec": {
-    "audioFile": "audio/aibrief/s4_s4_colossal_ai_developer_hpc_ai_tec.mp3",
-    "audioDurationSeconds": 51.7,
-    "sceneDurationSeconds": 52.9,
-    "durationInFrames": 1587,
-    "title": "Story 4: Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
-    "voice": "en-US-ChristopherNeural"
-  },
-  "transition_asia": {
-    "audioFile": "",
-    "audioDurationSeconds": 0.0,
-    "sceneDurationSeconds": 2.0,
-    "durationInFrames": 60,
-    "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
-  },
-  "s5_samsung_s_biggest_acquisition_is": {
-    "audioFile": "audio/aibrief/s5_s5_samsung_s_biggest_acquisition_is.mp3",
-    "audioDurationSeconds": 12.86,
-    "sceneDurationSeconds": 14.06,
-    "durationInFrames": 422,
-    "title": "Story 5: Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
-    "voice": "en-US-AriaNeural"
-  },
-  "transition_india": {
-    "audioFile": "",
-    "audioDurationSeconds": 0.0,
-    "sceneDurationSeconds": 2.0,
-    "durationInFrames": 60,
-    "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
-  },
-  "s6_australia_latest_victim_in_globa": {
-    "audioFile": "audio/aibrief/s6_s6_australia_latest_victim_in_globa.mp3",
-    "audioDurationSeconds": 17.18,
-    "sceneDurationSeconds": 18.38,
-    "durationInFrames": 552,
-    "title": "Story 6: Australia latest victim in global surge of AI-fuelled hacks",
-    "voice": "en-US-ChristopherNeural"
-  },
-  "s7_ai_warning_from_doctors_as_famil": {
-    "audioFile": "audio/aibrief/s7_s7_ai_warning_from_doctors_as_famil.mp3",
-    "audioDurationSeconds": 36.62,
-    "sceneDurationSeconds": 37.82,
-    "durationInFrames": 1135,
-    "title": "Story 7: AI warning from doctors as families blame ChatGPT for sons' deaths",
+  "s1_hit_shenzhen_led_team_releases_h": {
+    "audioFile": "audio/aibrief/s1_s1_hit_shenzhen_led_team_releases_h.mp3",
+    "audioDurationSeconds": 19.66,
+    "sceneDurationSeconds": 20.86,
+    "durationInFrames": 626,
+    "title": "Story 1: HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
     "voice": "en-US-AriaNeural"
   },
   "transition_usa": {
@@ -91,43 +22,112 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
   },
-  "s8_google_pushes_into_canva_s_turf": {
-    "audioFile": "audio/aibrief/s8_s8_google_pushes_into_canva_s_turf.mp3",
-    "audioDurationSeconds": 14.14,
-    "sceneDurationSeconds": 15.34,
-    "durationInFrames": 460,
-    "title": "Story 8: Google Pushes Into Canva\u2019s Turf With Layer-Based AI Image Editing in Nano Banana 3",
+  "s2_claude_users_biggest_request_is": {
+    "audioFile": "audio/aibrief/s2_s2_claude_users_biggest_request_is.mp3",
+    "audioDurationSeconds": 45.74,
+    "sceneDurationSeconds": 46.94,
+    "durationInFrames": 1408,
+    "title": "Story 2: Claude users\u2019 biggest request is AI safety",
     "voice": "en-US-ChristopherNeural"
   },
-  "s9_tencent_workbuddy_can_now_edit_a": {
-    "audioFile": "audio/aibrief/s9_s9_tencent_workbuddy_can_now_edit_a.mp3",
-    "audioDurationSeconds": 28.82,
-    "sceneDurationSeconds": 30.02,
-    "durationInFrames": 901,
-    "title": "Story 9: Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
+  "s3_there_s_more_to_the_ai_viking_sl": {
+    "audioFile": "audio/aibrief/s3_s3_there_s_more_to_the_ai_viking_sl.mp3",
+    "audioDurationSeconds": 51.17,
+    "sceneDurationSeconds": 52.37,
+    "durationInFrames": 1571,
+    "title": "Story 3: There\u2019s more to the AI viking slop that\u2019s circulating the internet",
     "voice": "en-US-AriaNeural"
   },
-  "s10_what_india_s_vcs_really_wanted_f": {
-    "audioFile": "audio/aibrief/s10_s10_what_india_s_vcs_really_wanted_f.mp3",
-    "audioDurationSeconds": 16.78,
-    "sceneDurationSeconds": 17.98,
-    "durationInFrames": 539,
-    "title": "Story 10: What India\u2019s VCs Really Wanted From AI Startups in 2026",
+  "transition_china": {
+    "audioFile": "",
+    "audioDurationSeconds": 0.0,
+    "sceneDurationSeconds": 2.0,
+    "durationInFrames": 60,
+    "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
+  },
+  "s4_isoftstone_and_huawei_launch_fir": {
+    "audioFile": "audio/aibrief/s4_s4_isoftstone_and_huawei_launch_fir.mp3",
+    "audioDurationSeconds": 14.42,
+    "sceneDurationSeconds": 15.62,
+    "durationInFrames": 469,
+    "title": "Story 4: iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference",
     "voice": "en-US-ChristopherNeural"
   },
-  "s11_ecos_exploration_calibrated_on_p": {
-    "audioFile": "audio/aibrief/s11_s11_ecos_exploration_calibrated_on_p.mp3",
-    "audioDurationSeconds": 41.95,
-    "sceneDurationSeconds": 43.15,
-    "durationInFrames": 1295,
-    "title": "Story 11: ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+  "transition_asia": {
+    "audioFile": "",
+    "audioDurationSeconds": 0.0,
+    "sceneDurationSeconds": 2.0,
+    "durationInFrames": 60,
+    "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
+  },
+  "s5_australia_pm_to_tell_ai_leaders": {
+    "audioFile": "audio/aibrief/s5_s5_australia_pm_to_tell_ai_leaders.mp3",
+    "audioDurationSeconds": 57.6,
+    "sceneDurationSeconds": 58.8,
+    "durationInFrames": 1764,
+    "title": "Story 5: Australia PM to tell AI leaders humans must stay in control",
+    "voice": "en-US-AriaNeural"
+  },
+  "transition_india": {
+    "audioFile": "",
+    "audioDurationSeconds": 0.0,
+    "sceneDurationSeconds": 2.0,
+    "durationInFrames": 60,
+    "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
+  },
+  "s6_elevenlabs_opens_bengaluru_offic": {
+    "audioFile": "audio/aibrief/s6_s6_elevenlabs_opens_bengaluru_offic.mp3",
+    "audioDurationSeconds": 51.12,
+    "sceneDurationSeconds": 52.32,
+    "durationInFrames": 1570,
+    "title": "Story 6: ElevenLabs Opens Bengaluru Office, Pledges 5.5 million dollars in AI Credits for Startups",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "s7_anthropic_boss_says_we_don_t_kno": {
+    "audioFile": "audio/aibrief/s7_s7_anthropic_boss_says_we_don_t_kno.mp3",
+    "audioDurationSeconds": 56.3,
+    "sceneDurationSeconds": 57.5,
+    "durationInFrames": 1725,
+    "title": "Story 7: Anthropic boss says 'we don't know how' AI models work",
+    "voice": "en-US-AriaNeural"
+  },
+  "s8_ai_giants_urged_to_deliver_cyber": {
+    "audioFile": "audio/aibrief/s8_s8_ai_giants_urged_to_deliver_cyber.mp3",
+    "audioDurationSeconds": 50.4,
+    "sceneDurationSeconds": 51.6,
+    "durationInFrames": 1548,
+    "title": "Story 8: AI giants urged to deliver cyber-attacks \u2018solution\u2019 as world leaders arrive for G20",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "s9_gambling_with_our_survival_gree": {
+    "audioFile": "audio/aibrief/s9_s9_gambling_with_our_survival_gree.mp3",
+    "audioDurationSeconds": 52.97,
+    "sceneDurationSeconds": 54.17,
+    "durationInFrames": 1625,
+    "title": "Story 9: \u2018Gambling with our survival\u2019: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+    "voice": "en-US-AriaNeural"
+  },
+  "s10_ai_found_shortcut_through_classi": {
+    "audioFile": "audio/aibrief/s10_s10_ai_found_shortcut_through_classi.mp3",
+    "audioDurationSeconds": 51.86,
+    "sceneDurationSeconds": 53.06,
+    "durationInFrames": 1592,
+    "title": "Story 10: AI Found Shortcut Through Classic Encryption And the Internet Isn\u2019t Ready",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "s11_lingsante_3_1_flash_pushing_the": {
+    "audioFile": "audio/aibrief/s11_s11_lingsante_3_1_flash_pushing_the.mp3",
+    "audioDurationSeconds": 47.09,
+    "sceneDurationSeconds": 48.29,
+    "durationInFrames": 1449,
+    "title": "Story 11: LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
     "voice": "en-US-AriaNeural"
   },
   "recap": {
     "audioFile": "audio/aibrief/s_recap.mp3",
-    "audioDurationSeconds": 39.72,
-    "sceneDurationSeconds": 40.92,
-    "durationInFrames": 1228,
+    "audioDurationSeconds": 35.52,
+    "sceneDurationSeconds": 36.72,
+    "durationInFrames": 1102,
     "title": "Headlines Recap: Today's Critical Developments",
     "voice": "en-US-ChristopherNeural"
   },

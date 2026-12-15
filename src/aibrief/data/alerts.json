@@ -1,5 +1,63 @@
 [
   {
+    "timestamp": "2026-12-14T19:04:23.039632",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 75.36/100)",
+    "score_details": {
+      "date": "2026-12-14",
+      "composite_quality_score": 75.36,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 67.43,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "USA",
+        "CHINA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 65.0,
+      "category_distribution": {
+        "researcher": 4,
+        "robotics": 1,
+        "government": 3,
+        "boardroom": 2
+      },
+      "failed_checks": [
+        "Average Source Authority 67.43 < 85.0 required",
+        "Only 2 bureaus active (minimum 3 required)",
+        "Visual diversity cap exceeded in categories: ['researcher', 'government']"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-14T08:07:54.840118",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 79.25/100)",
+    "score_details": {
+      "date": "2026-12-14",
+      "composite_quality_score": 79.25,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 65.0,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "CHINA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 95.0,
+      "category_distribution": {
+        "robotics": 1,
+        "government": 1
+      },
+      "failed_checks": [
+        "Average Source Authority 65.0 < 85.0 required",
+        "Only 1 bureaus active (minimum 3 required)"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-07T21:07:06.408886",
     "severity": "HIGH",
     "message": "Episode failed Editorial Quality Gate (Composite: 81.38/100)",

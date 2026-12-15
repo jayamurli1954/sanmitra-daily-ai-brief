@@ -1,184 +1,84 @@
 {
-  "date": "2026-12-09",
-  "dateLabel": "09 DECEMBER 2026",
+  "date": "2026-12-14",
+  "dateLabel": "14 DECEMBER 2026",
   "kicker": "BREAKING",
-  "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+  "headline": "HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
   "subhead": "",
-  "source": "Source: BBC",
-  "audioFile": "audio/aibrief/short_2026-12-09_lead.mp3",
-  "voiceFrames": 1401,
+  "source": "Source: Pandaily",
+  "audioFile": "audio/aibrief/short_2026-12-14_lead.mp3",
+  "voiceFrames": 644,
   "endCardFrames": 75,
   "images": [
     {
-      "src": "aibrief/assets/editorial/2026-12-09/s1_cut1.jpg",
-      "label": "CLAUDE • OFFICIAL LOGO"
+      "src": "aibrief/assets/editorial/2026-12-14/s1_cut1.jpg",
+      "label": "HUMANOID • OFFICIAL IMAGE"
     }
   ],
   "cues": [
     {
-      "text": "Anthropic has announced",
+      "text": "A team led by HIT",
       "start": 0,
-      "end": 35
+      "end": 34
     },
     {
-      "text": "new safety measures aimed",
-      "start": 35,
-      "end": 80
+      "text": "Shenzhen, working with 14",
+      "start": 34,
+      "end": 85
     },
     {
-      "text": "at stopping its Claude",
-      "start": 80,
-      "end": 112
+      "text": "partner institutions, has",
+      "start": 85,
+      "end": 142
     },
     {
-      "text": "models from being used to",
-      "start": 112,
-      "end": 152
+      "text": "released HumanoidDojo, a",
+      "start": 142,
+      "end": 195
     },
     {
-      "text": "find ways into critical",
-      "start": 152,
-      "end": 184
+      "text": "benchmark testing humanoid",
+      "start": 195,
+      "end": 233
     },
     {
-      "text": "digital security systems,",
-      "start": 184,
-      "end": 227
+      "text": "robots on whole-body",
+      "start": 233,
+      "end": 273
     },
     {
-      "text": "the BBC reports.",
-      "start": 240,
-      "end": 267
+      "text": "movement and object",
+      "start": 273,
+      "end": 301
     },
     {
-      "text": "The company and its rival",
-      "start": 307,
-      "end": 341
+      "text": "handling, with 56 tasks",
+      "start": 301,
+      "end": 363
     },
     {
-      "text": "OpenAI have both recently",
-      "start": 341,
-      "end": 388
+      "text": "and 2,800 demonstration",
+      "start": 363,
+      "end": 421
     },
     {
-      "text": "cautioned that artificial",
-      "start": 388,
-      "end": 424
+      "text": "episodes, Pandaily",
+      "start": 421,
+      "end": 471
     },
     {
-      "text": "intelligence could be",
-      "start": 424,
-      "end": 463
-    },
-    {
-      "text": "turned against newly",
-      "start": 463,
-      "end": 491
-    },
-    {
-      "text": "discovered weaknesses",
-      "start": 491,
-      "end": 520
-    },
-    {
-      "text": "across the internet,",
-      "start": 520,
-      "end": 550
-    },
-    {
-      "text": "and have called for urgent",
-      "start": 567,
-      "end": 596
-    },
-    {
-      "text": "action.",
-      "start": 596,
-      "end": 611
-    },
-    {
-      "text": "Sam McCandlish,",
-      "start": 641,
-      "end": 670
-    },
-    {
-      "text": "Anthropic's chief",
-      "start": 686,
-      "end": 703
-    },
-    {
-      "text": "architect, said AI's",
-      "start": 703,
-      "end": 752
-    },
-    {
-      "text": "abilities in mathematics",
-      "start": 752,
-      "end": 779
-    },
-    {
-      "text": "and cryptography were",
-      "start": 779,
-      "end": 824
-    },
-    {
-      "text": "improving rapidly, and",
-      "start": 824,
-      "end": 870
-    },
-    {
-      "text": "that the company's",
-      "start": 870,
-      "end": 892
-    },
-    {
-      "text": "safeguards must keep up.",
-      "start": 892,
-      "end": 933
-    },
-    {
-      "text": "Cryptography relies on",
-      "start": 962,
-      "end": 1002
-    },
-    {
-      "text": "complex mathematics to",
-      "start": 1002,
-      "end": 1047
-    },
-    {
-      "text": "shield data from",
-      "start": 1047,
-      "end": 1072
-    },
-    {
-      "text": "unauthorised access,",
-      "start": 1072,
-      "end": 1105
-    },
-    {
-      "text": "including information held",
-      "start": 1121,
-      "end": 1166
-    },
-    {
-      "text": "or sent by banking apps",
-      "start": 1166,
-      "end": 1207
-    },
-    {
-      "text": "and online databases.",
-      "start": 1207,
-      "end": 1240
+      "text": "reports.",
+      "start": 471,
+      "end": 484
     },
     {
       "text": "Watch the full episode on",
-      "start": 1279,
-      "end": 1322
+      "start": 523,
+      "end": 565
     },
     {
       "text": "SanMitra AI News Wire.",
-      "start": 1322,
-      "end": 1369
+      "start": 565,
+      "end": 611
     }
   ],
   "ctaTitle": "Full episode on YouTube",
