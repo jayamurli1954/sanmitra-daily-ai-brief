@@ -1,177 +1,103 @@
 {
-  "s1_hit_shenzhen_led_team_releases_h": [
+  "s1_cloudflare_signs_ai_deal_worth_8": [
     {
       "type": "reported",
-      "text": "A team led by HIT Shenzhen, working with 14 partner institutions, has released HumanoidDojo, a benchmark testing humanoid robots on whole-body movement and object handling, with 56 tasks and 2,800 demonstration episodes, Pandaily reports.",
-      "highlight": "HumanoidDojo, a benchmark testing humanoid robots on whole-body movement and object handling",
-      "source": "Pandaily",
-      "start": 2.2,
-      "end": 7.7
+      "text": "Cloudflare said on December 14 it has signed a seven-year agreement valued at more than 8.6 billion dollars with an unnamed American AI company, according to Analytics India Magazine.",
+      "highlight": "December 14 it has signed a seven-year agreement valued at more than 8.6 billion dollars with an unnamed American AI company, according to Analytics India Magazine",
+      "source": "Analytics India Magazine",
+      "start": 2.08,
+      "end": 7.58
     },
     {
       "type": "stat",
-      "shown": "2,800",
-      "label": "demonstration episodes",
-      "start": 14.54,
-      "end": 19.16
+      "shown": "$7.9 BILLION",
+      "label": "contract for CPU computing infrastructure",
+      "start": 20.68,
+      "end": 26.18
     }
   ],
-  "s2_claude_users_biggest_request_is": [
+  "s2_macquarie_technology_signs_anthr": [
     {
       "type": "reported",
-      "text": "Anthropic has published the findings of a survey of 490,074 users of Claude and Claude Code, asking how AI has changed their lives and what they want from the company, TechCrunch reports.",
-      "highlight": "the findings of a survey of 490",
-      "source": "TechCrunch",
-      "start": 2.32,
-      "end": 7.82
+      "text": "Macquarie Technology said on Tuesday it has agreed a 15-year lease of a Sydney data centre to AI company Anthropic.",
+      "highlight": "Tuesday it has agreed a 15-year lease of a Sydney data centre to AI company Anthropic",
+      "source": "The Economic Times",
+      "start": 2.26,
+      "end": 7.76
     },
     {
-      "type": "reported",
-      "text": "It said those users may be more inclined to find AI useful or to have had good experiences with it.",
-      "highlight": "those users may be more inclined to find AI useful or to have had good experiences with it",
-      "source": "TechCrunch",
-      "start": 26.92,
-      "end": 32.42
+      "type": "stat",
+      "shown": "$709.5 MILLION",
+      "label": "to construct, The Economic Times reports",
+      "start": 14.16,
+      "end": 19.66
     }
   ],
-  "s3_there_s_more_to_the_ai_viking_sl": [],
-  "s4_isoftstone_and_huawei_launch_fir": [],
-  "s5_australia_pm_to_tell_ai_leaders": [
+  "s3_apple_delays_ai_listening_featur": [],
+  "s4_noetix_robotics_launches_full_bo": [],
+  "s5_memory_chip_prices_set_to_slide": [],
+  "s6_dangerous_ai_incident_could_be_w": [
     {
       "type": "name",
-      "name": "ANTHONY ALBANESE",
+      "name": "ANDY BURNHAM",
       "role": "Prime Minister",
-      "start": 2.86,
-      "end": 6.86
+      "start": 2.38,
+      "end": 6.38
     },
     {
       "type": "reported",
-      "text": "Australian Prime Minister Anthony Albanese said on Sunday that people must keep control over artificial intelligence, The Economic Times reports.",
-      "highlight": "people must keep control over artificial intelligence, The Economic Times reports",
+      "text": "Speaking to reporters in Miami after meeting industry executives on the margins of the G20 summit, he said he had brought the matter up with world leaders.",
+      "highlight": "he had brought the matter up with world leaders",
+      "source": "BBC",
+      "start": 8.4,
+      "end": 13.9
+    }
+  ],
+  "s7_openai_unveils_skydive_to_contro": [],
+  "s8_perplexity_ai_hits_35_billion_do": [],
+  "s9_nvidia_offers_amazon_up_to_a_yea": [
+    {
+      "type": "reported",
+      "text": "Nvidia earlier this year agreed a contract allowing Amazon 364 days to pay for shipments of its most advanced graphics processors, according to a Financial Times report cited by The Economic Times.",
+      "highlight": "by The Economic Times",
       "source": "The Economic Times",
+      "start": 2.0,
+      "end": 7.5
+    }
+  ],
+  "s10_simplexity_robotics_launches_ix": [
+    {
+      "type": "reported",
+      "text": "Simplexity Robotics released iX on December 15, a general-purpose robot platform that pairs wheels with arms, Pandaily reports, citing DoNews.",
+      "highlight": "iX on December 15, a general-purpose robot platform that pairs wheels with arms, Pandaily reports, citing DoNews",
+      "source": "Pandaily",
       "start": 2.0,
       "end": 7.5
     },
     {
       "type": "reported",
-      "text": "He told reporters the leading AI companies must help fix, rather than accelerate, global hacking, which he said is growing more common in advanced economies, including in Australia in recent days.",
-      "highlight": "reporters the leading AI companies must help fix, rather than accelerate, global hacking",
-      "source": "The Economic Times",
-      "start": 45.04,
-      "end": 50.54
+      "text": "The company said iX brings together an onboard computing unit, a whole-body coordination design with 24 active degrees of freedom, and what it described as an industry-first modular arm with force control, backed by its SimpleClaw developer platform.",
+      "highlight": "iX brings together an onboard computing unit, a whole-body coordination design with 24 active degrees of freedom",
+      "source": "Pandaily",
+      "start": 21.5,
+      "end": 27.0
     }
   ],
-  "s6_elevenlabs_opens_bengaluru_offic": [
+  "s11_openphysics_bench_measuring_auto": [
     {
-      "type": "dateline",
-      "place": "BENGALURU",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "compare",
-      "items": [
-        {
-          "shown": "$33 MILLION",
-          "value": 33.0,
-          "label": "platform credits for 12 months"
-        },
-        {
-          "shown": "$5.5 MILLION",
-          "value": 5.5,
-          "label": ""
-        }
-      ],
-      "start": 17.32,
-      "end": 22.82
+      "type": "reported",
+      "text": "Each task sets a starting point drawn from published or verified results, and an automated checker measures any improvement beyond it.",
+      "highlight": "or verified results",
+      "source": "arXiv Pre-print",
+      "start": 28.42,
+      "end": 33.92
     },
     {
       "type": "stat",
-      "shown": "80 MILLION+",
-      "label": "minutes of conversations so far this year",
-      "start": 47.12,
-      "end": 50.62
-    }
-  ],
-  "s7_anthropic_boss_says_we_don_t_kno": [
-    {
-      "type": "reported",
-      "text": "He described how huge volumes of data are fed into these systems, which then learn by organising themselves.",
-      "highlight": "how huge volumes of data are fed into these systems",
-      "source": "BBC",
-      "start": 19.3,
-      "end": 24.8
-    },
-    {
-      "type": "quote",
-      "text": "a little bit more like growing a plant.",
-      "speaker": null,
-      "source": "BBC",
-      "start": 35.6,
-      "end": 41.1
-    }
-  ],
-  "s8_ai_giants_urged_to_deliver_cyber": [
-    {
-      "type": "name",
-      "name": "ANTHONY ALBANESE",
-      "role": "Prime Minister",
-      "start": 42.18,
-      "end": 46.18
-    },
-    {
-      "type": "reported",
-      "text": "On Sunday, the leaders of Australia, Canada, Germany and Mexico, described as G20 middle powers, sat down with senior tech executives.",
-      "highlight": "as G20 middle powers, sat down with senior tech executives",
-      "source": "The Guardian",
-      "start": 17.0,
-      "end": 22.5
-    }
-  ],
-  "s9_gambling_with_our_survival_gree": [
-    {
-      "type": "name",
-      "name": "ANTHONY ALBANESE",
-      "role": "Prime Minister",
-      "start": 17.68,
-      "end": 21.68
-    },
-    {
-      "type": "quote",
-      "text": "gambling with our very survival on the planet.",
-      "speaker": null,
-      "source": "The Guardian",
-      "start": 12.98,
-      "end": 18.48
-    },
-    {
-      "type": "reported",
-      "text": "Shoebridge said Australia should work with allied nations to restrict what is known as recursive self-improvement, in which AI produces better versions of itself.",
-      "highlight": "Australia should work with allied nations to restrict what is known as recursive self-improvement, in which AI produces better versions of itself",
-      "source": "The Guardian",
-      "start": 22.36,
-      "end": 27.86
-    }
-  ],
-  "s10_ai_found_shortcut_through_classi": [
-    {
-      "type": "reported",
-      "text": "The recently public AI lab released four research papers.",
-      "highlight": "four research papers",
-      "source": "Analytics India Magazine",
-      "start": 12.66,
-      "end": 18.16
-    }
-  ],
-  "s11_lingsante_3_1_flash_pushing_the": [
-    {
-      "type": "reported",
-      "text": "In a paper titled LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence, researchers present an openly released AI model built for healthcare.",
-      "highlight": "AI model built for healthcare",
-      "source": "arXiv Pre-print",
-      "start": 2.02,
-      "end": 7.52
+      "shown": "1,200",
+      "label": "independent research attempts",
+      "start": 44.28,
+      "end": 49.78
     }
   ]
 }

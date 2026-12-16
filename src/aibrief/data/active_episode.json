@@ -1,32 +1,32 @@
 {
   "weekly": false,
-  "date": "2026-12-15",
-  "formattedDate": "15 December 2026",
-  "title": "Cloudflare Signs AI Deal Worth 8.6 | Macquarie Technology signs | Apple delays AI listening features | AI News 15 December 2026",
+  "date": "2026-12-16",
+  "formattedDate": "16 December 2026",
+  "title": "FinGPT v3 Flash Preview Released | Goodfire, one of OpenAI’s safety | A new kind of cyberattack is | AI News 16 December 2026",
   "intro": {
-    "durationSeconds": 56,
+    "durationSeconds": 62,
     "headline": "GLOBAL AI INTELLIGENCE WIRE",
     "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
-    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 15 December 2026. First, today's top headlines: Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infrastructure. Macquarie Technology signs Anthropic lease for 709.5 million dollars data centre. Apple delays AI listening features for Apple Watch to 'address feedback'. Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot. Memory chip prices set to slide from 2028 as supply outpaces demand. Dangerous AI incident could be weeks away, warns PM. OpenAI Unveils Skydive to Control Computers Through Voice in Real Time. Perplexity AI Hits 35 billion dollars Valuation With NVIDIA’s Backing. Nvidia offers Amazon up to a year to pay for AI chips: FT. Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms. And now, the news in brief.",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 16 December 2026. First, today's top headlines: FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research. Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation. A new kind of cyberattack is targeting coding agents. ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes. Mettle Capital Launches 335 million dollars Fund to Back Indian Startups. 'Deepfake' among 100 new AI terms developed for BSL users. Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show. Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client. Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel. National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research. And now, the news in brief.",
     "headlines": [
-      "Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infrastructure",
-      "Macquarie Technology signs Anthropic lease for 709.5 million dollars data centre",
-      "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
-      "Memory chip prices set to slide from 2028 as supply outpaces demand",
-      "Dangerous AI incident could be weeks away, warns PM",
-      "OpenAI Unveils Skydive to Control Computers Through Voice in Real Time",
-      "Perplexity AI Hits 35 billion dollars Valuation With NVIDIA’s Backing",
-      "Nvidia offers Amazon up to a year to pay for AI chips: FT",
-      "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms"
+      "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+      "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
+      "A new kind of cyberattack is targeting coding agents",
+      "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
+      "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
+      "'Deepfake' among 100 new AI terms developed for BSL users",
+      "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
+      "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+      "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+      "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research"
     ]
   },
   "transitions": [
     {
-      "id": "transition_india",
-      "region": "INDIA",
-      "title": "NEXT: INDIA & REGIONAL STRATEGY",
-      "display": "NEXT: INDIA",
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
       "durationSeconds": 2
     },
     {
@@ -48,13 +48,6 @@
       "region": "INDIA",
       "title": "NEXT: INDIA & REGIONAL STRATEGY",
       "display": "NEXT: INDIA",
-      "durationSeconds": 2
-    },
-    {
-      "id": "transition_usa",
-      "region": "USA",
-      "title": "NEXT: USA & REGIONAL STRATEGY",
-      "display": "NEXT: USA",
       "durationSeconds": 2
     },
     {
@@ -67,271 +60,271 @@
   ],
   "stories": [
     {
-      "id": "s1_cloudflare_signs_ai_deal_worth_8",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infrastructure",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s1_fingpt_v3_flash_preview_released",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+      "subheadline": "Source: Pandaily",
       "importanceScore": 99,
-      "durationSeconds": 53,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/xdG1oo",
+      "durationSeconds": 49,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/xmNENV",
       "researchDesk": "",
-      "script": "Our lead story today. Cloudflare has signed a seven-year agreement worth more than 8.6 billion dollars with an unnamed US-based AI company to provide computing infrastructure, marking its first deal to dedicate hardware capacity to a single customer. The agreement includes a 7.9 billion dollars contract for CPU computing infrastructure and an expanded commitment of more than 750 million dollars for cloud services through a pool-of-funds arrangement, Cloudflare said on December 14. The deal represents an average annual contract value of more than 1.2 billion dollars . The company will provide CPUs to support the high-volume computing requirements of AI-powered workflows . While GPUs are widely used for training and running AI models, CPUs handle general-purpose computing tasks, including the execution of multi-step workflows used by AI agents.",
-      "whyThisMatters": "Cloudflare has signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company to provide computing infrastructure, marking its first deal to dedicate hardware capacity to a single customer",
+      "script": "Our lead story today. A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing. A Chinese financial AI company on December 15 released FinGPT v3 Flash Preview, a new-generation financial foundation model aimed at the full workflow of quantitative research, 36Kr reported. The release focuses on improving the model's ability to conduct research, verify experiments and make decisions on its own in complex financial settings. FinGPT v3 is a financial foundation model with about 125 billion parameters. It uses complete quantitative research tasks as its core training unit, covering hypothesis generation, data processing and modeling, factor mining, backtesting, portfolio construction, risk control and result attribution.",
+      "whyThisMatters": "A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infra",
-        "Analytics India Magazine"
+        "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quanti",
+        "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s1_cut1.jpg",
-          "badge": "CLOUDFLARE • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-16/s1_cut1.jpg",
+          "badge": "ADOBE FLASH • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s2_macquarie_technology_signs_anthr",
+      "id": "s2_goodfire_one_of_openai_s_safety",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Macquarie Technology signs Anthropic lease for 709.5 million dollars data centre",
-      "subheadline": "Source: The Economic Times",
+      "headline": "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
+      "subheadline": "Source: TechCrunch",
       "importanceScore": 95,
       "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136744759.cms",
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/4E36b9",
       "researchDesk": "",
-      "script": "Turning to the United States. Macquarie Technology said on Tuesday it had signed a 15-year deal to lease a Sydney data centre to AI firm Anthropic, with the facility expected to cost about A1.1 billion dollars (709.5 million dollars ) to build.",
-      "whyThisMatters": "Macquarie Technology said on Tuesday it had signed a 15-year deal to lease a Sydney data centre to AI firm Anthropic, with the facility expected to cost about A$1.1 billion ($709.5 million) to build.",
+      "script": "Turning to the United States. Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "whyThisMatters": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Macquarie Technology signs Anthropic lease for 709.5 million dollars data centre",
-        "The Economic Times"
+        "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 bil",
+        "TechCrunch"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s2_cut1.jpg",
-          "badge": "NOETIX • OFFICIAL IMAGE",
+          "image": "aibrief/assets/editorial/2026-12-16/s2_cut1.jpg",
+          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s3_apple_delays_ai_listening_featur",
+      "id": "s3_a_new_kind_of_cyberattack_is_tar",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "subheadline": "Source: CNBC",
+      "headline": "A new kind of cyberattack is targeting coding agents",
+      "subheadline": "Source: TechCrunch",
       "importanceScore": 95,
       "durationSeconds": 24,
-      "source": "CNBC",
-      "sourceUrl": "https://is.gd/z94eEh",
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/5gZtiC",
       "researchDesk": "",
-      "script": "In other news. The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-      "whyThisMatters": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+      "script": "In other news. The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "whyThisMatters": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Apple delays AI listening features for Apple Watch to 'address feedback'",
-        "CNBC"
+        "A new kind of cyberattack is targeting coding agents",
+        "TechCrunch"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s3_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-16/s3_cut1.jpg",
+          "badge": "BYTEDANCE • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s4_noetix_robotics_launches_full_bo",
+      "id": "s4_bytedance_unveils_doubao_world_m",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+      "headline": "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
       "subheadline": "Source: Pandaily",
       "importanceScore": 90,
-      "durationSeconds": 49,
+      "durationSeconds": 58,
       "source": "Pandaily",
-      "sourceUrl": "https://is.gd/1FHFWo",
+      "sourceUrl": "https://is.gd/GxiSom",
       "researchDesk": "",
-      "script": "In China. Noetix Robotics launched a full-body version of its X-Head 1 bionic robot, with 30 active degrees of freedom in the head and neck and coordinated speech, expression and gaze. Noetix Robotics on December 14 launched a full-body version of its X-Head 1 bionic robot and introduced an IP character built on the product, IT Home reported. It is the first time the company has given the X-Head 1 series a complete bionic body, extending the product from a bionic head to a full human form. According to the report, the full-body version can understand user intent and semantic information and uses a bionic interaction model to coordinate speech, lip movements, facial expressions, gaze and head movements.",
-      "whyThisMatters": "Noetix Robotics launched a full-body version of its X-Head 1 bionic robot, with 30 active degrees of freedom in the head and neck and coordinated speech, expression and gaze.",
+      "script": "In China. ByteDance unveiled the Doubao World Model Seed-World 1.0 Preview, which builds interactive scenes from a single image and is now in invite-only testing. ByteDance on December 16 unveiled the Doubao World Model Seed-World 1.0 Preview at the Volcano Engine FORCE conference in Shanghai, IT Home reported. IT Home described it as the first official appearance of ByteDance's world model, and Sina Tech called it the first world model in the Doubao model series. The preview is positioned as a world model for building interactive, explorable worlds. According to Sina Tech, the model can build an interactive scene from a single image. Users can move with a keyboard and mouse, and change the scene with conversational instructions or by dragging, while the scene keeps its spatial structure and the features of its main subjects consistent over long interactions.",
+      "whyThisMatters": "ByteDance unveiled the Doubao World Model Seed-World 1.0 Preview, which builds interactive scenes from a single image and is now in invite-only testing.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+        "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interac",
         "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s4_cut1.jpg",
-          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-16/s4_cut1.jpg",
+          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s5_memory_chip_prices_set_to_slide",
+      "id": "s5_mettle_capital_launches_335_mill",
       "region": "INDIA",
       "category": "INDIA Intelligence",
       "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-      "subheadline": "Source: The Economic Times",
+      "headline": "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
+      "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136751695.cms",
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/I9LhkV",
       "researchDesk": "",
-      "script": "Turning to India. Prices of key memory chips used in AI data centres, smartphones and personal computers are expected to fall from 2028 when semiconductor supply is seen exceeding demand,",
-      "whyThisMatters": "Prices of key memory chips used in AI data centres, smartphones and personal computers are expected to fall from 2028 when semiconductor supply is seen exceeding demand,",
+      "script": "Turning to India. The venture capital firm will allocate half the corpus to deeptech and the rest to AI and Fintech 2.0. It is targeting a first close of around 300 crore rupees by",
+      "whyThisMatters": "The venture capital firm will allocate half the corpus to deeptech and the rest to AI and Fintech 2.0.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Memory chip prices set to slide from 2028 as supply outpaces demand",
-        "The Economic Times"
+        "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
+        "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s5_cut1.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-16/s5_cut1.jpg",
+          "badge": "METTLE • OFFICIAL IMAGE",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s6_dangerous_ai_incident_could_be_w",
+      "id": "s6_deepfake_among_100_new_ai_terms",
       "region": "WORLD",
       "category": "WORLD Intelligence",
       "categoryTag": "WORLD • SPECIAL REPORT",
-      "headline": "Dangerous AI incident could be weeks away, warns PM",
+      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
       "subheadline": "Source: BBC",
       "importanceScore": 90,
-      "durationSeconds": 49,
+      "durationSeconds": 24,
       "source": "BBC",
-      "sourceUrl": "https://is.gd/e1e6ic",
+      "sourceUrl": "https://is.gd/pXf6qC",
       "researchDesk": "",
-      "script": "Around the world. A dangerous artificial intelligence (AI) incident could be weeks away, Andy Burnham has warned following a meeting with industry executives on the sidelines of the G20 summit. The prime minister told reporters in Miami that he had raised the issue with world leaders, saying \"it is clear we are potentially months, possibly weeks away from quite a dangerous incident\" and \"therefore we do need to act\". Downing Street later suggested that he was speaking \"broadly\" and not of a specific threat. Many concerns about AI have been raised this year, including warnings it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself .",
-      "whyThisMatters": "A dangerous artificial intelligence (AI) incident could be weeks away, Andy Burnham has warned following a meeting with industry executives on the sidelines of the G20 summit.",
+      "script": "Around the world. New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "whyThisMatters": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
       "sourceType": "reporting",
       "keyPoints": [
-        "Dangerous AI incident could be weeks away, warns PM",
+        "'Deepfake' among 100 new AI terms developed for BSL users",
         "BBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s6_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-16/s6_cut1.jpg",
+          "badge": "BYTEDANCE",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s7_openai_unveils_skydive_to_contro",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "OpenAI Unveils Skydive to Control Computers Through Voice in Real Time",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s7_inspur_linked_firms_shipped_4_bi",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
+      "subheadline": "Source: The Economic Times",
       "importanceScore": 90,
       "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/McQ3Uk",
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136776676.cms",
       "researchDesk": "",
-      "script": "Turning to the United States. Skydive can see the user's screen, click, type and navigate between applications in real time. Users can monitor its actions and provide feedback.",
-      "whyThisMatters": "Skydive can see the user's screen, click, type and navigate between applications in real time.",
+      "script": "In China. Companies linked to Chinese server maker Inspur Group shipped at least 4 billion dollars of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.",
+      "whyThisMatters": "Companies linked to Chinese server maker Inspur Group shipped at least $4 billion of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of adv",
       "sourceType": "reporting",
       "keyPoints": [
-        "OpenAI Unveils Skydive to Control Computers Through Voice in Real Time",
-        "Analytics India Magazine"
+        "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US b",
+        "The Economic Times"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s7_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-16/s7_cut1.jpg",
+          "badge": "MEITUAN • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s8_perplexity_ai_hits_35_billion_do",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Perplexity AI Hits 35 billion dollars Valuation With NVIDIA’s Backing",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s8_meituan_launches_tabbit_2_0_ai_b",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+      "subheadline": "Source: Pandaily",
       "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/VIinRE",
+      "durationSeconds": 46,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/toOaYZ",
       "researchDesk": "",
-      "script": "Next. Perplexity’s enterprise customers, including 52 of the Fortune 100 companies, now account for 48% of its revenue.",
-      "whyThisMatters": "Perplexity’s enterprise customers, including 52 of the Fortune 100 companies, now account for 48% of its revenue.",
+      "script": "Next. Meituan launched Tabbit 2.0, adding a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client. Meituan on December 14 launched version 2.0 of its AI browser Tabbit and began using a Chinese name for the product, IT Home reported on December 15. The new version extends the AI execution environment from the cloud to the user's own computer, adds a local task mode and an app-building feature, and introduces a customizable home page, separate account spaces and a full-featured Linux client, Leiphone reported. The local task mode is built on Codex CLI, which is released under the Apache-2.0 open-source license.",
+      "whyThisMatters": "Meituan launched Tabbit 2.0, adding a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Perplexity AI Hits 35 billion dollars Valuation With NVIDIA’s Backing",
-        "Analytics India Magazine"
+        "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Lin",
+        "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s8_cut1.jpg",
-          "badge": "BYTEDANCE • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-16/s8_cut1.jpg",
+          "badge": "ACTION • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s9_nvidia_offers_amazon_up_to_a_yea",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Nvidia offers Amazon up to a year to pay for AI chips: FT",
-      "subheadline": "Source: The Economic Times",
+      "id": "s9_action_intelligence_launches_due",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+      "subheadline": "Source: Pandaily",
       "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136749984.cms",
+      "durationSeconds": 46,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/7DVuvZ",
       "researchDesk": "",
-      "script": "Elsewhere. Earlier this year, Nvidia signed a contract with Amazon giving the company 364 days to pay for deliveries of its most advanced graphics processing units, the report said. In a separate deal, Meta got 90 days to pay for Nvidia's chips, the newspaper reported.",
-      "whyThisMatters": "Earlier this year, Nvidia signed a contract with Amazon giving the company 364 days to pay for deliveries of its most advanced graphics processing units, the report said.",
+      "script": "Elsewhere. Action Intelligence launched Duet, a human-robot shared deployment system in which remote operators take over when needed, tested on hotel tasks in Suzhou. Action Intelligence on December 15 released Duet, a robot deployment system that uses what the company calls human-robot shared control to let robots start working in real settings such as hotels and restaurants, CNR reported. Under the approach, the model leads the task while remote operators supervise and take over when needed. Duet consists of DuetOS, the deployment runtime, and BATON, a cross-embodiment desktop force-controlled operating arm. The company said it has verified that one operator can supervise six robots of different types at the same time.",
+      "whyThisMatters": "Action Intelligence launched Duet, a human-robot shared deployment system in which remote operators take over when needed, tested on hotel tasks in Suzhou.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Nvidia offers Amazon up to a year to pay for AI chips: FT",
-        "The Economic Times"
+        "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested",
+        "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s9_cut1.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "image": "aibrief/assets/editorial/2026-12-16/s9_cut1.jpg",
+          "badge": "ACM/IEEE SUPERCOMPUTING CONFERENCE • OFFICIAL IMAGE",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s10_simplexity_robotics_launches_ix",
+      "id": "s10_national_supercomputing_internet",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms",
+      "headline": "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research",
       "subheadline": "Source: Pandaily",
       "importanceScore": 90,
-      "durationSeconds": 48,
+      "durationSeconds": 54,
       "source": "Pandaily",
-      "sourceUrl": "https://is.gd/XzRkfJ",
+      "sourceUrl": "https://is.gd/ecWmJp",
       "researchDesk": "",
-      "script": "In China. Simplexity Robotics launched iX, a wheeled-arm embodied platform with 24 active degrees of freedom and modular force-controlled arms, deployed on a supermarket sorting line. Simplexity Robotics on December 15 released iX, a flagship general-purpose wheeled-arm embodied platform aimed at commercial services, industrial manufacturing, logistics and healthcare, DoNews reported. The company said iX combines an on-device computing unit, a whole-body coordination architecture with 24 active degrees of freedom and what it called an industry-first modular force-controlled arm, supported by its SimpleClaw developer platform. The 24 active degrees of freedom, not counting the hands, comprise 14 in the two arms, two in the neck, five in the waist and legs, and three in the mobile base.",
-      "whyThisMatters": "Simplexity Robotics launched iX, a wheeled-arm embodied platform with 24 active degrees of freedom and modular force-controlled arms, deployed on a supermarket sorting line.",
+      "script": "Also today. The National Supercomputing Internet launched the SCNet scientific agent, a human-AI research platform, and formed an ecosystem alliance at a developer summit in Beijing. The National Supercomputing Internet on December 15 launched the SCNet scientific agent, which it describes as China's first human-AI collaborative research platform for the fifth paradigm of scientific research, and established the SCNet Scientific Agent Ecosystem Alliance, IT Home reported. The launch took place at the first Supercomputing Internet Scientific Agent Developer Summit in Beijing, a core forum of the HAIC 2026 AI innovation conference. IT Home noted that the fifth paradigm of scientific research refers to a mode of collaboration in which AI agents take part in the full research process, distinct from earlier stages defined by experiment, theory, computation and data.",
+      "whyThisMatters": "The National Supercomputing Internet launched the SCNet scientific agent, a human-AI research platform, and formed an ecosystem alliance at a developer summit in Beijing.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force",
+        "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted",
         "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-15/s10_cut1.jpg",
-          "badge": "KLING AI • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-16/s10_cut1.jpg",
+          "badge": "HUMANOID • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
@@ -340,15 +333,15 @@
   "recap": {
     "durationSeconds": 12,
     "headline": "TODAY'S CRITICAL DEVELOPMENTS",
-    "script": "To recap today's top stories. Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infrastructure. Macquarie Technology signs Anthropic lease for 709.5 million dollars data centre. Apple delays AI listening features for Apple Watch to 'address feedback'. Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot. Memory chip prices set to slide from 2028 as supply outpaces demand. Dangerous AI incident could be weeks away, warns PM.",
+    "script": "To recap today's top stories. FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research. Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation. A new kind of cyberattack is targeting coding agents. ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes. Mettle Capital Launches 335 million dollars Fund to Back Indian Startups. 'Deepfake' among 100 new AI terms developed for BSL users.",
     "items": [
-      "✓ Cloudflare Signs AI Deal Worth 8.6 billion dolla",
-      "✓ Macquarie Technology signs Anthropic lease for 7",
-      "✓ Apple delays AI listening features for Apple Wat",
-      "✓ Noetix Robotics Launches Full-Body Version of X-",
-      "✓ Memory chip prices set to slide from 2028 as sup",
-      "✓ Dangerous AI incident could be weeks away, warns",
-      "✓ OpenAI Unveils Skydive to Control Computers Thro"
+      "✓ FinGPT v3 Flash Preview Released as a 125B Finan",
+      "✓ Goodfire, one of OpenAI’s safety auditors, raise",
+      "✓ A new kind of cyberattack is targeting coding ag",
+      "✓ ByteDance Unveils Doubao World Model Seed-World ",
+      "✓ Mettle Capital Launches 335 million dollars Fund",
+      "✓ 'Deepfake' among 100 new AI terms developed for ",
+      "✓ Inspur-linked firms shipped 4 billion dollars in"
     ]
   },
   "outro": {
@@ -367,31 +360,31 @@
   },
   "ticker": [
     "SanMitra AI News Wire v6.0",
-    "Cloudflare Signs AI Deal Worth 8.6 billion do",
-    "Macquarie Technology signs Anthropic lease fo",
-    "Apple delays AI listening features for Apple ",
-    "Noetix Robotics Launches Full-Body Version of",
-    "Memory chip prices set to slide from 2028 as ",
-    "Dangerous AI incident could be weeks away, wa",
-    "OpenAI Unveils Skydive to Control Computers T",
-    "Perplexity AI Hits 35 billion dollars Valuati",
-    "Nvidia offers Amazon up to a year to pay for ",
-    "Simplexity Robotics Launches iX Wheeled-Arm E"
+    "FinGPT v3 Flash Preview Released as a 125B Fi",
+    "Goodfire, one of OpenAI’s safety auditors, ra",
+    "A new kind of cyberattack is targeting coding",
+    "ByteDance Unveils Doubao World Model Seed-Wor",
+    "Mettle Capital Launches 335 million dollars F",
+    "'Deepfake' among 100 new AI terms developed f",
+    "Inspur-linked firms shipped 4 billion dollars",
+    "Meituan Launches Tabbit 2.0 AI Browser With L",
+    "Action Intelligence Launches Duet, a Human-Ro",
+    "National Supercomputing Internet Launches SCN"
   ],
   "thumbnail": {
-    "date": "15 DECEMBER 2026",
-    "headline": "CLOUDFLARE SIGNS AI DEAL WORTH 8.6 BILLION",
+    "date": "16 DECEMBER 2026",
+    "headline": "FINGPT V3 FLASH PREVIEW RELEASED AS A 125B",
     "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
     "storyHighlights": [
-      "CLOUDFLARE SIGNS AI DEAL WORTH 8.6",
-      "MACQUARIE TECHNOLOGY SIGNS",
-      "APPLE DELAYS AI LISTENING FEATURES",
-      "NOETIX ROBOTICS LAUNCHES FULL-BODY"
+      "FINGPT V3 FLASH PREVIEW RELEASED AS",
+      "GOODFIRE, ONE OF OPENAI’S SAFETY",
+      "A NEW KIND OF CYBERATTACK IS",
+      "BYTEDANCE UNVEILS DOUBAO WORLD"
     ]
   },
   "youtubeMetadata": {
-    "title": "Cloudflare Signs AI Deal Worth 8.6 | Macquarie Technology signs | Apple delays AI listening features | AI News 15 December 2026",
-    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 15 December 2026.",
+    "title": "FinGPT v3 Flash Preview Released | Goodfire, one of OpenAI’s safety | A new kind of cyberattack is | AI News 16 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 16 December 2026.",
     "tags": [
       "AI",
       "ArtificialIntelligence",

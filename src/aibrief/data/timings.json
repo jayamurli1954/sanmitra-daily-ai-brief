@@ -1,18 +1,18 @@
 {
   "intro": {
     "audioFile": "audio/aibrief/s0_intro.mp3",
-    "audioDurationSeconds": 67.73,
-    "sceneDurationSeconds": 68.93,
-    "durationInFrames": 2068,
+    "audioDurationSeconds": 67.7,
+    "sceneDurationSeconds": 68.9,
+    "durationInFrames": 2067,
     "title": "Intro: Today's Biggest AI Developments",
     "voice": "en-US-ChristopherNeural"
   },
-  "s1_hit_shenzhen_led_team_releases_h": {
-    "audioFile": "audio/aibrief/s1_s1_hit_shenzhen_led_team_releases_h.mp3",
-    "audioDurationSeconds": 19.66,
-    "sceneDurationSeconds": 20.86,
-    "durationInFrames": 626,
-    "title": "Story 1: HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
+  "s1_cloudflare_signs_ai_deal_worth_8": {
+    "audioFile": "audio/aibrief/s1_s1_cloudflare_signs_ai_deal_worth_8.mp3",
+    "audioDurationSeconds": 55.08,
+    "sceneDurationSeconds": 56.28,
+    "durationInFrames": 1688,
+    "title": "Story 1: Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infrastructure",
     "voice": "en-US-AriaNeural"
   },
   "transition_usa": {
@@ -22,20 +22,20 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
   },
-  "s2_claude_users_biggest_request_is": {
-    "audioFile": "audio/aibrief/s2_s2_claude_users_biggest_request_is.mp3",
-    "audioDurationSeconds": 45.74,
-    "sceneDurationSeconds": 46.94,
-    "durationInFrames": 1408,
-    "title": "Story 2: Claude users\u2019 biggest request is AI safety",
+  "s2_macquarie_technology_signs_anthr": {
+    "audioFile": "audio/aibrief/s2_s2_macquarie_technology_signs_anthr.mp3",
+    "audioDurationSeconds": 20.45,
+    "sceneDurationSeconds": 21.65,
+    "durationInFrames": 649,
+    "title": "Story 2: Macquarie Technology signs Anthropic lease for 709.5 million dollars data centre",
     "voice": "en-US-ChristopherNeural"
   },
-  "s3_there_s_more_to_the_ai_viking_sl": {
-    "audioFile": "audio/aibrief/s3_s3_there_s_more_to_the_ai_viking_sl.mp3",
-    "audioDurationSeconds": 51.17,
-    "sceneDurationSeconds": 52.37,
-    "durationInFrames": 1571,
-    "title": "Story 3: There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+  "s3_apple_delays_ai_listening_featur": {
+    "audioFile": "audio/aibrief/s3_s3_apple_delays_ai_listening_featur.mp3",
+    "audioDurationSeconds": 14.69,
+    "sceneDurationSeconds": 15.89,
+    "durationInFrames": 477,
+    "title": "Story 3: Apple delays AI listening features for Apple Watch to 'address feedback'",
     "voice": "en-US-AriaNeural"
   },
   "transition_china": {
@@ -45,28 +45,13 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
   },
-  "s4_isoftstone_and_huawei_launch_fir": {
-    "audioFile": "audio/aibrief/s4_s4_isoftstone_and_huawei_launch_fir.mp3",
-    "audioDurationSeconds": 14.42,
-    "sceneDurationSeconds": 15.62,
-    "durationInFrames": 469,
-    "title": "Story 4: iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference",
+  "s4_noetix_robotics_launches_full_bo": {
+    "audioFile": "audio/aibrief/s4_s4_noetix_robotics_launches_full_bo.mp3",
+    "audioDurationSeconds": 45.26,
+    "sceneDurationSeconds": 46.46,
+    "durationInFrames": 1394,
+    "title": "Story 4: Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
     "voice": "en-US-ChristopherNeural"
-  },
-  "transition_asia": {
-    "audioFile": "",
-    "audioDurationSeconds": 0.0,
-    "sceneDurationSeconds": 2.0,
-    "durationInFrames": 60,
-    "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
-  },
-  "s5_australia_pm_to_tell_ai_leaders": {
-    "audioFile": "audio/aibrief/s5_s5_australia_pm_to_tell_ai_leaders.mp3",
-    "audioDurationSeconds": 57.6,
-    "sceneDurationSeconds": 58.8,
-    "durationInFrames": 1764,
-    "title": "Story 5: Australia PM to tell AI leaders humans must stay in control",
-    "voice": "en-US-AriaNeural"
   },
   "transition_india": {
     "audioFile": "",
@@ -75,59 +60,67 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
   },
-  "s6_elevenlabs_opens_bengaluru_offic": {
-    "audioFile": "audio/aibrief/s6_s6_elevenlabs_opens_bengaluru_offic.mp3",
-    "audioDurationSeconds": 51.12,
-    "sceneDurationSeconds": 52.32,
-    "durationInFrames": 1570,
-    "title": "Story 6: ElevenLabs Opens Bengaluru Office, Pledges 5.5 million dollars in AI Credits for Startups",
-    "voice": "en-US-ChristopherNeural"
-  },
-  "s7_anthropic_boss_says_we_don_t_kno": {
-    "audioFile": "audio/aibrief/s7_s7_anthropic_boss_says_we_don_t_kno.mp3",
-    "audioDurationSeconds": 56.3,
-    "sceneDurationSeconds": 57.5,
-    "durationInFrames": 1725,
-    "title": "Story 7: Anthropic boss says 'we don't know how' AI models work",
+  "s5_memory_chip_prices_set_to_slide": {
+    "audioFile": "audio/aibrief/s5_s5_memory_chip_prices_set_to_slide.mp3",
+    "audioDurationSeconds": 15.55,
+    "sceneDurationSeconds": 16.75,
+    "durationInFrames": 503,
+    "title": "Story 5: Memory chip prices set to slide from 2028 as supply outpaces demand",
     "voice": "en-US-AriaNeural"
   },
-  "s8_ai_giants_urged_to_deliver_cyber": {
-    "audioFile": "audio/aibrief/s8_s8_ai_giants_urged_to_deliver_cyber.mp3",
+  "s6_dangerous_ai_incident_could_be_w": {
+    "audioFile": "audio/aibrief/s6_s6_dangerous_ai_incident_could_be_w.mp3",
+    "audioDurationSeconds": 43.78,
+    "sceneDurationSeconds": 44.98,
+    "durationInFrames": 1349,
+    "title": "Story 6: Dangerous AI incident could be weeks away, warns PM",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "s7_openai_unveils_skydive_to_contro": {
+    "audioFile": "audio/aibrief/s7_s7_openai_unveils_skydive_to_contro.mp3",
+    "audioDurationSeconds": 17.16,
+    "sceneDurationSeconds": 18.36,
+    "durationInFrames": 551,
+    "title": "Story 7: OpenAI Unveils Skydive to Control Computers Through Voice in Real Time",
+    "voice": "en-US-AriaNeural"
+  },
+  "s8_perplexity_ai_hits_35_billion_do": {
+    "audioFile": "audio/aibrief/s8_s8_perplexity_ai_hits_35_billion_do.mp3",
+    "audioDurationSeconds": 10.06,
+    "sceneDurationSeconds": 11.26,
+    "durationInFrames": 338,
+    "title": "Story 8: Perplexity AI Hits 35 billion dollars Valuation With NVIDIA\u2019s Backing",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "s9_nvidia_offers_amazon_up_to_a_yea": {
+    "audioFile": "audio/aibrief/s9_s9_nvidia_offers_amazon_up_to_a_yea.mp3",
+    "audioDurationSeconds": 20.86,
+    "sceneDurationSeconds": 22.06,
+    "durationInFrames": 662,
+    "title": "Story 9: Nvidia offers Amazon up to a year to pay for AI chips: FT",
+    "voice": "en-US-AriaNeural"
+  },
+  "s10_simplexity_robotics_launches_ix": {
+    "audioFile": "audio/aibrief/s10_s10_simplexity_robotics_launches_ix.mp3",
+    "audioDurationSeconds": 47.26,
+    "sceneDurationSeconds": 48.46,
+    "durationInFrames": 1454,
+    "title": "Story 10: Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "s11_openphysics_bench_measuring_auto": {
+    "audioFile": "audio/aibrief/s11_s11_openphysics_bench_measuring_auto.mp3",
     "audioDurationSeconds": 50.4,
     "sceneDurationSeconds": 51.6,
     "durationInFrames": 1548,
-    "title": "Story 8: AI giants urged to deliver cyber-attacks \u2018solution\u2019 as world leaders arrive for G20",
-    "voice": "en-US-ChristopherNeural"
-  },
-  "s9_gambling_with_our_survival_gree": {
-    "audioFile": "audio/aibrief/s9_s9_gambling_with_our_survival_gree.mp3",
-    "audioDurationSeconds": 52.97,
-    "sceneDurationSeconds": 54.17,
-    "durationInFrames": 1625,
-    "title": "Story 9: \u2018Gambling with our survival\u2019: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-    "voice": "en-US-AriaNeural"
-  },
-  "s10_ai_found_shortcut_through_classi": {
-    "audioFile": "audio/aibrief/s10_s10_ai_found_shortcut_through_classi.mp3",
-    "audioDurationSeconds": 51.86,
-    "sceneDurationSeconds": 53.06,
-    "durationInFrames": 1592,
-    "title": "Story 10: AI Found Shortcut Through Classic Encryption And the Internet Isn\u2019t Ready",
-    "voice": "en-US-ChristopherNeural"
-  },
-  "s11_lingsante_3_1_flash_pushing_the": {
-    "audioFile": "audio/aibrief/s11_s11_lingsante_3_1_flash_pushing_the.mp3",
-    "audioDurationSeconds": 47.09,
-    "sceneDurationSeconds": 48.29,
-    "durationInFrames": 1449,
-    "title": "Story 11: LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "title": "Story 11: OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
     "voice": "en-US-AriaNeural"
   },
   "recap": {
     "audioFile": "audio/aibrief/s_recap.mp3",
-    "audioDurationSeconds": 35.52,
-    "sceneDurationSeconds": 36.72,
-    "durationInFrames": 1102,
+    "audioDurationSeconds": 37.27,
+    "sceneDurationSeconds": 38.47,
+    "durationInFrames": 1154,
     "title": "Headlines Recap: Today's Critical Developments",
     "voice": "en-US-ChristopherNeural"
   },

@@ -1,0 +1,398 @@
+{
+  "weekly": false,
+  "date": "2026-12-16",
+  "formattedDate": "16 December 2026",
+  "title": "FinGPT v3 Flash Preview Released | Goodfire, one of OpenAI’s safety | A new kind of cyberattack is | AI News 16 December 2026",
+  "intro": {
+    "durationSeconds": 62,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 16 December 2026. First, today's top headlines: FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research. Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation. A new kind of cyberattack is targeting coding agents. ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes. Mettle Capital Launches 335 million dollars Fund to Back Indian Startups. 'Deepfake' among 100 new AI terms developed for BSL users. Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show. Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client. Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel. National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research. And now, the news in brief.",
+    "headlines": [
+      "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+      "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
+      "A new kind of cyberattack is targeting coding agents",
+      "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
+      "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
+      "'Deepfake' among 100 new AI terms developed for BSL users",
+      "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
+      "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+      "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+      "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_fingpt_v3_flash_preview_released",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 99,
+      "durationSeconds": 49,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/xmNENV",
+      "researchDesk": "",
+      "script": "Our lead story today. A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing. A Chinese financial AI company on December 15 released FinGPT v3 Flash Preview, a new-generation financial foundation model aimed at the full workflow of quantitative research, 36Kr reported. The release focuses on improving the model's ability to conduct research, verify experiments and make decisions on its own in complex financial settings. FinGPT v3 is a financial foundation model with about 125 billion parameters. It uses complete quantitative research tasks as its core training unit, covering hypothesis generation, data processing and modeling, factor mining, backtesting, portfolio construction, risk control and result attribution.",
+      "whyThisMatters": "A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quanti",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s1_cut1.jpg",
+          "badge": "ADOBE FLASH • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_goodfire_one_of_openai_s_safety",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/4E36b9",
+      "researchDesk": "",
+      "script": "Turning to the United States. Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "whyThisMatters": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 bil",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s2_cut1.jpg",
+          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_a_new_kind_of_cyberattack_is_tar",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "A new kind of cyberattack is targeting coding agents",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/5gZtiC",
+      "researchDesk": "",
+      "script": "In other news. The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "whyThisMatters": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "A new kind of cyberattack is targeting coding agents",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s3_cut1.jpg",
+          "badge": "BYTEDANCE • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_bytedance_unveils_doubao_world_m",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/GxiSom",
+      "researchDesk": "",
+      "script": "In China. ByteDance unveiled the Doubao World Model Seed-World 1.0 Preview, which builds interactive scenes from a single image and is now in invite-only testing. ByteDance on December 16 unveiled the Doubao World Model Seed-World 1.0 Preview at the Volcano Engine FORCE conference in Shanghai, IT Home reported. IT Home described it as the first official appearance of ByteDance's world model, and Sina Tech called it the first world model in the Doubao model series. The preview is positioned as a world model for building interactive, explorable worlds. According to Sina Tech, the model can build an interactive scene from a single image. Users can move with a keyboard and mouse, and change the scene with conversational instructions or by dragging, while the scene keeps its spatial structure and the features of its main subjects consistent over long interactions.",
+      "whyThisMatters": "ByteDance unveiled the Doubao World Model Seed-World 1.0 Preview, which builds interactive scenes from a single image and is now in invite-only testing.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interac",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s4_cut1.jpg",
+          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_mettle_capital_launches_335_mill",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/I9LhkV",
+      "researchDesk": "",
+      "script": "Turning to India. The venture capital firm will allocate half the corpus to deeptech and the rest to AI and Fintech 2.0. It is targeting a first close of around 300 crore rupees by",
+      "whyThisMatters": "The venture capital firm will allocate half the corpus to deeptech and the rest to AI and Fintech 2.0.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s5_cut1.jpg",
+          "badge": "METTLE • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_deepfake_among_100_new_ai_terms",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/pXf6qC",
+      "researchDesk": "",
+      "script": "Around the world. New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "whyThisMatters": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "'Deepfake' among 100 new AI terms developed for BSL users",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s6_cut1.jpg",
+          "badge": "BYTEDANCE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_inspur_linked_firms_shipped_4_bi",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136776676.cms",
+      "researchDesk": "",
+      "script": "In China. Companies linked to Chinese server maker Inspur Group shipped at least 4 billion dollars of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.",
+      "whyThisMatters": "Companies linked to Chinese server maker Inspur Group shipped at least $4 billion of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of adv",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US b",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s7_cut1.jpg",
+          "badge": "MEITUAN • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_meituan_launches_tabbit_2_0_ai_b",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 46,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/toOaYZ",
+      "researchDesk": "",
+      "script": "Next. Meituan launched Tabbit 2.0, adding a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client. Meituan on December 14 launched version 2.0 of its AI browser Tabbit and began using a Chinese name for the product, IT Home reported on December 15. The new version extends the AI execution environment from the cloud to the user's own computer, adds a local task mode and an app-building feature, and introduces a customizable home page, separate account spaces and a full-featured Linux client, Leiphone reported. The local task mode is built on Codex CLI, which is released under the Apache-2.0 open-source license.",
+      "whyThisMatters": "Meituan launched Tabbit 2.0, adding a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Lin",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s8_cut1.jpg",
+          "badge": "ACTION • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_action_intelligence_launches_due",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 46,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/7DVuvZ",
+      "researchDesk": "",
+      "script": "Elsewhere. Action Intelligence launched Duet, a human-robot shared deployment system in which remote operators take over when needed, tested on hotel tasks in Suzhou. Action Intelligence on December 15 released Duet, a robot deployment system that uses what the company calls human-robot shared control to let robots start working in real settings such as hotels and restaurants, CNR reported. Under the approach, the model leads the task while remote operators supervise and take over when needed. Duet consists of DuetOS, the deployment runtime, and BATON, a cross-embodiment desktop force-controlled operating arm. The company said it has verified that one operator can supervise six robots of different types at the same time.",
+      "whyThisMatters": "Action Intelligence launched Duet, a human-robot shared deployment system in which remote operators take over when needed, tested on hotel tasks in Suzhou.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s9_cut1.jpg",
+          "badge": "ACM/IEEE SUPERCOMPUTING CONFERENCE • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_national_supercomputing_internet",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 54,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/ecWmJp",
+      "researchDesk": "",
+      "script": "Also today. The National Supercomputing Internet launched the SCNet scientific agent, a human-AI research platform, and formed an ecosystem alliance at a developer summit in Beijing. The National Supercomputing Internet on December 15 launched the SCNet scientific agent, which it describes as China's first human-AI collaborative research platform for the fifth paradigm of scientific research, and established the SCNet Scientific Agent Ecosystem Alliance, IT Home reported. The launch took place at the first Supercomputing Internet Scientific Agent Developer Summit in Beijing, a core forum of the HAIC 2026 AI innovation conference. IT Home noted that the fifth paradigm of scientific research refers to a mode of collaboration in which AI agents take part in the full research process, distinct from earlier stages defined by experiment, theory, computation and data.",
+      "whyThisMatters": "The National Supercomputing Internet launched the SCNet scientific agent, a human-AI research platform, and formed an ecosystem alliance at a developer summit in Beijing.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-16/s10_cut1.jpg",
+          "badge": "HUMANOID • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research. Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation. A new kind of cyberattack is targeting coding agents. ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes. Mettle Capital Launches 335 million dollars Fund to Back Indian Startups. 'Deepfake' among 100 new AI terms developed for BSL users.",
+    "items": [
+      "✓ FinGPT v3 Flash Preview Released as a 125B Finan",
+      "✓ Goodfire, one of OpenAI’s safety auditors, raise",
+      "✓ A new kind of cyberattack is targeting coding ag",
+      "✓ ByteDance Unveils Doubao World Model Seed-World ",
+      "✓ Mettle Capital Launches 335 million dollars Fund",
+      "✓ 'Deepfake' among 100 new AI terms developed for ",
+      "✓ Inspur-linked firms shipped 4 billion dollars in"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "FinGPT v3 Flash Preview Released as a 125B Fi",
+    "Goodfire, one of OpenAI’s safety auditors, ra",
+    "A new kind of cyberattack is targeting coding",
+    "ByteDance Unveils Doubao World Model Seed-Wor",
+    "Mettle Capital Launches 335 million dollars F",
+    "'Deepfake' among 100 new AI terms developed f",
+    "Inspur-linked firms shipped 4 billion dollars",
+    "Meituan Launches Tabbit 2.0 AI Browser With L",
+    "Action Intelligence Launches Duet, a Human-Ro",
+    "National Supercomputing Internet Launches SCN"
+  ],
+  "thumbnail": {
+    "date": "16 DECEMBER 2026",
+    "headline": "FINGPT V3 FLASH PREVIEW RELEASED AS A 125B",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "FINGPT V3 FLASH PREVIEW RELEASED AS",
+      "GOODFIRE, ONE OF OPENAI’S SAFETY",
+      "A NEW KIND OF CYBERATTACK IS",
+      "BYTEDANCE UNVEILS DOUBAO WORLD"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "FinGPT v3 Flash Preview Released | Goodfire, one of OpenAI’s safety | A new kind of cyberattack is | AI News 16 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 16 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
