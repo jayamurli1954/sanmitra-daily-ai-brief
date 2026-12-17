@@ -39,7 +39,9 @@ def run_step(cmd, description):
 
 
 def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_video=True, force_visuals=False,
-                 publish_at=None):
+                 publish_at=None, replay_prompt=False):
+    if replay_prompt and upload_youtube:
+        raise ValueError("An archived prompt can only be replayed without uploading.")
     if not date_str:
         ist = timezone(timedelta(hours=5, minutes=30))
         date_str = datetime.now(ist).strftime("%Y-%m-%d")
@@ -52,7 +54,7 @@ def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_v
 
     # 1. Multi-Agent Intelligence Gathering & Editorial Assembly
     from src.aibrief.crew import run_autonomous_crew
-    ep = run_autonomous_crew(target_date=date_str, force_visuals=force_visuals)
+    ep = run_autonomous_crew(target_date=date_str, force_visuals=force_visuals, replay_prompt=replay_prompt)
     if not ep:
         print("[X] Agent crew failed to assemble episode. Aborting pipeline.")
         sys.exit(1)
@@ -78,7 +80,13 @@ def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_v
 
     # 4b. Length check: under 10 minutes the episode looks like a Short.
     with open(os.path.join("src", "aibrief", "data", "timings.json"), "r", encoding="utf-8") as f:
-        total_frames = sum(v.get("durationInFrames", 0) for v in json.load(f).values())
+        timings = json.load(f)
+    for segment, limit in (("intro", 27), ("recap", 12)):
+        duration = timings[segment]["sceneDurationSeconds"]
+        print(f"[QA] {segment}: {duration:.2f}s (limit {limit}s)")
+        if duration > limit:
+            sys.exit(f"{segment} exceeds the broadcast timing limit.")
+    total_frames = sum(item.get("durationInFrames", 0) for item in timings.values())
     # 8-9 stories of 50-60 seconds: aim for 7-10 minutes. Under 6 looks like a Short.
     if total_frames > 10 * 60 * 30:
         print(f"[!] Episode runs {total_frames / 30 / 60:.1f} minutes; the target is under 10.")
@@ -200,7 +208,7 @@ def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_v
 
     # 9. Google Drive Backup
     gdrive_folder = os.environ.get("GDRIVE_FOLDER_ID", "")
-    if gdrive_folder and os.path.exists("upload_to_gdrive.py"):
+    if upload_youtube and gdrive_folder and os.path.exists("upload_to_gdrive.py"):
         run_step(f"python upload_to_gdrive.py --folder-id {gdrive_folder}", "Syncing Deliverables to Google Drive")
 
     if upload_failed:
@@ -221,6 +229,7 @@ if __name__ == "__main__":
     parser.add_argument("--privacy", type=str, default="private", choices=["private", "unlisted", "public"], help="YouTube visibility")
     parser.add_argument("--no-video", action="store_true", help="Skip video rendering")
     parser.add_argument("--no-upload", action="store_true", help="Skip YouTube upload")
+    parser.add_argument("--replay-prompt", action="store_true", help="Replay the dated prompt without collecting or rewriting")
     parser.add_argument("--force-visuals", action="store_true", help="Force redownload of editorial visual stills")
     parser.add_argument("--publish-at-ist", type=str, metavar="HH:MM",
                         help="Upload as private and let YouTube make it public at this IST time on the broadcast date")
@@ -244,4 +253,5 @@ if __name__ == "__main__":
         render_video=not args.no_video,
         force_visuals=args.force_visuals,
         publish_at=publish_at,
+        replay_prompt=args.replay_prompt,
     )

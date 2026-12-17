@@ -107,7 +107,7 @@ class ResolverTest(unittest.TestCase):
         self.assertIn("MENLO PARK • META HEADQUARTERS", badges)
         self.assertFalse(any("OPENAI" in b for b in badges))
 
-    def test_person_needs_headline_or_two_mentions(self):
+    def test_portrait_requires_a_named_headline_subject(self):
         badges = self.cuts("Meta launches a new coding assistant", "It is pitched as a rival to Sam Altman's OpenAI.")
         self.assertNotIn("SAM ALTMAN", badges)
         self.assertEqual(self.cuts("Sam Altman says GPT-6 ships next year", "No date was given.")[0], "SAM ALTMAN")
@@ -123,6 +123,16 @@ class ResolverTest(unittest.TestCase):
         for i, (h, b) in enumerate(stories, 1):
             for badge in self.cuts(h, b, i):
                 self.assertIn("AI INTELLIGENCE WIRE", badge, (h, badge))
+
+    def test_primary_subject_art_ignores_secondary_names_and_title_words(self):
+        cases = (
+            ("TSMC confirms a new factory in Texas", "Nvidia is a customer. Nvidia buys chips.", "TSMC • OFFICIAL WORDMARK"),
+            ("Physical Intelligence launches a new model", "The startup works on physical AI.", "PHYSICAL INTELLIGENCE • ROBOT RESEARCH"),
+            ("miHoYo co-founder’s AI game Whispers from the Star to shut down", "", "WHISPERS FROM THE STAR • ANUTTACON"),
+        )
+        for title, body, badge in cases:
+            with self.subTest(title=title):
+                self.assertEqual(self.cuts(title, body)[0], badge)
 
     def test_candidates_end_with_both_approved_fallbacks(self):
         with offline():

@@ -46,9 +46,8 @@ REM and git log lists the newest first, so the first match is the current holder
 REM The cloud (.github\workflows\cloud_fallback.yml) reads them the same way.
 git pull --no-rebase --no-edit origin main >> "%LOG%" 2>&1
 if errorlevel 1 (
-    echo [!] git pull failed: commits from GitHub, including cloud fallback memory, are not merged. >> "%LOG%"
-    git merge --abort >> "%LOG%" 2>&1
-    git fetch origin main >> "%LOG%" 2>&1
+    echo [!] GitHub synchronization failed; skipping local production. >> "%LOG%"
+    exit /b 1
 )
 set "LAST_EVENT="
 for /f "delims=" %%e in ('git log origin/main -200 --format^=%%s ^| findstr /C:"episode claim %EPISODE_DATE% by" /C:"episode release %EPISODE_DATE% by"') do if not defined LAST_EVENT set "LAST_EVENT=%%e"
@@ -67,13 +66,32 @@ if exist "src\aibrief\data\aired\%EPISODE_DATE%.json" (
     exit /b 0
 )
 
-REM Claim it, unless this PC already holds the latest claim (a rerun the same evening).
+REM Submit the 19:00 run to GitHub when the PC is awake. This also covers delayed cron.
+REM The workflow rechecks the claim on main and shares concurrency with cron.
 echo.%LAST_EVENT% | findstr /C:"episode claim %EPISODE_DATE% by PC" >nul
-if not errorlevel 1 goto claimed
+if not errorlevel 1 (
+    echo [i] A PC claim already exists; skipping to prevent a second upload. >> "%LOG%"
+    exit /b 0
+)
+echo.%LAST_EVENT% | findstr /C:"episode release %EPISODE_DATE% by cloud" >nul
+if not errorlevel 1 goto reclaim
+for /f %%i in ('powershell -NoProfile -Command "if ((Get-Date).TimeOfDay.TotalMinutes -lt 1230 -and (Get-Date).Hour -ge 5) { 1 } else { 0 }"') do set CLOUD_WINDOW=%%i
+if "%CLOUD_WINDOW%"=="1" (
+    gh workflow run cloud_fallback.yml --ref main -f date=%EPISODE_DATE% -f dry_run=false >> "%LOG%" 2>&1
+    exit /b
+)
+:reclaim
 git commit --allow-empty --only -m "Auto: episode claim %EPISODE_DATE% by PC [skip ci]" >> "%LOG%" 2>&1
-git push origin main >> "%LOG%" 2>&1
-if errorlevel 1 echo [!] Could not push the episode claim: the cloud fallback may also produce %EPISODE_DATE%. >> "%LOG%"
-:claimed
+if errorlevel 1 exit /b 1
+set "PC_CLAIM="
+for /f %%i in ('git rev-parse HEAD') do set PC_CLAIM=%%i
+if not defined PC_CLAIM exit /b 1
+git push origin %PC_CLAIM%:main >> "%LOG%" 2>&1
+if errorlevel 1 (
+    echo [!] Claim was not confirmed on GitHub; stopping this run. >> "%LOG%"
+    git reset --soft %PC_CLAIM%~1 >> "%LOG%" 2>&1
+    exit /b 1
+)
 
 REM 0. An editor's brief saved as prompts\%EPISODE_DATE%.md instead of prompts\editor\
 REM    would be overwritten by the collector: move it into prompts\editor\ first.

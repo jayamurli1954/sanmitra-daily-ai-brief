@@ -57,50 +57,9 @@ jobs:
       - name: Run Fact-Check and Gate Tests
         run: python -m unittest discover -s tests -v
 
-      - name: Configure Cloud Authentication Secrets
-        env:
-          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
-          GDRIVE_TOKEN_JSON: ${{ secrets.GDRIVE_TOKEN_JSON }}
-          CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
+      - name: Run Autonomous Multi-Agent Broadcast Preview
         run: |
-          if [ -n "$TOKEN_JSON" ]; then
-            echo "$TOKEN_JSON" > token.json
-            echo "[+] Restored token.json from GitHub Secrets"
-          fi
-          if [ -n "$GDRIVE_TOKEN_JSON" ]; then
-            echo "$GDRIVE_TOKEN_JSON" > gdrive_token.json
-            echo "[+] Restored gdrive_token.json from GitHub Secrets"
-          fi
-          if [ -n "$CLIENT_SECRET_JSON" ]; then
-            echo "$CLIENT_SECRET_JSON" > client_secret.json
-            echo "[+] Restored client_secret.json from GitHub Secrets"
-          fi
-
-      - name: Run Autonomous Multi-Agent Broadcast Production & YouTube Upload
-        env:
-          PRIVACY_SETTING: ${{ github.event.inputs.privacy || 'private' }}
-          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
-        run: |
-          python run_autonomous_brief.py --privacy "$PRIVACY_SETTING"
-
-      # The run updates the 14-day visual memory, the story ledger and (if the
-      # crew drafted it) today's prompt. Without this commit the next run forgets
-      # them and the no-repeat rules cannot work.
-      - name: Commit Episode Memory Back to the Repository
-        if: always()
-        run: |
-          git config user.name "SanMitra Intelligence Bot"
-          git config user.email "bot@sanmitratech.com"
-          git add prompts/ src/aibrief/data/aired/ src/aibrief/data/visual_memory.json src/aibrief/data/story_memory_ledger.json || true
-          if git diff --staged --quiet; then
-            echo "[*] No memory changes to commit."
-          else
-            git commit -m "Auto: episode memory for $(TZ=Asia/Kolkata date +%Y-%m-%d) [skip ci]"
-            # The run also rewrites tracked files (active_episode.json, captions.json...)
-            # that are not committed; set them aside so the rebase can run.
-            git stash --quiet || true
-            git pull --rebase origin main && git push origin main
-          fi
+          python run_autonomous_brief.py --no-upload
 
       # The repository is public, so artifacts are downloadable by anyone signed
       # in to GitHub. The MP4 is deliberately NOT uploaded: the video stays

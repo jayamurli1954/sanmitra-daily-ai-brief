@@ -337,11 +337,9 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
             except Exception:
                 pass
 
-    from src.aibrief.entity_visual_resolver import (resolve_hero_candidates, to_wiki_thumb, CURATED_ENTITY_MAP,
+    from src.aibrief.entity_visual_resolver import (resolve_hero_candidates, to_wiki_thumb,
                                                     is_fallback_image)
     from src.aibrief.wikidata_visuals import LOGO_MARK
-
-    curated_urls = {val[0] for val in CURATED_ENTITY_MAP.values()}
 
     # 1. Resolve authentic, story-specific hero candidates (best first) from the active episode.
     #    Each item is (filename, [(url, badge), ...]); the first candidate that is not a
@@ -395,7 +393,7 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
     recent_urls = set()
     for day_entry in mgr.data.get("history", []):
         entry_date = day_entry.get("date", "")
-        if entry_date == date_str or entry_date < cutoff:
+        if not cutoff <= entry_date < date_str:
             continue
         for asset in day_entry.get("assets", []):
             if asset.get("url"):
@@ -408,15 +406,10 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
         success = False
         fresh = [c for c in candidates if not is_fallback_image(c[0]) and _clean(c[0]) not in recent_urls
                  and _clean(c[0]) not in used_in_episode]
-        repeat = [c for c in candidates if not is_fallback_image(c[0]) and c not in fresh
-                  and _clean(c[0]) not in used_in_episode]
-        same_episode = [c for c in candidates if not is_fallback_image(c[0]) and c not in fresh and c not in repeat]
         fallbacks = [c for c in candidates if is_fallback_image(c[0])]
-        for url, badge in fresh + repeat + same_episode + fallbacks:
+        for url, badge in fresh + fallbacks:
             clean_cand_url = _clean(url)
             category = mgr.classify_visual_category(badge, url)
-            if clean_cand_url in recent_urls and not is_fallback_image(url):
-                print(f"[i] {filename}: nothing fresh, reusing a relevant image from the last 14 days")
 
             # Local approved fallback: copy directly.
             if not url.startswith("http://") and not url.startswith("https://"):
@@ -458,8 +451,7 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
                     im = crop_and_grade(raw.convert("RGB"))
                 # Banned-asset list and pHash memory; every candidate is the story's own entity.
                 approved, cand_hash, rejection_reason = mgr.check_visual_candidate(
-                    im, url, category, category_counts, current_date_str=date_str,
-                    is_curated_entity=True
+                    im, url, category, category_counts, current_date_str=date_str
                 )
                 if not approved:
                     print(f"    [!] {filename}: rejected by visual gate: {rejection_reason}")
@@ -505,6 +497,9 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
         print(f"\n[+] Visual memory updated with {len(used_this_run)} assets: {MEMORY_FILE}")
         print(f"[+] Category diversity distribution: {category_counts}")
         print(f"[+] All fresh visuals downloaded to: {dest_dir}\n")
+
+    if not headlines or len(used_this_run) != len(headlines):
+        raise RuntimeError("A valid hero image is required for every story.")
 
     if headlines:
         with open(os.path.join(dest_dir, STORY_MANIFEST), "w", encoding="utf-8") as f:

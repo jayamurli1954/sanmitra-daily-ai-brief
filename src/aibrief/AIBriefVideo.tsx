@@ -138,7 +138,11 @@ export const AIBriefVideo: React.FC = () => {
                   {scene.audioFile && (
                     <Audio src={staticFile(scene.audioFile)} volume={1.0} />
                   )}
-                  <HeadlinesRecapScene stories={episode.stories} />
+                  <HeadlinesRecapScene stories={
+                      episode.recap?.headline === "ONE DEVELOPMENT TO WATCH"
+                        ? episode.stories.filter((story) => episode.recap?.items?.includes(story.headline))
+                        : episode.stories
+                    } />
                   <BroadcastHeader
                     date={episode.formattedDate}
                     region="GLOBAL"

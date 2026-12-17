@@ -73,7 +73,7 @@ interface StoryCardProps {
 }
 
 export const getStoryEntityLogo = (story: Story): { name: string; logo: string } | null => {
-  const text = `${story.headline} ${story.script || ""} ${story.source || ""}`.toLowerCase();
+  const text = story.headline.toLowerCase();
   if (text.includes("openai") || text.includes("chatgpt")) {
     return { name: "OPENAI", logo: "aibrief/assets/logos/openai.svg" };
   }

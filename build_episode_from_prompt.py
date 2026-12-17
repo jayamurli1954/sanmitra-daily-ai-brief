@@ -602,28 +602,34 @@ def parse_markdown_prompt(md_text: str) -> dict:
                 "durationSeconds": 2
             })
 
-    # Recap checklist
-    recap_items = [f"✓ {s['headline'][:48]}" for s in stories[:7]]
-    # Sunday's brief is the week's round-up (weekly_roundup.py writes it).
     weekly = bool(re.search(r"(?im)^##\s*Weekly Round-up", md_text))
-    recap_script = ("To recap this week's top stories. " if weekly else "To recap today's top stories. ")         + " ".join(s['headline'].rstrip(".") + "." for s in stories[:6])
-
-    # Filter out research desk stories from the opening headlines
     news_stories = [s for s in stories if not is_research_desk(s.get("research_desk") or s.get("researchDesk"))]
-    headline_lines = [s['headline'].rstrip(".") + "." for s in news_stories]
+    # Use complete headlines so no name, qualification or number is cut mid-sentence.
+    opening = []
+    word_budget = 28
+    for story in news_stories:
+        headline = story["headline"].rstrip(".")
+        words = len(headline.split())
+        if words <= word_budget:
+            opening.append(story)
+            word_budget -= words
+        if len(opening) == 2:
+            break
+    if weekly and opening:
+        intro_script = ("This week in AI, the stories you may have missed: "
+                        + opening[0]["headline"].rstrip(".") + ". And now, the news in brief.")
+    elif opening:
+        headlines = " ".join(story["headline"].rstrip(".") + "." for story in opening)
+        intro_script = f"From the SanMitra Newsroom, {headlines} And now, the news in brief."
+    else:
+        intro_script = "From the SanMitra Newsroom, this is your AI Brief. And now, the news in brief."
 
-    lead_head = stories[0]['headline'] if stories else "Frontier Artificial Intelligence"
-    intro_script = (
-        f"This week in AI, the stories you may have missed: {lead_head}. "
-        f"From the SanMitra Newsroom, this is the Weekly AI Round-up for the week ending {formatted_date}: "
-        "important developments that did not make our daily briefs."
-    ) if weekly else (
-        f"From the SanMitra Newsroom, this is the Daily AI Brief for {formatted_date}. "
-        "First, today's top headlines: "
-        + " ".join(headline_lines)
-        + " And now, the news in brief."
-    )
-
+    # Spotlight one development that was not read in the opening.
+    recap_story = next((story for story in news_stories if story not in opening
+                        and len(story["headline"].split()) <= 15), None)
+    recap_script = ("One development to watch. " + recap_story["headline"].rstrip(".") + "."
+                    if recap_story else "Those are the developments we're following. We'll bring you the next updates.")
+    recap_items = [recap_story["headline"]] if recap_story else []
     # Outro script
     outro_script = (
         ("Those were the week's important developments beyond the daily headlines. " if weekly else
@@ -649,17 +655,17 @@ def parse_markdown_prompt(md_text: str) -> dict:
         "formattedDate": formatted_date,
         "title": yt_title,
         "intro": {
-            "durationSeconds": max(int(len(intro_script.split()) * 0.42), 20),
+            "durationSeconds": 25,
             "headline": "GLOBAL AI INTELLIGENCE WIRE",
             "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
             "script": clean_text_for_broadcast(intro_script),
-            "headlines": [s['headline'] for s in news_stories]
+            "headlines": [s["headline"] for s in opening]
         },
         "transitions": transitions,
         "stories": stories,
         "recap": {
             "durationSeconds": 12,
-            "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+            "headline": "ONE DEVELOPMENT TO WATCH",
             "script": clean_text_for_broadcast(recap_script),
             "items": recap_items
         },
