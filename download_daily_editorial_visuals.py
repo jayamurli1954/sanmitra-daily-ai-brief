@@ -447,9 +447,9 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
                         print(f"    [!] {filename}: image too small ({raw.size}) from {fetch_url[:90]}")
                         continue
                     im = crop_and_grade(raw.convert("RGB"))
-                # Banned-asset list and pHash memory; every candidate is the story's own entity.
+                # Hash the artwork before adding the common logo-card background.
                 approved, cand_hash, rejection_reason = mgr.check_visual_candidate(
-                    im, url, category, category_counts, current_date_str=date_str
+                    raw if is_logo else im, url, category, category_counts, current_date_str=date_str
                 )
                 if not approved:
                     print(f"    [!] {filename}: rejected by visual gate: {rejection_reason}")
