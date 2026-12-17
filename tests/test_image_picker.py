@@ -127,7 +127,7 @@ class ResolverTest(unittest.TestCase):
     def test_primary_subject_art_ignores_secondary_names_and_title_words(self):
         cases = (
             ("TSMC confirms a new factory in Texas", "Nvidia is a customer. Nvidia buys chips.", "TSMC • OFFICIAL WORDMARK"),
-            ("Physical Intelligence launches a new model", "The startup works on physical AI.", "PHYSICAL INTELLIGENCE • ROBOT RESEARCH"),
+            ("Physical Intelligence launches a new model", "The startup works on physical AI.", "PHYSICAL INTELLIGENCE • OFFICIAL LOGO"),
             ("miHoYo co-founder’s AI game Whispers from the Star to shut down", "", "WHISPERS FROM THE STAR • ANUTTACON"),
         )
         for title, body, badge in cases:

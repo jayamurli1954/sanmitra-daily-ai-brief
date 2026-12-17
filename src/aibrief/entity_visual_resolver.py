@@ -55,8 +55,8 @@ VERIFIED_SUBJECT_ART = {
         "TSMC • OFFICIAL WORDMARK",
     ),
     "physical intelligence": (
-        "https://www.pi.website/images/robots/robot-1.png#logo",
-        "PHYSICAL INTELLIGENCE • ROBOT RESEARCH",
+        "https://avatars.githubusercontent.com/u/162759805?s=512&v=4#logo",
+        "PHYSICAL INTELLIGENCE • OFFICIAL LOGO",
     ),
 }
 
