@@ -2,7 +2,7 @@
   "history": [
     {
       "date": "2026-12-17",
-      "count": 18,
+      "count": 11,
       "assets": [
         {
           "date": "2026-12-17",
@@ -15,6 +15,30 @@
         {
           "date": "2026-12-17",
           "filename": "s2_cut1.jpg",
+          "url": "https://www.google.com/s2/favicons?domain=ai.google&sz=256#logo",
+          "badge": "GOOGLE • OFFICIAL LOGO",
+          "phash": "c6c63939666c3993",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-17",
+          "filename": "s3_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Cognition_AI.svg/1280px-Cognition_AI.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "COGNITION AI • OFFICIAL LOGO",
+          "phash": "96926d6d743c38c3",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-17",
+          "filename": "s4_cut1.jpg",
+          "url": "https://www.google.com/s2/favicons?domain=horizon.cc&sz=256#logo",
+          "badge": "HORIZON ROBOTICS • OFFICIAL LOGO",
+          "phash": "c6c6397dcc3131c6",
+          "category": "robotics"
+        },
+        {
+          "date": "2026-12-17",
+          "filename": "s5_cut1.jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Nvidia_HQ.jpg/1280px-Nvidia_HQ.jpg",
           "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
           "phash": "99a07657071f351e",
@@ -22,15 +46,7 @@
         },
         {
           "date": "2026-12-17",
-          "filename": "s3_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/TSMC_wordmark.svg/1280px-TSMC_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "TSMC • OFFICIAL LOGO",
-          "phash": "92926d6d653438db",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s4_cut1.jpg",
+          "filename": "s6_cut1.jpg",
           "url": "https://www.sentics.de/og-image.webp",
           "badge": "PHYSICAL AI • OFFICIAL IMAGE",
           "phash": "96b16d6c31ce9331",
@@ -38,27 +54,11 @@
         },
         {
           "date": "2026-12-17",
-          "filename": "s5_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Character.ai_2023_vector_logo.svg/1280px-Character.ai_2023_vector_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "CHARACTER.AI • OFFICIAL LOGO",
-          "phash": "92d26c6d6179389e",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s6_cut1.jpg",
-          "url": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "filename": "s7_cut1.jpg",
+          "url": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
           "badge": "WORLD • AI INTELLIGENCE WIRE",
           "phash": "local_fallback",
           "category": "researcher"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s7_cut1.jpg",
-          "url": "https://www.google.com/s2/favicons?domain=horizon.cc&sz=256#logo",
-          "badge": "HORIZON ROBOTICS • OFFICIAL LOGO",
-          "phash": "c6c6397dcc3131c6",
-          "category": "robotics"
         },
         {
           "date": "2026-12-17",
@@ -71,70 +71,6 @@
         {
           "date": "2026-12-17",
           "filename": "s9_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/1920px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "badge": "MICROSOFT",
-          "phash": "c78c2b5bc3f48c26",
-          "category": "boardroom"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s10_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/1280px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
-          "badge": "ANTHROPIC • CONTEXTUAL REPORTING",
-          "phash": "b6b34b547c4dc24a",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s11_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Economic_Times_logo.svg/1280px-The_Economic_Times_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
-          "phash": "92966d6d653838d6",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s12_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/81/Mercor_logo.png/1280px-Mercor_logo.png",
-          "badge": "MERCOR • CONTEXTUAL REPORTING",
-          "phash": "bba76cb364926c82",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s13_cut1.jpg",
-          "url": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
-          "badge": "INDIA • AI INTELLIGENCE WIRE",
-          "phash": "local_fallback",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s14_cut1.jpg",
-          "url": "https://www.google.com/s2/favicons?domain=ai.google&sz=256#logo",
-          "badge": "GOOGLE • OFFICIAL LOGO",
-          "phash": "c6c63939666c3993",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s15_cut1.jpg",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg",
-          "badge": "MOUNTAIN VIEW • GOOGLEPLEX HEADQUARTERS",
-          "phash": "e0c0cf0fd83d983b",
-          "category": "boardroom"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s16_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Cognition_AI.svg/1280px-Cognition_AI.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "COGNITION AI • OFFICIAL LOGO",
-          "phash": "96926d6d743c38c3",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-17",
-          "filename": "s17_cut1.jpg",
           "url": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
           "badge": "CHINA • AI INTELLIGENCE WIRE",
           "phash": "local_fallback",
@@ -142,11 +78,19 @@
         },
         {
           "date": "2026-12-17",
-          "filename": "s18_cut1.jpg",
+          "filename": "s10_cut1.jpg",
           "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/1280px-The_Sun_in_white_light.jpg",
           "badge": "STAR • CONTEXTUAL REPORTING",
           "phash": "c12f1f6c3e383e28",
           "category": "researcher"
+        },
+        {
+          "date": "2026-12-17",
+          "filename": "s11_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ArXiv_web.svg/1280px-ArXiv_web.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "phash": "96d66d6931386cc6",
+          "category": "government"
         }
       ]
     },
