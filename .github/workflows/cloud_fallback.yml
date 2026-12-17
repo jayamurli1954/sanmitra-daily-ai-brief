@@ -18,6 +18,10 @@ on:
         description: 'Build and render but do not upload, claim or commit (for testing)'
         type: boolean
         default: true
+      story_frames_only:
+        description: 'Dry run only. Render a sample frame from each segment instead of a full master'
+        type: boolean
+        default: false
 
 concurrency:
   group: ${{ inputs.dry_run && format('broadcast-preview-{0}', github.run_id) || 'cloud-broadcast' }}
@@ -33,6 +37,7 @@ jobs:
     env:
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
       REQUESTED_DATE: ${{ inputs.date }}
+      STORY_FRAMES_ONLY: ${{ inputs.story_frames_only }}
 
     steps:
       - name: Checkout Codebase
@@ -168,6 +173,20 @@ jobs:
             if [ -f "src/aibrief/data/aired/$TODAY.json" ]; then
               replay=(--replay-prompt)
             fi
+            if [ "$STORY_FRAMES_ONLY" = "true" ]; then
+              python run_autonomous_brief.py --date "$TODAY" --no-upload --no-video --force-visuals "${replay[@]}"
+              frames=()
+              while read -r stamp _; do
+                IFS=: read -r minutes seconds <<< "$stamp"
+                frames+=("$(((10#$minutes * 60 + 10#$seconds + 2) * 30))")
+              done < <(grep -E '^[0-9]{2}:[0-9]{2} (Intro:|Story [0-9]+:|Headlines Recap:)' out/aibrief/youtube_metadata.txt)
+              expected=$(python -c 'import json; print(len(json.load(open("src/aibrief/data/active_episode.json"))["stories"]) + 2)')
+              [ "${#frames[@]}" -eq "$expected" ]
+              frame_list=$(IFS=,; echo "${frames[*]}")
+              npx remotion render AIBriefMaster16x9 out/aibrief/story-frames \
+                --frames="$frame_list" --sequence --image-format=png --scale=0.5 --gl=swangle --concurrency=2
+              exit 0
+            fi
             python run_autonomous_brief.py --date "$TODAY" --no-upload --force-visuals "${replay[@]}"
             MOVIE="out/aibrief/AI_Brief_$TODAY.mp4"
             ffprobe -v error -show_entries format=duration:stream=codec_type,width,height \
@@ -241,6 +260,7 @@ jobs:
           name: cloud-fallback-${{ steps.claim.outputs.today }}
           path: |
             out/aibrief/*.png
+            out/aibrief/story-frames/*.png
             out/aibrief/*.srt
             out/aibrief/*.txt
             out/aibrief/*.md
