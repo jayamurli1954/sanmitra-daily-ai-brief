@@ -1,103 +1,104 @@
 {
-  "s1_cloudflare_signs_ai_deal_worth_8": [
-    {
-      "type": "reported",
-      "text": "Cloudflare said on December 14 it has signed a seven-year agreement valued at more than 8.6 billion dollars with an unnamed American AI company, according to Analytics India Magazine.",
-      "highlight": "December 14 it has signed a seven-year agreement valued at more than 8.6 billion dollars with an unnamed American AI company, according to Analytics India Magazine",
-      "source": "Analytics India Magazine",
-      "start": 2.08,
-      "end": 7.58
-    },
+  "s1_fingpt_v3_flash_preview_released": [
     {
       "type": "stat",
-      "shown": "$7.9 BILLION",
-      "label": "contract for CPU computing infrastructure",
-      "start": 20.68,
-      "end": 26.18
-    }
-  ],
-  "s2_macquarie_technology_signs_anthr": [
+      "shown": "125 BILLION",
+      "label": "parameters built for quantitative research",
+      "start": 9.94,
+      "end": 15.44
+    },
     {
       "type": "reported",
-      "text": "Macquarie Technology said on Tuesday it has agreed a 15-year lease of a Sydney data centre to AI company Anthropic.",
-      "highlight": "Tuesday it has agreed a 15-year lease of a Sydney data centre to AI company Anthropic",
-      "source": "The Economic Times",
-      "start": 2.26,
-      "end": 7.76
+      "text": "The model was released on December 15, and the company intends to open-source it in stages.",
+      "highlight": null,
+      "source": "Pandaily",
+      "start": 17.96,
+      "end": 23.46
+    }
+  ],
+  "s2_goodfire_one_of_openai_s_safety": [],
+  "s3_a_new_kind_of_cyberattack_is_tar": [],
+  "s4_bytedance_unveils_doubao_world_m": [
+    {
+      "type": "dateline",
+      "place": "SHANGHAI",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
     },
+    {
+      "type": "reported",
+      "text": "Sina Tech described it as the first world model within the Doubao family.",
+      "highlight": "it as the first world model within the Doubao family",
+      "source": "Pandaily",
+      "start": 26.48,
+      "end": 31.98
+    }
+  ],
+  "s5_mettle_capital_launches_335_mill": [
     {
       "type": "stat",
-      "shown": "$709.5 MILLION",
-      "label": "to construct, The Economic Times reports",
-      "start": 14.16,
-      "end": 19.66
+      "shown": "₹300 CRORE",
+      "label": "by",
+      "start": 10.84,
+      "end": 13.47
     }
   ],
-  "s3_apple_delays_ai_listening_featur": [],
-  "s4_noetix_robotics_launches_full_bo": [],
-  "s5_memory_chip_prices_set_to_slide": [],
-  "s6_dangerous_ai_incident_could_be_w": [
+  "s6_deepfake_among_100_new_ai_terms": [
     {
-      "type": "name",
-      "name": "ANDY BURNHAM",
-      "role": "Prime Minister",
-      "start": 2.38,
-      "end": 6.38
-    },
-    {
-      "type": "reported",
-      "text": "Speaking to reporters in Miami after meeting industry executives on the margins of the G20 summit, he said he had brought the matter up with world leaders.",
-      "highlight": "he had brought the matter up with world leaders",
-      "source": "BBC",
-      "start": 8.4,
-      "end": 13.9
+      "type": "stat",
+      "shown": "100",
+      "label": "newly created signs for terms in artificial…",
+      "start": 4.66,
+      "end": 8.98
     }
   ],
-  "s7_openai_unveils_skydive_to_contro": [],
-  "s8_perplexity_ai_hits_35_billion_do": [],
-  "s9_nvidia_offers_amazon_up_to_a_yea": [
+  "s7_inspur_linked_firms_shipped_4_bi": [
     {
       "type": "reported",
-      "text": "Nvidia earlier this year agreed a contract allowing Amazon 364 days to pay for shipments of its most advanced graphics processors, according to a Financial Times report cited by The Economic Times.",
-      "highlight": "by The Economic Times",
+      "text": "Firms connected to Chinese server maker Inspur Group sent ByteDance at least 4 billion dollars in computing technology after Washington blacklisted Inspur and tightened advanced chip export rules, shipment data cited by The Economic Times show.",
+      "highlight": "by The Economic Times show",
       "source": "The Economic Times",
       "start": 2.0,
       "end": 7.5
     }
   ],
-  "s10_simplexity_robotics_launches_ix": [
+  "s8_meituan_launches_tabbit_2_0_ai_b": [
     {
       "type": "reported",
-      "text": "Simplexity Robotics released iX on December 15, a general-purpose robot platform that pairs wheels with arms, Pandaily reports, citing DoNews.",
-      "highlight": "iX on December 15, a general-purpose robot platform that pairs wheels with arms, Pandaily reports, citing DoNews",
+      "text": "Leiphone reported that the update moves the AI's working environment beyond the cloud and onto users' own machines.",
+      "highlight": "the update moves the AI's working environment beyond the cloud and onto users' own machines",
       "source": "Pandaily",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "reported",
-      "text": "The company said iX brings together an onboard computing unit, a whole-body coordination design with 24 active degrees of freedom, and what it described as an industry-first modular arm with force control, backed by its SimpleClaw developer platform.",
-      "highlight": "iX brings together an onboard computing unit, a whole-body coordination design with 24 active degrees of freedom",
-      "source": "Pandaily",
-      "start": 21.5,
-      "end": 27.0
+      "start": 15.7,
+      "end": 21.2
     }
   ],
-  "s11_openphysics_bench_measuring_auto": [
+  "s9_action_intelligence_launches_due": [
     {
       "type": "reported",
-      "text": "Each task sets a starting point drawn from published or verified results, and an automated checker measures any improvement beyond it.",
-      "highlight": "or verified results",
-      "source": "arXiv Pre-print",
-      "start": 28.42,
-      "end": 33.92
+      "text": "The company released it on December 15 and tested it on hotel tasks in Suzhou.",
+      "highlight": "it on December 15 and tested it on hotel tasks in Suzhou",
+      "source": "Pandaily",
+      "start": 9.74,
+      "end": 15.24
     },
     {
-      "type": "stat",
-      "shown": "1,200",
-      "label": "independent research attempts",
-      "start": 44.28,
-      "end": 49.78
+      "type": "reported",
+      "text": "Action Intelligence said it has confirmed that a single operator can oversee six robots of various types simultaneously.",
+      "highlight": "a single operator can oversee six robots of various types simultaneously",
+      "source": "Pandaily",
+      "start": 44.44,
+      "end": 49.94
     }
-  ]
+  ],
+  "s10_national_supercomputing_internet": [
+    {
+      "type": "dateline",
+      "place": "BEIJING",
+      "date": null,
+      "start": 0.4,
+      "end": 4.5
+    }
+  ],
+  "s11_360_jepa_latent_prediction_is_al": []
 }

@@ -1,164 +1,194 @@
 {
-  "date": "2026-12-15",
-  "dateLabel": "15 DECEMBER 2026",
+  "date": "2026-12-16",
+  "dateLabel": "16 DECEMBER 2026",
   "kicker": "BREAKING",
-  "headline": "Cloudflare Signs AI Deal Worth 8.6 billion dollars to Supply Dedicated CPU Infrastructure",
+  "headline": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
   "subhead": "",
-  "source": "Source: Analytics India Magazine",
-  "audioFile": "audio/aibrief/short_2026-12-15_lead.mp3",
-  "voiceFrames": 1373,
+  "source": "Source: Pandaily",
+  "audioFile": "audio/aibrief/short_2026-12-16_lead.mp3",
+  "voiceFrames": 1666,
   "endCardFrames": 75,
   "images": [
     {
-      "src": "aibrief/assets/editorial/2026-12-15/s1_cut1.jpg",
-      "label": "CLOUDFLARE • OFFICIAL LOGO"
+      "src": "aibrief/assets/editorial/2026-12-16/s1_cut1.jpg",
+      "label": "ADOBE FLASH • OFFICIAL LOGO"
     }
   ],
   "cues": [
     {
-      "text": "Cloudflare said on",
+      "text": "A Beijing-based financial",
       "start": 0,
-      "end": 35
+      "end": 40
     },
     {
-      "text": "December 14 it has signed",
-      "start": 35,
-      "end": 81
+      "text": "AI company has unveiled",
+      "start": 40,
+      "end": 90
     },
     {
-      "text": "a seven-year agreement",
-      "start": 81,
-      "end": 110
+      "text": "FinGPT v3 Flash Preview,",
+      "start": 90,
+      "end": 157
     },
     {
-      "text": "valued at more than 8.6",
-      "start": 110,
-      "end": 170
+      "text": "a financial foundation",
+      "start": 173,
+      "end": 202
     },
     {
-      "text": "billion dollars with an",
-      "start": 170,
-      "end": 203
+      "text": "model with roughly 125",
+      "start": 202,
+      "end": 247
     },
     {
-      "text": "unnamed American AI",
-      "start": 203,
-      "end": 240
+      "text": "billion parameters built",
+      "start": 247,
+      "end": 312
     },
     {
-      "text": "company, according to",
-      "start": 240,
-      "end": 290
+      "text": "for quantitative research,",
+      "start": 312,
+      "end": 352
     },
     {
-      "text": "Analytics India Magazine.",
-      "start": 290,
-      "end": 326
+      "text": "according to Pandaily,",
+      "start": 365,
+      "end": 395
     },
     {
-      "text": "It is Cloudflare's first",
-      "start": 366,
-      "end": 404
+      "text": "citing 36Kr.",
+      "start": 410,
+      "end": 455
     },
     {
-      "text": "deal reserving hardware",
-      "start": 404,
-      "end": 436
+      "text": "The model was released on",
+      "start": 478,
+      "end": 521
     },
     {
-      "text": "capacity for a single",
-      "start": 436,
-      "end": 477
+      "text": "December 15, and the",
+      "start": 521,
+      "end": 566
     },
     {
-      "text": "customer.",
-      "start": 477,
-      "end": 488
+      "text": "company intends to",
+      "start": 566,
+      "end": 598
     },
     {
-      "text": "The package includes a 7.9",
-      "start": 517,
-      "end": 588
+      "text": "open-source it in stages.",
+      "start": 598,
+      "end": 634
     },
     {
-      "text": "billion dollar contract",
-      "start": 588,
-      "end": 620
+      "text": "The update is designed to",
+      "start": 671,
+      "end": 711
     },
     {
-      "text": "for CPU computing",
-      "start": 620,
-      "end": 664
+      "text": "strengthen the model's",
+      "start": 711,
+      "end": 740
     },
     {
-      "text": "infrastructure, plus a",
-      "start": 664,
-      "end": 715
+      "text": "capacity to carry out",
+      "start": 740,
+      "end": 778
     },
     {
-      "text": "broader commitment of over",
-      "start": 715,
-      "end": 751
+      "text": "research, check",
+      "start": 778,
+      "end": 810
     },
     {
-      "text": "750 million dollars for",
-      "start": 751,
-      "end": 814
+      "text": "experiments and reach",
+      "start": 810,
+      "end": 848
     },
     {
-      "text": "cloud services under a",
-      "start": 814,
-      "end": 854
+      "text": "decisions independently in",
+      "start": 848,
+      "end": 899
     },
     {
-      "text": "pool-of-funds arrangement.",
-      "start": 854,
-      "end": 885
+      "text": "complicated financial",
+      "start": 899,
+      "end": 936
     },
     {
-      "text": "On average, that works out",
-      "start": 926,
-      "end": 969
+      "text": "environments.",
+      "start": 936,
+      "end": 954
     },
     {
-      "text": "to more than 1.2 billion",
-      "start": 969,
-      "end": 1014
+      "text": "Rather than training on",
+      "start": 954,
+      "end": 1027
     },
     {
-      "text": "dollars a year.",
-      "start": 1014,
-      "end": 1041
+      "text": "isolated pieces, FinGPT v3",
+      "start": 1027,
+      "end": 1100
     },
     {
-      "text": "Cloudflare will supply",
-      "start": 1069,
-      "end": 1104
+      "text": "learns from entire",
+      "start": 1100,
+      "end": 1126
     },
     {
-      "text": "CPUs to meet the heavy",
-      "start": 1104,
-      "end": 1152
+      "text": "quantitative research",
+      "start": 1126,
+      "end": 1157
     },
     {
-      "text": "computing demands of",
-      "start": 1152,
-      "end": 1184
+      "text": "tasks.",
+      "start": 1157,
+      "end": 1179
     },
     {
-      "text": "AI-driven workflows.",
-      "start": 1184,
-      "end": 1217
+      "text": "Those span forming",
+      "start": 1211,
+      "end": 1240
     },
     {
-      "text": "Watch the full episode on",
+      "text": "hypotheses, handling and",
       "start": 1240,
       "end": 1294
     },
     {
-      "text": "SanMitra AI News Wire.",
+      "text": "modeling data, discovering",
       "start": 1294,
-      "end": 1341
+      "end": 1335
+    },
+    {
+      "text": "factors, backtesting",
+      "start": 1335,
+      "end": 1381
+    },
+    {
+      "text": "strategies, building",
+      "start": 1381,
+      "end": 1422
+    },
+    {
+      "text": "portfolios, managing risk",
+      "start": 1422,
+      "end": 1476
+    },
+    {
+      "text": "and attributing results.",
+      "start": 1476,
+      "end": 1508
+    },
+    {
+      "text": "Watch the full episode on",
+      "start": 1544,
+      "end": 1588
+    },
+    {
+      "text": "SanMitra AI News Wire.",
+      "start": 1588,
+      "end": 1634
     }
   ],
   "ctaTitle": "Full episode on YouTube",

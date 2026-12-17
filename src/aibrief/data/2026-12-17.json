@@ -1,0 +1,405 @@
+{
+  "weekly": false,
+  "date": "2026-12-17",
+  "formattedDate": "17 December 2026",
+  "title": "X Square Robot Releases XRZero-G1 | Google to pay record 1 billion | Cognition acquires Zellic, its | AI News 17 December 2026",
+  "intro": {
+    "durationSeconds": 60,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 17 December 2026. First, today's top headlines: X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data. Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools. Cognition acquires Zellic, its second cyber acquisition in as many months. Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation. TSMC confirms new 22.6 billion dollars factory in Texas. Physical Intelligence launches new model after raising 1.5 billion dollars in new round. A company has been hacked and my data has been stolen. Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image. China introduces digital IDs for robots starting in February. miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months. And now, the news in brief.",
+    "headlines": [
+      "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data",
+      "Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools",
+      "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+      "TSMC confirms new 22.6 billion dollars factory in Texas",
+      "Physical Intelligence launches new model after raising 1.5 billion dollars in new round",
+      "A company has been hacked and my data has been stolen",
+      "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
+      "China introduces digital IDs for robots starting in February",
+      "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_x_square_robot_releases_xrzero_g",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 99,
+      "durationSeconds": 53,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/pxxDvM",
+      "researchDesk": "",
+      "script": "Our lead story today. X Square Robot's XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms. X Square Robot on December 17 introduced XRZero-G1, a whole-body mobile manipulation system that aims to finish task post-training without real-robot demonstrations, relying instead on data collected by people wearing a portable capture kit, Phoenix Tech reported. The company said the same post-trained policy can be deployed zero-shot onto three different robot morphologies. Code and evaluation tools are public on GitHub. The capture kit pairs a wireless visual-inertial odometry headset with two handheld tracked grippers and needs no external base stations, so operators can walk, squat and push carts in apartments or stores while recording a full-body trajectory.",
+      "whyThisMatters": "X Square Robot's XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human ",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s1_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_google_to_pay_record_1_billion_d",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools",
+      "subheadline": "Source: BBC",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/rxWjKl",
+      "researchDesk": "",
+      "script": "Turning to the United States. Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "whyThisMatters": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Google to pay record 1 billion dollars over 'pushing' AI tools on children and s",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s2_cut1.jpg",
+          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_cognition_acquires_zellic_its_se",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/vLZvEa",
+      "researchDesk": "",
+      "script": "In other news. The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "whyThisMatters": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s3_cut1.jpg",
+          "badge": "TSMC • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_horizon_robotics_lab_releases_ho",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/Y041KY",
+      "researchDesk": "",
+      "script": "In China. Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement. Horizon Robotics Lab on December 16 released HoloAgent-1, an embodied agent framework that puts navigation, manipulation, single-robot execution and heterogeneous multi-robot collaboration under one Robot Unified Agent setup, IT Home reported. The lab said the stack supports both simulation checks and deployment on physical robots. According to IT Home, HoloAgent-1 keeps a large model's decision loop in the loop for task planning, tool scheduling, execution checks and task control, and can revise plans from live observations and execution feedback. It also supports offline recursive self-improvement: the system reviews execution logs, finds failure causes, updates the harness and re-evaluates, aiming to raise success rates without always retraining the base model.",
+      "whyThisMatters": "Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigatio",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s4_cut1.jpg",
+          "badge": "PHYSICAL AI • OFFICIAL IMAGE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_tsmc_confirms_new_22_6_billion_d",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "TSMC confirms new 22.6 billion dollars factory in Texas",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136807491.cms",
+      "researchDesk": "",
+      "script": "In Asia. TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple.",
+      "whyThisMatters": "TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "TSMC confirms new 22.6 billion dollars factory in Texas",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s5_cut1.jpg",
+          "badge": "CHARACTER.AI • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_physical_intelligence_launches_n",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Physical Intelligence launches new model after raising 1.5 billion dollars in new round",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136809369.cms",
+      "researchDesk": "",
+      "script": "Turning to India. Physical Intelligence has raised over 1.5 billion dollars in funding led by Avenir and Lux Capital at a 20.6 billion dollars valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
+      "whyThisMatters": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesd",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Physical Intelligence launches new model after raising 1.5 billion dollars in ne",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s6_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_a_company_has_been_hacked_and_my",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "A company has been hacked and my data has been stolen",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 36,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/OWrLTk",
+      "researchDesk": "",
+      "script": "Around the world. In the past week, a string of cyber security incidents has seen household names such as The Range , Sainsbury's and Ryanair warn customers their personal information has been compromised. That's not to mention financial firms such as AJ Bell and Hargreaves Lansdown as well as the Department of Work and Pensions (DWP) . Prime Minister Andy Burnham told MPs there had been \"more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone than in the previous six months combined\".",
+      "whyThisMatters": "In the past week, a string of cyber security incidents has seen household names such as The Range , Sainsbury's and Ryanair warn customers their personal information has been compromised.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "A company has been hacked and my data has been stolen",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s7_cut1.jpg",
+          "badge": "HORIZON ROBOTICS • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_tencent_launches_hy_image_3_5_wi",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/OCzOud",
+      "researchDesk": "",
+      "script": "In China. Tencent on Thursday launched Hy Image 3.5 , its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 (0.03 dollars ) per image through its cloud API. The model supports text-to-image and image-to-image generation, accepts up to five reference images at a time, and retains context across multiple rounds of editing. New capabilities include generating images with transparent backgrounds, producing visually consistent image sets, and allowing users to point to specific elements for targeted edits. Tencent said Hy Image 3.5 outperformed its preview version by more than 30% in internal blind tests. The model is available through Tencent’s Yuanbao AI assistant, workplace agent WorkBuddy, and several of its creative tools, as well as Tencent Cloud’s TokenHub.",
+      "whyThisMatters": "Tencent on Thursday launched Hy Image 3.5 , its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 ($0.03) per image through its cloud API.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s8_cut1.jpg",
+          "badge": "TENCENT • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_china_introduces_digital_ids_for",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "China introduces digital IDs for robots starting in February",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/Y5HDio",
+      "researchDesk": "",
+      "script": "Elsewhere. China has issued a national standard that will assign robots unique 20-character identification codes, establishing a unified system for tracking individual machines across industrial, service, and specialized applications. The standard will take effect on February 1, 2027. Approved by the State Administration for Market Regulation, the standard specifies how manufacturers must generate and display identification […]",
+      "whyThisMatters": "China has issued a national standard that will assign robots unique 20-character identification codes, establishing a unified system for tracking individual machines across industrial, service, and specialized applicatio",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "China introduces digital IDs for robots starting in February",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s9_cut1.jpg",
+          "badge": "MICROSOFT",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_mihoyo_co_founder_s_ai_game_whis",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/N8NVLt",
+      "researchDesk": "",
+      "script": "Also today. Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy. Players can apply for a full refund through February 23, 2027. Released in August 2025, the interactive sci-fi game lets players communicate in real time with […]",
+      "whyThisMatters": "Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s10_cut1.jpg",
+          "badge": "ANTHROPIC • CONTEXTUAL REPORTING",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data. Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools. Cognition acquires Zellic, its second cyber acquisition in as many months. Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation. TSMC confirms new 22.6 billion dollars factory in Texas. Physical Intelligence launches new model after raising 1.5 billion dollars in new round.",
+    "items": [
+      "✓ X Square Robot Releases XRZero-G1 for Whole-Body",
+      "✓ Google to pay record 1 billion dollars over 'pus",
+      "✓ Cognition acquires Zellic, its second cyber acqu",
+      "✓ Horizon Robotics Lab Releases HoloAgent-1 Embodi",
+      "✓ TSMC confirms new 22.6 billion dollars factory i",
+      "✓ Physical Intelligence launches new model after r",
+      "✓ A company has been hacked and my data has been s"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "X Square Robot Releases XRZero-G1 for Whole-B",
+    "Google to pay record 1 billion dollars over '",
+    "Cognition acquires Zellic, its second cyber a",
+    "Horizon Robotics Lab Releases HoloAgent-1 Emb",
+    "TSMC confirms new 22.6 billion dollars factor",
+    "Physical Intelligence launches new model afte",
+    "A company has been hacked and my data has bee",
+    "Tencent launches Hy Image 3.5 with 2K image g",
+    "China introduces digital IDs for robots start",
+    "miHoYo co-founder’s AI game Whispers from the"
+  ],
+  "thumbnail": {
+    "date": "17 DECEMBER 2026",
+    "headline": "X SQUARE ROBOT RELEASES XRZERO-G1 FOR",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "X SQUARE ROBOT RELEASES XRZERO-G1",
+      "GOOGLE TO PAY RECORD 1 BILLION",
+      "COGNITION ACQUIRES ZELLIC, ITS",
+      "HORIZON ROBOTICS LAB RELEASES"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "X Square Robot Releases XRZero-G1 | Google to pay record 1 billion | Cognition acquires Zellic, its | AI News 17 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 17 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}

@@ -1,24 +1,24 @@
 {
   "weekly": false,
-  "date": "2026-12-16",
-  "formattedDate": "16 December 2026",
-  "title": "FinGPT v3 Flash Preview Released | Goodfire, one of OpenAI’s safety | A new kind of cyberattack is | AI News 16 December 2026",
+  "date": "2026-12-17",
+  "formattedDate": "17 December 2026",
+  "title": "X Square Robot Releases XRZero-G1 | Google to pay record 1 billion | Cognition acquires Zellic, its | AI News 17 December 2026",
   "intro": {
-    "durationSeconds": 62,
+    "durationSeconds": 60,
     "headline": "GLOBAL AI INTELLIGENCE WIRE",
     "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
-    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 16 December 2026. First, today's top headlines: FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research. Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation. A new kind of cyberattack is targeting coding agents. ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes. Mettle Capital Launches 335 million dollars Fund to Back Indian Startups. 'Deepfake' among 100 new AI terms developed for BSL users. Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show. Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client. Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel. National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research. And now, the news in brief.",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 17 December 2026. First, today's top headlines: X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data. Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools. Cognition acquires Zellic, its second cyber acquisition in as many months. Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation. TSMC confirms new 22.6 billion dollars factory in Texas. Physical Intelligence launches new model after raising 1.5 billion dollars in new round. A company has been hacked and my data has been stolen. Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image. China introduces digital IDs for robots starting in February. miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months. And now, the news in brief.",
     "headlines": [
-      "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
-      "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
-      "A new kind of cyberattack is targeting coding agents",
-      "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
-      "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
-      "'Deepfake' among 100 new AI terms developed for BSL users",
-      "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
-      "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
-      "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
-      "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research"
+      "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data",
+      "Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools",
+      "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
+      "TSMC confirms new 22.6 billion dollars factory in Texas",
+      "Physical Intelligence launches new model after raising 1.5 billion dollars in new round",
+      "A company has been hacked and my data has been stolen",
+      "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
+      "China introduces digital IDs for robots starting in February",
+      "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months"
     ]
   },
   "transitions": [
@@ -44,6 +44,13 @@
       "durationSeconds": 2
     },
     {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
       "id": "transition_india",
       "region": "INDIA",
       "title": "NEXT: INDIA & REGIONAL STRATEGY",
@@ -60,271 +67,271 @@
   ],
   "stories": [
     {
-      "id": "s1_fingpt_v3_flash_preview_released",
+      "id": "s1_x_square_robot_releases_xrzero_g",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+      "headline": "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data",
       "subheadline": "Source: Pandaily",
       "importanceScore": 99,
-      "durationSeconds": 49,
+      "durationSeconds": 53,
       "source": "Pandaily",
-      "sourceUrl": "https://is.gd/xmNENV",
+      "sourceUrl": "https://is.gd/pxxDvM",
       "researchDesk": "",
-      "script": "Our lead story today. A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing. A Chinese financial AI company on December 15 released FinGPT v3 Flash Preview, a new-generation financial foundation model aimed at the full workflow of quantitative research, 36Kr reported. The release focuses on improving the model's ability to conduct research, verify experiments and make decisions on its own in complex financial settings. FinGPT v3 is a financial foundation model with about 125 billion parameters. It uses complete quantitative research tasks as its core training unit, covering hypothesis generation, data processing and modeling, factor mining, backtesting, portfolio construction, risk control and result attribution.",
-      "whyThisMatters": "A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing.",
+      "script": "Our lead story today. X Square Robot's XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms. X Square Robot on December 17 introduced XRZero-G1, a whole-body mobile manipulation system that aims to finish task post-training without real-robot demonstrations, relying instead on data collected by people wearing a portable capture kit, Phoenix Tech reported. The company said the same post-trained policy can be deployed zero-shot onto three different robot morphologies. Code and evaluation tools are public on GitHub. The capture kit pairs a wireless visual-inertial odometry headset with two handheld tracked grippers and needs no external base stations, so operators can walk, squat and push carts in apartments or stores while recording a full-body trajectory.",
+      "whyThisMatters": "X Square Robot's XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms.",
       "sourceType": "reporting",
       "keyPoints": [
-        "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quanti",
+        "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human ",
         "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-16/s1_cut1.jpg",
-          "badge": "ADOBE FLASH • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-17/s1_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s2_goodfire_one_of_openai_s_safety",
+      "id": "s2_google_to_pay_record_1_billion_d",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
-      "subheadline": "Source: TechCrunch",
-      "importanceScore": 95,
-      "durationSeconds": 24,
-      "source": "TechCrunch",
-      "sourceUrl": "https://is.gd/4E36b9",
-      "researchDesk": "",
-      "script": "Turning to the United States. Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "whyThisMatters": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 bil",
-        "TechCrunch"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-16/s2_cut1.jpg",
-          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
-          "panDirection": "zoomOut"
-        }
-      ]
-    },
-    {
-      "id": "s3_a_new_kind_of_cyberattack_is_tar",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "A new kind of cyberattack is targeting coding agents",
-      "subheadline": "Source: TechCrunch",
-      "importanceScore": 95,
-      "durationSeconds": 24,
-      "source": "TechCrunch",
-      "sourceUrl": "https://is.gd/5gZtiC",
-      "researchDesk": "",
-      "script": "In other news. The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "whyThisMatters": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "A new kind of cyberattack is targeting coding agents",
-        "TechCrunch"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-16/s3_cut1.jpg",
-          "badge": "BYTEDANCE • OFFICIAL LOGO",
-          "panDirection": "panLeft"
-        }
-      ]
-    },
-    {
-      "id": "s4_bytedance_unveils_doubao_world_m",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
-      "subheadline": "Source: Pandaily",
-      "importanceScore": 90,
-      "durationSeconds": 58,
-      "source": "Pandaily",
-      "sourceUrl": "https://is.gd/GxiSom",
-      "researchDesk": "",
-      "script": "In China. ByteDance unveiled the Doubao World Model Seed-World 1.0 Preview, which builds interactive scenes from a single image and is now in invite-only testing. ByteDance on December 16 unveiled the Doubao World Model Seed-World 1.0 Preview at the Volcano Engine FORCE conference in Shanghai, IT Home reported. IT Home described it as the first official appearance of ByteDance's world model, and Sina Tech called it the first world model in the Doubao model series. The preview is positioned as a world model for building interactive, explorable worlds. According to Sina Tech, the model can build an interactive scene from a single image. Users can move with a keyboard and mouse, and change the scene with conversational instructions or by dragging, while the scene keeps its spatial structure and the features of its main subjects consistent over long interactions.",
-      "whyThisMatters": "ByteDance unveiled the Doubao World Model Seed-World 1.0 Preview, which builds interactive scenes from a single image and is now in invite-only testing.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interac",
-        "Pandaily"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-16/s4_cut1.jpg",
-          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
-          "panDirection": "panRight"
-        }
-      ]
-    },
-    {
-      "id": "s5_mettle_capital_launches_335_mill",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
-      "subheadline": "Source: Analytics India Magazine",
-      "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/I9LhkV",
-      "researchDesk": "",
-      "script": "Turning to India. The venture capital firm will allocate half the corpus to deeptech and the rest to AI and Fintech 2.0. It is targeting a first close of around 300 crore rupees by",
-      "whyThisMatters": "The venture capital firm will allocate half the corpus to deeptech and the rest to AI and Fintech 2.0.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
-        "Analytics India Magazine"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-16/s5_cut1.jpg",
-          "badge": "METTLE • OFFICIAL IMAGE",
-          "panDirection": "zoomIn"
-        }
-      ]
-    },
-    {
-      "id": "s6_deepfake_among_100_new_ai_terms",
-      "region": "WORLD",
-      "category": "WORLD Intelligence",
-      "categoryTag": "WORLD • SPECIAL REPORT",
-      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "headline": "Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools",
       "subheadline": "Source: BBC",
-      "importanceScore": 90,
+      "importanceScore": 95,
       "durationSeconds": 24,
       "source": "BBC",
-      "sourceUrl": "https://is.gd/pXf6qC",
+      "sourceUrl": "https://is.gd/rxWjKl",
       "researchDesk": "",
-      "script": "Around the world. New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "whyThisMatters": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "script": "Turning to the United States. Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "whyThisMatters": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
       "sourceType": "reporting",
       "keyPoints": [
-        "'Deepfake' among 100 new AI terms developed for BSL users",
+        "Google to pay record 1 billion dollars over 'pushing' AI tools on children and s",
         "BBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-16/s6_cut1.jpg",
-          "badge": "BYTEDANCE",
+          "image": "aibrief/assets/editorial/2026-12-17/s2_cut1.jpg",
+          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s7_inspur_linked_firms_shipped_4_bi",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
-      "subheadline": "Source: The Economic Times",
-      "importanceScore": 90,
+      "id": "s3_cognition_acquires_zellic_its_se",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
       "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136776676.cms",
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/vLZvEa",
       "researchDesk": "",
-      "script": "In China. Companies linked to Chinese server maker Inspur Group shipped at least 4 billion dollars of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.",
-      "whyThisMatters": "Companies linked to Chinese server maker Inspur Group shipped at least $4 billion of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of adv",
+      "script": "In other news. The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "whyThisMatters": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US b",
-        "The Economic Times"
+        "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "TechCrunch"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-16/s7_cut1.jpg",
-          "badge": "MEITUAN • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-17/s3_cut1.jpg",
+          "badge": "TSMC • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s8_meituan_launches_tabbit_2_0_ai_b",
+      "id": "s4_horizon_robotics_lab_releases_ho",
       "region": "CHINA",
       "category": "CHINA Intelligence",
       "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+      "headline": "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation",
       "subheadline": "Source: Pandaily",
       "importanceScore": 90,
-      "durationSeconds": 46,
+      "durationSeconds": 55,
       "source": "Pandaily",
-      "sourceUrl": "https://is.gd/toOaYZ",
+      "sourceUrl": "https://is.gd/Y041KY",
       "researchDesk": "",
-      "script": "Next. Meituan launched Tabbit 2.0, adding a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client. Meituan on December 14 launched version 2.0 of its AI browser Tabbit and began using a Chinese name for the product, IT Home reported on December 15. The new version extends the AI execution environment from the cloud to the user's own computer, adds a local task mode and an app-building feature, and introduces a customizable home page, separate account spaces and a full-featured Linux client, Leiphone reported. The local task mode is built on Codex CLI, which is released under the Apache-2.0 open-source license.",
-      "whyThisMatters": "Meituan launched Tabbit 2.0, adding a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client.",
+      "script": "In China. Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement. Horizon Robotics Lab on December 16 released HoloAgent-1, an embodied agent framework that puts navigation, manipulation, single-robot execution and heterogeneous multi-robot collaboration under one Robot Unified Agent setup, IT Home reported. The lab said the stack supports both simulation checks and deployment on physical robots. According to IT Home, HoloAgent-1 keeps a large model's decision loop in the loop for task planning, tool scheduling, execution checks and task control, and can revise plans from live observations and execution feedback. It also supports offline recursive self-improvement: the system reviews execution logs, finds failure causes, updates the harness and re-evaluates, aiming to raise success rates without always retraining the base model.",
+      "whyThisMatters": "Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Lin",
+        "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigatio",
         "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-16/s8_cut1.jpg",
-          "badge": "ACTION • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-17/s4_cut1.jpg",
+          "badge": "PHYSICAL AI • OFFICIAL IMAGE",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s9_action_intelligence_launches_due",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
-      "subheadline": "Source: Pandaily",
+      "id": "s5_tsmc_confirms_new_22_6_billion_d",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "TSMC confirms new 22.6 billion dollars factory in Texas",
+      "subheadline": "Source: The Economic Times",
       "importanceScore": 90,
-      "durationSeconds": 46,
-      "source": "Pandaily",
-      "sourceUrl": "https://is.gd/7DVuvZ",
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136807491.cms",
       "researchDesk": "",
-      "script": "Elsewhere. Action Intelligence launched Duet, a human-robot shared deployment system in which remote operators take over when needed, tested on hotel tasks in Suzhou. Action Intelligence on December 15 released Duet, a robot deployment system that uses what the company calls human-robot shared control to let robots start working in real settings such as hotels and restaurants, CNR reported. Under the approach, the model leads the task while remote operators supervise and take over when needed. Duet consists of DuetOS, the deployment runtime, and BATON, a cross-embodiment desktop force-controlled operating arm. The company said it has verified that one operator can supervise six robots of different types at the same time.",
-      "whyThisMatters": "Action Intelligence launched Duet, a human-robot shared deployment system in which remote operators take over when needed, tested on hotel tasks in Suzhou.",
+      "script": "In Asia. TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple.",
+      "whyThisMatters": "TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested",
-        "Pandaily"
+        "TSMC confirms new 22.6 billion dollars factory in Texas",
+        "The Economic Times"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-16/s9_cut1.jpg",
-          "badge": "ACM/IEEE SUPERCOMPUTING CONFERENCE • OFFICIAL IMAGE",
+          "image": "aibrief/assets/editorial/2026-12-17/s5_cut1.jpg",
+          "badge": "CHARACTER.AI • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s10_national_supercomputing_internet",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research",
-      "subheadline": "Source: Pandaily",
+      "id": "s6_physical_intelligence_launches_n",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Physical Intelligence launches new model after raising 1.5 billion dollars in new round",
+      "subheadline": "Source: The Economic Times",
       "importanceScore": 90,
-      "durationSeconds": 54,
-      "source": "Pandaily",
-      "sourceUrl": "https://is.gd/ecWmJp",
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136809369.cms",
       "researchDesk": "",
-      "script": "Also today. The National Supercomputing Internet launched the SCNet scientific agent, a human-AI research platform, and formed an ecosystem alliance at a developer summit in Beijing. The National Supercomputing Internet on December 15 launched the SCNet scientific agent, which it describes as China's first human-AI collaborative research platform for the fifth paradigm of scientific research, and established the SCNet Scientific Agent Ecosystem Alliance, IT Home reported. The launch took place at the first Supercomputing Internet Scientific Agent Developer Summit in Beijing, a core forum of the HAIC 2026 AI innovation conference. IT Home noted that the fifth paradigm of scientific research refers to a mode of collaboration in which AI agents take part in the full research process, distinct from earlier stages defined by experiment, theory, computation and data.",
-      "whyThisMatters": "The National Supercomputing Internet launched the SCNet scientific agent, a human-AI research platform, and formed an ecosystem alliance at a developer summit in Beijing.",
+      "script": "Turning to India. Physical Intelligence has raised over 1.5 billion dollars in funding led by Avenir and Lux Capital at a 20.6 billion dollars valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
+      "whyThisMatters": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesd",
       "sourceType": "reporting",
       "keyPoints": [
-        "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted",
-        "Pandaily"
+        "Physical Intelligence launches new model after raising 1.5 billion dollars in ne",
+        "The Economic Times"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-16/s10_cut1.jpg",
-          "badge": "HUMANOID • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-17/s6_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_a_company_has_been_hacked_and_my",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "A company has been hacked and my data has been stolen",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 36,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/OWrLTk",
+      "researchDesk": "",
+      "script": "Around the world. In the past week, a string of cyber security incidents has seen household names such as The Range , Sainsbury's and Ryanair warn customers their personal information has been compromised. That's not to mention financial firms such as AJ Bell and Hargreaves Lansdown as well as the Department of Work and Pensions (DWP) . Prime Minister Andy Burnham told MPs there had been \"more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone than in the previous six months combined\".",
+      "whyThisMatters": "In the past week, a string of cyber security incidents has seen household names such as The Range , Sainsbury's and Ryanair warn customers their personal information has been compromised.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "A company has been hacked and my data has been stolen",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s7_cut1.jpg",
+          "badge": "HORIZON ROBOTICS • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_tencent_launches_hy_image_3_5_wi",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/OCzOud",
+      "researchDesk": "",
+      "script": "In China. Tencent on Thursday launched Hy Image 3.5 , its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 (0.03 dollars ) per image through its cloud API. The model supports text-to-image and image-to-image generation, accepts up to five reference images at a time, and retains context across multiple rounds of editing. New capabilities include generating images with transparent backgrounds, producing visually consistent image sets, and allowing users to point to specific elements for targeted edits. Tencent said Hy Image 3.5 outperformed its preview version by more than 30% in internal blind tests. The model is available through Tencent’s Yuanbao AI assistant, workplace agent WorkBuddy, and several of its creative tools, as well as Tencent Cloud’s TokenHub.",
+      "whyThisMatters": "Tencent on Thursday launched Hy Image 3.5 , its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 ($0.03) per image through its cloud API.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s8_cut1.jpg",
+          "badge": "TENCENT • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_china_introduces_digital_ids_for",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "China introduces digital IDs for robots starting in February",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/Y5HDio",
+      "researchDesk": "",
+      "script": "Elsewhere. China has issued a national standard that will assign robots unique 20-character identification codes, establishing a unified system for tracking individual machines across industrial, service, and specialized applications. The standard will take effect on February 1, 2027. Approved by the State Administration for Market Regulation, the standard specifies how manufacturers must generate and display identification […]",
+      "whyThisMatters": "China has issued a national standard that will assign robots unique 20-character identification codes, establishing a unified system for tracking individual machines across industrial, service, and specialized applicatio",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "China introduces digital IDs for robots starting in February",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s9_cut1.jpg",
+          "badge": "MICROSOFT",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_mihoyo_co_founder_s_ai_game_whis",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/N8NVLt",
+      "researchDesk": "",
+      "script": "Also today. Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy. Players can apply for a full refund through February 23, 2027. Released in August 2025, the interactive sci-fi game lets players communicate in real time with […]",
+      "whyThisMatters": "Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s10_cut1.jpg",
+          "badge": "ANTHROPIC • CONTEXTUAL REPORTING",
           "panDirection": "zoomOut"
         }
       ]
@@ -333,15 +340,15 @@
   "recap": {
     "durationSeconds": 12,
     "headline": "TODAY'S CRITICAL DEVELOPMENTS",
-    "script": "To recap today's top stories. FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research. Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation. A new kind of cyberattack is targeting coding agents. ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes. Mettle Capital Launches 335 million dollars Fund to Back Indian Startups. 'Deepfake' among 100 new AI terms developed for BSL users.",
+    "script": "To recap today's top stories. X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data. Google to pay record 1 billion dollars over 'pushing' AI tools on children and schools. Cognition acquires Zellic, its second cyber acquisition in as many months. Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation. TSMC confirms new 22.6 billion dollars factory in Texas. Physical Intelligence launches new model after raising 1.5 billion dollars in new round.",
     "items": [
-      "✓ FinGPT v3 Flash Preview Released as a 125B Finan",
-      "✓ Goodfire, one of OpenAI’s safety auditors, raise",
-      "✓ A new kind of cyberattack is targeting coding ag",
-      "✓ ByteDance Unveils Doubao World Model Seed-World ",
-      "✓ Mettle Capital Launches 335 million dollars Fund",
-      "✓ 'Deepfake' among 100 new AI terms developed for ",
-      "✓ Inspur-linked firms shipped 4 billion dollars in"
+      "✓ X Square Robot Releases XRZero-G1 for Whole-Body",
+      "✓ Google to pay record 1 billion dollars over 'pus",
+      "✓ Cognition acquires Zellic, its second cyber acqu",
+      "✓ Horizon Robotics Lab Releases HoloAgent-1 Embodi",
+      "✓ TSMC confirms new 22.6 billion dollars factory i",
+      "✓ Physical Intelligence launches new model after r",
+      "✓ A company has been hacked and my data has been s"
     ]
   },
   "outro": {
@@ -360,31 +367,31 @@
   },
   "ticker": [
     "SanMitra AI News Wire v6.0",
-    "FinGPT v3 Flash Preview Released as a 125B Fi",
-    "Goodfire, one of OpenAI’s safety auditors, ra",
-    "A new kind of cyberattack is targeting coding",
-    "ByteDance Unveils Doubao World Model Seed-Wor",
-    "Mettle Capital Launches 335 million dollars F",
-    "'Deepfake' among 100 new AI terms developed f",
-    "Inspur-linked firms shipped 4 billion dollars",
-    "Meituan Launches Tabbit 2.0 AI Browser With L",
-    "Action Intelligence Launches Duet, a Human-Ro",
-    "National Supercomputing Internet Launches SCN"
+    "X Square Robot Releases XRZero-G1 for Whole-B",
+    "Google to pay record 1 billion dollars over '",
+    "Cognition acquires Zellic, its second cyber a",
+    "Horizon Robotics Lab Releases HoloAgent-1 Emb",
+    "TSMC confirms new 22.6 billion dollars factor",
+    "Physical Intelligence launches new model afte",
+    "A company has been hacked and my data has bee",
+    "Tencent launches Hy Image 3.5 with 2K image g",
+    "China introduces digital IDs for robots start",
+    "miHoYo co-founder’s AI game Whispers from the"
   ],
   "thumbnail": {
-    "date": "16 DECEMBER 2026",
-    "headline": "FINGPT V3 FLASH PREVIEW RELEASED AS A 125B",
+    "date": "17 DECEMBER 2026",
+    "headline": "X SQUARE ROBOT RELEASES XRZERO-G1 FOR",
     "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
     "storyHighlights": [
-      "FINGPT V3 FLASH PREVIEW RELEASED AS",
-      "GOODFIRE, ONE OF OPENAI’S SAFETY",
-      "A NEW KIND OF CYBERATTACK IS",
-      "BYTEDANCE UNVEILS DOUBAO WORLD"
+      "X SQUARE ROBOT RELEASES XRZERO-G1",
+      "GOOGLE TO PAY RECORD 1 BILLION",
+      "COGNITION ACQUIRES ZELLIC, ITS",
+      "HORIZON ROBOTICS LAB RELEASES"
     ]
   },
   "youtubeMetadata": {
-    "title": "FinGPT v3 Flash Preview Released | Goodfire, one of OpenAI’s safety | A new kind of cyberattack is | AI News 16 December 2026",
-    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 16 December 2026.",
+    "title": "X Square Robot Releases XRZero-G1 | Google to pay record 1 billion | Cognition acquires Zellic, its | AI News 17 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 17 December 2026.",
     "tags": [
       "AI",
       "ArtificialIntelligence",
