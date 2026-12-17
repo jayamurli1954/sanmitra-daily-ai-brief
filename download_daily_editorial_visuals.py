@@ -381,14 +381,12 @@ def download_daily_visuals(date_str: str, force: bool = False, retention_days: i
         mgr.clear_date(date_str)
     used_this_run = []
     category_counts = {}
-    curated_clean_urls = {u.split('?')[0].lower() for u in curated_urls}
 
     def _clean(u):
         u = u.split("#")[0].lower()
         return u if "google.com/s2/favicons" in u else u.split("?")[0]
 
-    # Heroes shown in the last 14 days (other dates) are used again only when the
-    # story has nothing fresh: a relevant repeat beats a generic fallback.
+    # A recent hero is ineligible even if its entity is the story's subject.
     cutoff = (datetime.strptime(date_str, "%Y-%m-%d") - timedelta(days=14)).strftime("%Y-%m-%d")
     recent_urls = set()
     for day_entry in mgr.data.get("history", []):
