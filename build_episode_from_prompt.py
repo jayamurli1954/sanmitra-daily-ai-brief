@@ -606,7 +606,7 @@ def parse_markdown_prompt(md_text: str) -> dict:
     news_stories = [s for s in stories if not is_research_desk(s.get("research_desk") or s.get("researchDesk"))]
     # Use complete headlines so no name, qualification or number is cut mid-sentence.
     opening = []
-    word_budget = 28
+    word_budget = 18 if weekly else 28
     for story in news_stories:
         headline = story["headline"].rstrip(".")
         words = len(headline.split())
@@ -617,7 +617,8 @@ def parse_markdown_prompt(md_text: str) -> dict:
             break
     if weekly and opening:
         intro_script = ("This week in AI, the stories you may have missed: "
-                        + opening[0]["headline"].rstrip(".") + ". And now, the news in brief.")
+                        + opening[0]["headline"].rstrip(".")
+                        + ". It did not make our daily briefs. And now, the news in brief.")
     elif opening:
         headlines = " ".join(story["headline"].rstrip(".") + "." for story in opening)
         intro_script = f"From the SanMitra Newsroom, {headlines} And now, the news in brief."

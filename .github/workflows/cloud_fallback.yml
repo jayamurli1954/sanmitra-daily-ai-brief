@@ -169,8 +169,15 @@ jobs:
               replay=(--replay-prompt)
             fi
             python run_autonomous_brief.py --date "$TODAY" --no-upload --force-visuals "${replay[@]}"
+            MOVIE="out/aibrief/AI_Brief_$TODAY.mp4"
             ffprobe -v error -show_entries format=duration:stream=codec_type,width,height \
-              -of json "out/aibrief/AI_Brief_$TODAY.mp4" | tee "out/aibrief/render_$TODAY.txt"
+              -of json "$MOVIE" | tee "out/aibrief/render_$TODAY.txt"
+            while read -r stamp _ _; do
+              IFS=: read -r minutes seconds <<< "$stamp"
+              seek=$((10#$minutes * 60 + 10#$seconds + 2))
+              ffmpeg -v error -ss "$seek" -i "$MOVIE" -frames:v 1 -vf scale=640:-1 \
+                -y "out/aibrief/story_frame_${seek}.png"
+            done < <(grep -E '^[0-9]{2}:[0-9]{2} Story [0-9]+:' out/aibrief/youtube_metadata.txt)
             exit 0
           fi
           python adopt_editor_brief.py --date "$TODAY"

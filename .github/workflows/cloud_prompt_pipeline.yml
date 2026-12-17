@@ -1,19 +1,8 @@
 name: Cloud Prompt Video Preview
 
-# Manual only. The daily 05:30 IST run (daily_ai_brief.yml) is the single
-# scheduled producer; a second schedule here uploaded a second video.
 on:
   workflow_dispatch:
     inputs:
-      privacy:
-        description: 'YouTube Video Privacy'
-        required: true
-        default: 'private'
-        type: choice
-        options:
-          - private
-          - unlisted
-          - public
       prompt_file:
         description: 'Prompt Markdown File Path (leave empty if active_episode.json is already committed)'
         required: false
@@ -55,7 +44,7 @@ jobs:
           pip install -r requirements.txt
           pip install imagehash PyWavelets
 
-      - name: Produce Video from Prompt & Upload Directly to YouTube
+      - name: Build Preview from Prompt
         env:
           PROMPT_FILE: ${{ github.event.inputs.prompt_file }}
         run: |
