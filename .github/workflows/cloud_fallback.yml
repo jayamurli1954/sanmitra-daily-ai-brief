@@ -81,9 +81,23 @@ jobs:
           # match is the current holder. A release frees the date only until someone
           # claims it again: on 23 Nov a midnight cloud claim + release for the date
           # made the old check ignore the PC's later claim.
-          LAST=$(git log -200 --format=%s | grep -E "episode (claim|release) $TODAY by " | head -1 || true)
+          LAST_LINE=$(git log -200 --format="%ct %s" | grep -E "episode (claim|release) $TODAY by " | head -1 || true)
+          LAST_TS="${LAST_LINE%% *}"
+          LAST="${LAST_LINE#* }"
+          [ -z "$LAST_LINE" ] && LAST="" && LAST_TS=""
           echo "[*] Latest claim or release for $TODAY: ${LAST:-none}"
           case "$LAST" in
+            *"episode claim $TODAY by PC"*)
+              if [ "$FORCE" != "true" ]; then
+                NOW_TS=$(date +%s)
+                AGE_SEC=$((NOW_TS - ${LAST_TS:-NOW_TS}))
+                if [ "$AGE_SEC" -lt 5400 ]; then
+                  echo "[*] Active PC claim (${AGE_SEC}s old, <90m): $LAST. Nothing to do."
+                  echo "produce=false" >> "$GITHUB_OUTPUT"
+                  exit 0
+                fi
+                echo "[!] Stale PC claim (${AGE_SEC}s >= 5400s) with no aired record: taking over in the cloud."
+              fi ;;
             *"episode claim $TODAY by"*)
               if [ "$FORCE" != "true" ]; then
                 echo "[*] Claimed: $LAST. Nothing to do."
