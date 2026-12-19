@@ -13,16 +13,6 @@ interface HeadlinesRecapSceneProps {
   stories?: Story[];
 }
 
-const RECAP_ITEMS = [
-  { text: "DeepSeek at UN Security Council", source: "Reuters", tag: "GLOBAL SECURITY" },
-  { text: "GPT-6 Sol & Luna Launch", source: "OpenAI / Fortune", tag: "FOUNDATION MODELS" },
-  { text: "Claude Opus 5.5 Released", source: "Anthropic", tag: "ENTERPRISE AI" },
-  { text: "AI Healthcare Expansion", source: "OpenEvidence / Reuters", tag: "GLOBAL HEALTH" },
-  { text: "Youth AI Safety Push", source: "Mint / Reuters", tag: "AI SAFETY" },
-  { text: "Alibaba Zhenwu V900", source: "TechNode / Fortune", tag: "SEMICONDUCTORS" },
-  { text: "Maharashtra AI Governance Committee", source: "ET Education / IANS", tag: "DIGITAL GOVERNANCE" },
-];
-
 export const HeadlinesRecapScene: React.FC<HeadlinesRecapSceneProps> = ({ stories }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -34,13 +24,13 @@ export const HeadlinesRecapScene: React.FC<HeadlinesRecapSceneProps> = ({ storie
   });
 
   const items =
-    stories && stories.length > 0
+    stories
       ? stories.map((s) => ({
           text: s.headline,
           source: s.source,
           tag: s.categoryTag || s.category || s.region,
         }))
-      : RECAP_ITEMS;
+      : [];
 
   return (
     <div
@@ -129,7 +119,7 @@ export const HeadlinesRecapScene: React.FC<HeadlinesRecapSceneProps> = ({ storie
               transform: `scale(${0.92 + titleSpring * 0.08})`,
             }}
           >
-            <span>● 10-SECOND HEADLINES RECAP</span>
+            <span>RECAP</span>
             <span>•</span>
             <span>SANMITRA AI NEWS WIRE</span>
           </div>
@@ -144,7 +134,7 @@ export const HeadlinesRecapScene: React.FC<HeadlinesRecapSceneProps> = ({ storie
               textShadow: "0 4px 20px rgba(0,0,0,0.8)",
             }}
           >
-            TODAY'S CRITICAL DEVELOPMENTS
+            ONE DEVELOPMENT TO WATCH
           </h2>
         </div>
 

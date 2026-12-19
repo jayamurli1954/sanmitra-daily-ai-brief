@@ -204,7 +204,7 @@ class VisualMemoryManager:
 
             try:
                 day_dt = datetime.strptime(entry_date, "%Y-%m-%d")
-                if day_dt < cutoff_dt:
+                if not cutoff_dt <= day_dt < curr_dt:
                     continue  # Outside 14-day rolling window
             except Exception:
                 pass

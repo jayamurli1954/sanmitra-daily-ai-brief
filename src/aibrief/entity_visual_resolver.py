@@ -42,6 +42,24 @@ def to_wiki_thumb(url: Optional[str], width: int = 1280) -> str:
                 return f"{clean_url}.png"
     return clean_url
 
+# Publisher artwork or verified company assets, matched to the full subject name.
+VERIFIED_SUBJECT_ART = {
+    "whispers from the star": (
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3730100/"
+        "f4c10b5b4ad08b6e879bb53ffa12f5123cca760e/header.jpg#logo",
+        "WHISPERS FROM THE STAR • ANUTTACON",
+    ),
+    "tsmc": (
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/TSMC_wordmark.svg/"
+        "1280px-TSMC_wordmark.svg.png#logo",
+        "TSMC • OFFICIAL WORDMARK",
+    ),
+    "physical intelligence": (
+        "https://avatars.githubusercontent.com/u/162759805?s=512&v=4#logo",
+        "PHYSICAL INTELLIGENCE • OFFICIAL LOGO",
+    ),
+}
+
 # Curated high-res authentic editorial assets for common entities & topics
 CURATED_ENTITY_MAP = {
     # Key political & tech leaders
@@ -405,11 +423,13 @@ def _subject_visuals(headline: str, limit_names: int = 2) -> List[Tuple[str, str
     out: List[Tuple[str, str]] = []
     matched: List[str] = []
     for name, leading in subject_names(headline):
+        if not leading:
+            continue
         # "Ant" after "Ant Group", "San" after "San Francisco": a shorter form of a
         # name already found is a different, wrong thing.
         if any(m.startswith(name) for m in matched):
             continue
-        variants = ([f"{name} AI"] if " " not in name else []) + [name]
+        variants = [name]
         for variant in variants:
             try:
                 visuals = entity_visuals(variant, is_subject_place_ok=leading)
@@ -439,48 +459,20 @@ def _outlet_visuals(source: str) -> List[Tuple[str, str]]:
 
 def resolve_hero_candidates(idx: int, headline: str, summary: str, region: str,
                             source: str = "") -> List[Tuple[str, str]]:
-    """Every acceptable (url, badge) hero for a story, best first, ending with the
-    approved fallbacks. The downloader prefers one not shown in the last 14 days
-    but uses a relevant repeat before a generic fallback.
-
-    Order:
-      1. Curated entity named in the HEADLINE (the story's subject).
-      2. Curated entity mentioned at least twice in the body. People need two
-         mentions too: "a rival to Sam Altman's OpenAI" must not put Altman on screen.
-      3. The subject's own logo, photo or website image (Wikidata, official site).
-      4. The Wikipedia lead image of each matched entity and of each name in the headline.
-      5. The reporting outlet's logo.
-      6. The two approved fallbacks, the alternating one first.
-    """
+    """Select vetted artwork or exact Wikidata matches for the primary subject."""
     hl_text = (headline or "").lower()
-    body_text = (summary or "").replace(headline or "", " ", 1).lower()
     candidates: List[Tuple[str, str]] = []
-    matched_names: List[str] = []
+    for key, visual in VERIFIED_SUBJECT_ART.items():
+        if _mentions(key, hl_text) and (hl_text.startswith(key) or key == "whispers from the star"):
+            candidates.append(visual)
+            break
 
-    for key, (img_url, badge) in CURATED_ENTITY_MAP.items():
-        if _mentions(key, hl_text):
-            candidates.append((img_url, badge))
-            matched_names.append(key)
-    for key, (img_url, badge) in CURATED_ENTITY_MAP.items():
-        if key not in matched_names and _mentions(key, body_text) >= 2:
-            candidates.append((img_url, badge))
-            matched_names.append(key)
-
-    candidates += _subject_visuals(headline)
-
-    lookups = [k for k in matched_names if not _is_person_key(k)] + headline_entities(headline or "")
-    seen_lookups = set()
-    for ent in lookups:
-        low = ent.lower()
-        if low in _BROAD_PLACES or low in seen_lookups:
-            continue
-        seen_lookups.add(low)
-        wiki_res = search_wikipedia_image(ent)
-        if wiki_res:
-            src, title = wiki_res
-            candidates.append((src, f"{title.upper()} • CONTEXTUAL REPORTING"))
-
-    candidates += _outlet_visuals(source)
+    if not candidates:
+        for key, visual in CURATED_ENTITY_MAP.items():
+            if re.match(r"^" + re.escape(key) + r"(?![\w-])", hl_text):
+                candidates.append(visual)
+        if not candidates:
+            candidates.extend(_subject_visuals(headline, limit_names=1))
 
     first, second = FALLBACK_IMAGES if idx % 2 == 1 else FALLBACK_IMAGES[::-1]
     fallback_badge = f"{region} • AI INTELLIGENCE WIRE"

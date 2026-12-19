@@ -275,7 +275,7 @@ def _add_research_of_the_week(prompt_path, target_date, warnings):
     _append_research_story(prompt_path, target_date, feature, True, warnings, "Research of the Week")
 
 
-def run_autonomous_crew(target_date=None, force_visuals=False):
+def run_autonomous_crew(target_date=None, force_visuals=False, replay_prompt=False):
     """Returns the built episode dict, or None if no trustworthy 8+ story episode could be made."""
     if not target_date:
         target_date = datetime.now(IST).strftime("%Y-%m-%d")
@@ -292,41 +292,46 @@ def run_autonomous_crew(target_date=None, force_visuals=False):
         write_qa_summary(target_date, {"stories": []}, "none", rejections, [reason])
         return None
 
-    _set_aside_aired_prompt(prompt_path, target_date, aired_headlines(target_date), warnings)
-
-    editor_path = os.path.join("prompts", "editor", f"{target_date}.md")
-    if os.path.exists(editor_path):
-        _merge_editor_brief(editor_path, prompt_path, target_date, warnings)
-
-    if os.path.exists(prompt_path):
-        existing = prompt_story_headlines(prompt_path)
-        prompt_origin = f"existing prompt {prompt_path} ({len(existing)} usable stories)"
-        if len(existing) < MIN_EPISODE_STORIES:
-            logger.warning(f"{prompt_path} has only {len(existing)} usable stories; topping up from the crew.")
-            extra, rejections = _crew_verify(target_date, MAX_EPISODE_STORIES + SPARE_STORIES - len(existing),
-                                             exclude_titles=existing)
-            if len(existing) + len(extra) < MIN_EPISODE_STORIES:
-                return give_up(f"Only {len(existing) + len(extra)} stories available "
-                               f"(prompt {len(existing)} + crew {len(extra)}); minimum is {MIN_EPISODE_STORIES}. No episode today.")
-            append_stories(prompt_path, extra)
-            prompt_origin += f", topped up with {len(extra)} crew-verified stories"
-            warnings.append(f"The prompt had {len(existing)} stories; {len(extra)} were added by the crew.")
+    if replay_prompt:
+        if not os.path.isfile(prompt_path):
+            return give_up(f"Archived prompt missing: {prompt_path}")
+        prompt_origin = f"dry-run replay of {prompt_path}"
     else:
-        verified, rejections = _crew_verify(target_date, MAX_EPISODE_STORIES + SPARE_STORIES)
-        if len(verified) < MIN_EPISODE_STORIES:
-            return give_up(f"Only {len(verified)} stories passed fact-checking (minimum {MIN_EPISODE_STORIES}). No episode today.")
-        write_prompt(verified, target_date)
-        prompt_origin = f"crew-drafted prompt {prompt_path}"
+        _set_aside_aired_prompt(prompt_path, target_date, aired_headlines(target_date), warnings)
 
-    # After the brief is complete, whoever wrote it, so a crew-drafted brief gets one too.
-    try:
-        _add_daily_paper(prompt_path, target_date, warnings)
-        _add_research_of_the_week(prompt_path, target_date, warnings)
-    except Exception as e:
-        logger.warning(f"Research story skipped: {e}")
+        editor_path = os.path.join("prompts", "editor", f"{target_date}.md")
+        if os.path.exists(editor_path):
+            _merge_editor_brief(editor_path, prompt_path, target_date, warnings)
 
-    # Anchors read our own words, not the outlets' sentences.
-    warnings += rewrite_prompt_stories(prompt_path)
+        if os.path.exists(prompt_path):
+            existing = prompt_story_headlines(prompt_path)
+            prompt_origin = f"existing prompt {prompt_path} ({len(existing)} usable stories)"
+            if len(existing) < MIN_EPISODE_STORIES:
+                logger.warning(f"{prompt_path} has only {len(existing)} usable stories; topping up from the crew.")
+                extra, rejections = _crew_verify(target_date, MAX_EPISODE_STORIES + SPARE_STORIES - len(existing),
+                                                 exclude_titles=existing)
+                if len(existing) + len(extra) < MIN_EPISODE_STORIES:
+                    return give_up(f"Only {len(existing) + len(extra)} stories available "
+                                   f"(prompt {len(existing)} + crew {len(extra)}); minimum is {MIN_EPISODE_STORIES}. No episode today.")
+                append_stories(prompt_path, extra)
+                prompt_origin += f", topped up with {len(extra)} crew-verified stories"
+                warnings.append(f"The prompt had {len(existing)} stories; {len(extra)} were added by the crew.")
+        else:
+            verified, rejections = _crew_verify(target_date, MAX_EPISODE_STORIES + SPARE_STORIES)
+            if len(verified) < MIN_EPISODE_STORIES:
+                return give_up(f"Only {len(verified)} stories passed fact-checking (minimum {MIN_EPISODE_STORIES}). No episode today.")
+            write_prompt(verified, target_date)
+            prompt_origin = f"crew-drafted prompt {prompt_path}"
+
+        # After the brief is complete, whoever wrote it, so a crew-drafted brief gets one too.
+        try:
+            _add_daily_paper(prompt_path, target_date, warnings)
+            _add_research_of_the_week(prompt_path, target_date, warnings)
+        except Exception as e:
+            logger.warning(f"Research story skipped: {e}")
+
+        # Anchors read our own words, not the outlets' sentences.
+        warnings += rewrite_prompt_stories(prompt_path)
 
     episode = _build_episode(prompt_path, target_date)
     if not episode:
@@ -338,17 +343,18 @@ def run_autonomous_crew(target_date=None, force_visuals=False):
     if force_visuals:
         downloader_args.append("--force")
     if not _run(downloader_args, "Downloading editorial visuals"):
-        warnings.append("Editorial visual download failed; stories use fallback stills.")
+        return give_up("Editorial visual validation failed.")
     episode = _build_episode(prompt_path, target_date)
     if not episode:
         return None
 
-    missing_cuts = sum(
-        1 for s in episode.get("stories", []) for c in s.get("visualCuts", [])
-        if f"/editorial/{target_date}/" not in c.get("image", "")
-    )
-    if missing_cuts:
-        warnings.append(f"{missing_cuts} visual cuts use fallback library stills instead of today's downloads.")
+    from download_daily_editorial_visuals import load_visual_memory
+    day_visuals = next((entry["assets"] for entry in load_visual_memory()["history"]
+                        if entry["date"] == target_date), [])
+    if len(day_visuals) != len(episode["stories"]):
+        return give_up("Visual provenance is incomplete.")
+    for story, asset in zip(episode["stories"], day_visuals):
+        warnings.append(f"Hero for {story['headline']} — {asset['badge']}: {asset['url']}")
 
     write_qa_summary(target_date, episode, prompt_origin, rejections, warnings)
 
