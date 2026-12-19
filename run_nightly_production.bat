@@ -44,11 +44,13 @@ REM Sync with GitHub, then see who holds %EPISODE_DATE%. Claims and releases are
 REM empty commits ("episode claim <date> by cloud|PC", "episode release <date> by ...")
 REM and git log lists the newest first, so the first match is the current holder.
 REM The cloud (.github\workflows\cloud_fallback.yml) reads them the same way.
+REM Discard any leftover uncommitted edits on auto-generated memory files so git pull never aborts.
+git checkout -- src/aibrief/data/visual_memory.json src/aibrief/data/story_memory_ledger.json >> "%LOG%" 2>&1
 git pull --no-rebase --no-edit origin main >> "%LOG%" 2>&1
 if errorlevel 1 (
-    echo [!] git pull failed: commits from GitHub, including cloud fallback memory, are not merged. >> "%LOG%"
+    echo [!] git pull failed: aborting local run so we never produce on a stale branch. >> "%LOG%"
     git merge --abort >> "%LOG%" 2>&1
-    git fetch origin main >> "%LOG%" 2>&1
+    exit /b 1
 )
 set "LAST_EVENT="
 for /f "delims=" %%e in ('git log origin/main -200 --format^=%%s ^| findstr /C:"episode claim %EPISODE_DATE% by" /C:"episode release %EPISODE_DATE% by"') do if not defined LAST_EVENT set "LAST_EVENT=%%e"
