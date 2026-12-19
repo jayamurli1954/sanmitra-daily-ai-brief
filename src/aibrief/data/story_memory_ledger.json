@@ -1,442 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "stories": [
-    {
-      "story_id": "story_20261203_bengaluru_s_isomorph_ai_grabs_3_5_m",
-      "story_chain_id": "chain_global_bengaluru_s_isomorph",
-      "headline": "Bengaluru’s Isomorph AI Grabs $3.5 Mn to Keep Vibe Coding From Breaking Production",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 91
-    },
-    {
-      "story_id": "story_20261203_gnani_ai_launches_evon_v3_5_languag",
-      "story_chain_id": "chain_global_gnani_ai_launches_ev",
-      "headline": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 91
-    },
-    {
-      "story_id": "story_20261203_cyber_security_and_quantum_warning",
-      "story_chain_id": "chain_global_cyber_security_and_q",
-      "headline": "Cyber security and quantum warning",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 84
-    },
-    {
-      "story_id": "story_20261203_after_anthropic_s_quantum_warning_u",
-      "story_chain_id": "chain_global_after_anthropic_s_qu",
-      "headline": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 79
-    },
-    {
-      "story_id": "story_20261203_tech_companies_issue_urgent_call_fo",
-      "story_chain_id": "chain_global_tech_companies_issue",
-      "headline": "Tech companies issue urgent call for advanced security over AI threat",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 73
-    },
-    {
-      "story_id": "story_20261203_perplexity_caught_an_autonomous_ai_",
-      "story_chain_id": "chain_global_perplexity_caught_an",
-      "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261203_tesla_scraps_ai4_5_chip_over_memory",
-      "story_chain_id": "chain_global_tesla_scraps_ai4_5_c",
-      "headline": "Tesla scraps AI4.5 chip over memory bandwidth issues",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261203_scaleforce_launches_matrix_os_1_0_a",
-      "story_chain_id": "chain_global_scaleforce_launches_",
-      "headline": "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/scaleforce-matrix-os-1-physical-ai-data-platform"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261203_deepinder_goyal_opens_ether_enterpr",
-      "story_chain_id": "chain_global_deepinder_goyal_open",
-      "headline": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261203_xiaomi_opens_robotics_model_that_ed",
-      "story_chain_id": "chain_global_xiaomi_opens_robotic",
-      "headline": "Xiaomi opens robotics model that edits training scenes across multiple cameras",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261203_china_s_robotaxi_push_puts_its_busi",
-      "story_chain_id": "chain_global_china_s_robotaxi_pus",
-      "headline": "China’s robotaxi push puts its business models to a new test",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261203_bengaluru_s_isomorph_ai_grabs_3_5_m",
-      "story_chain_id": "chain_global_bengaluru_s_isomorph",
-      "headline": "Bengaluru’s Isomorph AI Grabs 3.5 million dollars to Keep Vibe Coding From Breaking Production",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/z7MpwY"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261203_embodiverse_benchmarking_general_ph",
-      "story_chain_id": "chain_global_embodiverse_benchmar",
-      "headline": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.04362"
-      ],
-      "first_covered": "2026-12-03",
-      "last_major_update": "2026-12-03",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_mistral_launches_crashtral_an_ai_mo",
-      "story_chain_id": "chain_global_mistral_launches_cra",
-      "headline": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 91
-    },
-    {
-      "story_id": "story_20261204_ai_startup_cognition_valued_at_78_b",
-      "story_chain_id": "chain_global_ai_startup_cognition",
-      "headline": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261204_the_board_did_not_ask_me_to_leave_j",
-      "story_chain_id": "chain_global_the_board_did_not_as",
-      "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261204_anthropic_rises_8_closing_above_111",
-      "story_chain_id": "chain_global_anthropic_rises_8_cl",
-      "headline": "Anthropic rises 8%, closing above $111.50 debut price",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261204_devin_maker_cognition_s_valuation_s",
-      "story_chain_id": "chain_global_devin_maker_cognitio",
-      "headline": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261204_alibaba_opens_qwen4_35b_a3b_with_mu",
-      "story_chain_id": "chain_global_alibaba_opens_qwen4_",
-      "headline": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261204_tencent_formally_open_sources_hy_em",
-      "story_chain_id": "chain_global_tencent_formally_ope",
-      "headline": "Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/tencent-hy-embodied-apexio-1-0-open-source"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261204_fear_ai_could_break_encryption_send",
-      "story_chain_id": "chain_global_fear_ai_could_break_",
-      "headline": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/articleshow/136441815.cms"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261204_xiaomi_ai_glasses_pro_reportedly_ad",
-      "story_chain_id": "chain_global_xiaomi_ai_glasses_pr",
-      "headline": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/04/xiaomi-ai-glasses-pro-reportedly-adds-eye-tracking-and-50mp-camera/"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261204_poke_aurora_leads_robocurve_robodoj",
-      "story_chain_id": "chain_global_poke_aurora_leads_ro",
-      "headline": "Poke-Aurora Leads Robocurve RoboDojo-RC Tier 1 Among Tested Robot Models",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/pokebot-poke-aurora-robocurve-robodojo-rc"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261204_anthropic_rises_8_closing_above_111",
-      "story_chain_id": "chain_global_anthropic_rises_8_cl",
-      "headline": "Anthropic rises 8%, closing above 111.50 dollars debut price",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/m4fBRZ"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261204_ai_startup_cognition_valued_at_78_b",
-      "story_chain_id": "chain_global_ai_startup_cognition",
-      "headline": "AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding round",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/articleshow/136438642.cms"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_tech_giants_agree_to_10_rules_for_a",
-      "story_chain_id": "chain_global_tech_giants_agree_to",
-      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/4TDzo9"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_the_biggest_obstacle_to_runaway_ai_",
-      "story_chain_id": "chain_global_the_biggest_obstacle",
-      "headline": "The biggest obstacle to runaway AI is paying for compute",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/h3SMkm"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_vibe_coding_startups_look_to_advert",
-      "story_chain_id": "chain_global_vibe_coding_startups",
-      "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/KO3Zhl"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_puzzlemixescape_let_multimodal_larg",
-      "story_chain_id": "chain_global_puzzlemixescape_let_",
-      "headline": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.00725"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261205_bitcoin_drops_below_50_000_for_the_",
       "story_chain_id": "chain_global_bitcoin_drops_below_",
@@ -2654,6 +2219,186 @@
       ],
       "first_covered": "2026-12-17",
       "last_major_update": "2026-12-17",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261219_physis_unveils_physissilicon_world_",
+      "story_chain_id": "chain_global_physis_unveils_physi",
+      "headline": "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/physis-launches-physissilicon-world-model-power-chip-design"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261219_x_humanoid_unveils_wheeled_humanoid",
+      "story_chain_id": "chain_global_x_humanoid_unveils_w",
+      "headline": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261219_unitree_open_sources_300_hour_unifo",
+      "story_chain_id": "chain_global_unitree_open_sources",
+      "headline": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261219_deepseek_open_sources_3fs_vnext_sto",
+      "story_chain_id": "chain_global_deepseek_open_source",
+      "headline": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261219_microsoft_sued_over_technology_used",
+      "story_chain_id": "chain_global_microsoft_sued_over_",
+      "headline": "Microsoft sued over technology used in AI processing chips",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261219_anthropic_debuts_rattle_a_programmi",
+      "story_chain_id": "chain_global_anthropic_debuts_rat",
+      "headline": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261219_p_g_korea_pivots_to_bet_on_people_i",
+      "story_chain_id": "chain_global_p_g_korea_pivots_to_",
+      "headline": "P&G Korea pivots to bet on people in AI era",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://is.gd/M2Y4Bu"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261219_every_indian_ai_funding_round_of_20",
+      "story_chain_id": "chain_global_every_indian_ai_fund",
+      "headline": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://is.gd/n6MYU1"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261219_leading_google_ai_researcher_resign",
+      "story_chain_id": "chain_global_leading_google_ai_re",
+      "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/Zd2zE0"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261219_openai_says_its_researchers_often_c",
+      "story_chain_id": "chain_global_openai_says_its_rese",
+      "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/articleshow/136867779.cms"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261219_former_employees_say_openai_and_ant",
+      "story_chain_id": "chain_global_former_employees_say",
+      "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/Q0EhdO"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261219_a16z_star_martin_casado_on_why_we_s",
+      "story_chain_id": "chain_global_a16z_star_martin_cas",
+      "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/aGLBCp"
+      ],
+      "first_covered": "2026-12-19",
+      "last_major_update": "2026-12-19",
       "update_phase": "initial_break",
       "impact_score": 90
     }
