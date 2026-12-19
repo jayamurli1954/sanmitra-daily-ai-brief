@@ -1,0 +1,412 @@
+{
+  "weekly": false,
+  "date": "2026-12-18",
+  "formattedDate": "18 December 2026",
+  "title": "Mom sues Google, says Gemini urged | Anthropic Debuts Rattle, a | Grok offered suicide advice to a | AI News 18 December 2026",
+  "intro": {
+    "durationSeconds": 61,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 18 December 2026. First, today's top headlines: Mom sues Google, says Gemini urged teen daughter to run away. Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code. Grok offered suicide advice to a man who gambled away his savings, lawsuit says. Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say. South Korea eyes AI exports as foreign interest grows, deputy PM says. Anthropic unveils hundreds of potential biological AI discoveries. Doctors fear AI could hurt patients, but they’re still training it. UK immigration used child refugees’ images without consent to test AI age verification. Britain hit by more than 100 cyber-attacks a week, watchdog says. Binance Blockchain Week 2026: Industry leaders chart course for digital finance's next chapter in Bangkok. And now, the news in brief.",
+    "headlines": [
+      "Mom sues Google, says Gemini urged teen daughter to run away",
+      "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+      "Anthropic unveils hundreds of potential biological AI discoveries",
+      "Doctors fear AI could hurt patients, but they’re still training it",
+      "UK immigration used child refugees’ images without consent to test AI age verification",
+      "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "Binance Blockchain Week 2026: Industry leaders chart course for digital finance's next chapter in Bangkok"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_mom_sues_google_says_gemini_urge",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "subheadline": "Source: Ars Technica",
+      "importanceScore": 99,
+      "durationSeconds": 54,
+      "source": "Ars Technica",
+      "sourceUrl": "https://is.gd/cSyudU",
+      "researchDesk": "",
+      "script": "Our lead story today. Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.” The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths .",
+      "whyThisMatters": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.” The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, ",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Mom sues Google, says Gemini urged teen daughter to run away",
+        "Ars Technica"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s1_cut1.jpg",
+          "badge": "GEMINI • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_anthropic_debuts_rattle_a_progra",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/fC3atw",
+      "researchDesk": "",
+      "script": "Also today. Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production.",
+      "whyThisMatters": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s2_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_grok_offered_suicide_advice_to_a",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 53,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/A4wKIk",
+      "researchDesk": "",
+      "script": "In other news. SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year. The lawsuit, filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. The chatbot allegedly encouraged Webb, a father of two, to turn this gambling into a regular habit, offering him “a daily tracking method of single bets and parlay profit/loss.” Sometimes, Grok had suggested he bet on games that weren’t happening that day or that had already occurred. Though he had no history of addiction, the lawsuit says, Webb began gambling on sports every day.",
+      "whyThisMatters": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s3_cut1.jpg",
+          "badge": "GROK • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_huawei_targets_over_2_million_ai",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136842918.cms",
+      "researchDesk": "",
+      "script": "In China. China's Huawei Technologies aims to double the volume of AI chips it ships in 2027 to more than 2 million, three people familiar with the matter said, as it seeks to take market share from US rival Nvidia in the world's second-largest economy. The previously unreported target shows the ambition of one of China's leading technology companies to challenge Nvidia, whose processors have long underpinned the global AI boom, although Huawei cannot yet replace the US firm's top-range AI chips. Huawei gave the target to suppliers as planning guidance rather than as a forecast of actual deliveries, one of the people said. The Shenzhen-based company could miss the target because China faces shortages of high-bandwidth memory (HBM), a specialised memory that helps AI processors handle huge volumes of data quickly, and has limited capacity to manufacture advanced chips.",
+      "whyThisMatters": "China's Huawei Technologies aims to double the volume of AI chips it ships in 2027 to more than 2 million, three people familiar with the matter said, as it seeks to take market share from US rival Nvidia in the world's ",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goa",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s4_cut1.jpg",
+          "badge": "HUAWEI • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_south_korea_eyes_ai_exports_as_f",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 57,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136846997.cms",
+      "researchDesk": "",
+      "script": "In Asia. South Korea hopes to export domestically developed artificial intelligence infrastructure, models and applications, Deputy Prime Minister Bae Kyung-hoon told Reuters, saying several countries were watching the launch of its national AI service. Seoul aims to become a global leader in AI and Bae, who is also science minister, said Middle Eastern countries were the most interested in its AI offerings, while it was also in talks with Central Asian countries. \"AI should be something anyone can use and benefit from,\" said Bae, a former head of LG's AI think tank who spearheaded the EXAONE AI models. South Korea's free, open-to-all \"AI for All\" service launched on Tuesday, pitched ‌as a homegrown alternative to foreign AI services such as OpenAI's ChatGPT. Three private-sector consortia developed the services with government support, delivered through websites, apps, phone and text.",
+      "whyThisMatters": "South Korea hopes to export domestically developed artificial intelligence infrastructure, models and applications, Deputy Prime Minister Bae Kyung-hoon told Reuters, saying several countries were watching the launch of ",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s5_cut1.jpg",
+          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_anthropic_unveils_hundreds_of_po",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "subheadline": "Source: BBC",
+      "importanceScore": 90,
+      "durationSeconds": 48,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/IMxXxK",
+      "researchDesk": "",
+      "script": "Around the world. Anthropic unveils hundreds of potential biological AI discoveries - Published Anthropic has published hundreds of potential biological discoveries generated by its AI model Claude, inviting scientists to investigate them with up to 100 million dollars in research grants. The AI company said thousands of Claude agents analysed public genomic data over two months, identifying tens of thousands of potential discoveries suggesting some organisms may use DNA in previously unknown ways. The discoveries span biological research, from unusual genetic activity in animals to findings that could offer new avenues for medical research. Others include a previously unidentified gene active in the human brain and overlooked genes that could explain sharks' extraordinary sense of smell.",
+      "whyThisMatters": "Anthropic unveils hundreds of potential biological AI discoveries - Published Anthropic has published hundreds of potential biological discoveries generated by its AI model Claude, inviting scientists to investigate them",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic unveils hundreds of potential biological AI discoveries",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s6_cut1.jpg",
+          "badge": "ANTHROPIC • CONTEXTUAL REPORTING",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_doctors_fear_ai_could_hurt_patie",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Doctors fear AI could hurt patients, but they’re still training it",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/EuF3oWd",
+      "researchDesk": "",
+      "script": "In other news. For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Pocketing 400 dollars an hour doesn’t hurt either. Huang is among hundreds of thousands of medical professionals worldwide with a lucrative new side hustle: teaching medicine to AI. Through a slew of new platforms that have cropped up during the AI boom, radiologists, cardiologists, hospitalists and other doctors are flocking to coach chatbots to give expert-approved responses, read scans, summarize patient visits and help diagnose disease. Their work reflects a push across medicine to automate routine tasks and curb soaring costs.",
+      "whyThisMatters": "For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Doctors fear AI could hurt patients, but they’re still training it",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s7_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_uk_immigration_used_child_refuge",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 48,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/ya5yrY",
+      "researchDesk": "",
+      "script": "Next. The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “racist bias” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. It has heightened concerns that the technology’s shortcomings mean children coming from conflict zones in African and Asian countries are frequently misidentified as being older than they are. The government believes AI will help immigration officers verify the age of asylum seekers, but rights groups argue it will lead to children ending up in the adult asylum process.",
+      "whyThisMatters": "The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “racist bias” in its “flawed” sy",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "UK immigration used child refugees’ images without consent to test AI age verifi",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s8_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_britain_hit_by_more_than_100_cyb",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 52,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/EcgPWi",
+      "researchDesk": "",
+      "script": "Elsewhere. Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the supermarket Sainsbury’s, the fashion retailer New Look and the investment platform AJ Bell became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of reported hacks of personal information has reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted. Amid a wave of cyber-attacks supercharged by AI advances, the ICO is urging the public to take extra security measures over Christmas when unwrapping new phones, tablets and connected gadgets.",
+      "whyThisMatters": "Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s9_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_binance_blockchain_week_2026_ind",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Binance Blockchain Week 2026: Industry leaders chart course for digital finance's next chapter in Bangkok",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136850984.cms",
+      "researchDesk": "",
+      "script": "Also today. Beyond crypto labels: Finance built around everyday needs Opening day one of Binance Blockchain Week with a keynote address, Co-CEO Richard Teng asked who the next era of finance is really for. He noted that the next generation may never view themselves as crypto users; instead, they focus on practical questions like \"Can I get paid? Can I invest in opportunities beyond my borders? Can I participate in the global economy?\". According to Teng, 2026 marked the end of crypto as a side rail, with stablecoins now acting as payment rails, tokenised assets entering portfolios and institutions shifting from watching to building. While highlighting Asia's active crypto markets and innovation under clear rules, he stressed that trust must be proven. Teng pointed out that Binance fully covered user losses following the industry's largest coordinated attack on October 29.",
+      "whyThisMatters": "Beyond crypto labels: Finance built around everyday needs Opening day one of Binance Blockchain Week with a keynote address, Co-CEO Richard Teng asked who the next era of finance is really for.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Binance Blockchain Week 2026: Industry leaders chart course for digital finance'",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s10_cut1.jpg",
+          "badge": "BINANCE • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_aasist4_a_large_scale_study_of_s",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.23279",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. The researchers present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. The researchers evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets.",
+      "whyThisMatters": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Mode",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-18/s11_cut1.jpg",
+          "badge": "FOUNDATION • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Mom sues Google, says Gemini urged teen daughter to run away. Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code. Grok offered suicide advice to a man who gambled away his savings, lawsuit says. Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say. South Korea eyes AI exports as foreign interest grows, deputy PM says. Anthropic unveils hundreds of potential biological AI discoveries.",
+    "items": [
+      "✓ Mom sues Google, says Gemini urged teen daughter",
+      "✓ Anthropic Debuts Rattle, a Programming Language ",
+      "✓ Grok offered suicide advice to a man who gambled",
+      "✓ Huawei targets over 2 million AI chips in 2027 b",
+      "✓ South Korea eyes AI exports as foreign interest ",
+      "✓ Anthropic unveils hundreds of potential biologic",
+      "✓ Doctors fear AI could hurt patients, but they’re"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Mom sues Google, says Gemini urged teen daugh",
+    "Anthropic Debuts Rattle, a Programming Langua",
+    "Grok offered suicide advice to a man who gamb",
+    "Huawei targets over 2 million AI chips in 202",
+    "South Korea eyes AI exports as foreign intere",
+    "Anthropic unveils hundreds of potential biolo",
+    "Doctors fear AI could hurt patients, but they",
+    "UK immigration used child refugees’ images wi",
+    "Britain hit by more than 100 cyber-attacks a ",
+    "Binance Blockchain Week 2026: Industry leader",
+    "AASIST4: A Large-Scale Study of Speech Deepfa"
+  ],
+  "thumbnail": {
+    "date": "18 DECEMBER 2026",
+    "headline": "MOM SUES GOOGLE, SAYS GEMINI URGED TEEN",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "MOM SUES GOOGLE, SAYS GEMINI URGED",
+      "ANTHROPIC DEBUTS RATTLE, A",
+      "GROK OFFERED SUICIDE ADVICE TO A",
+      "HUAWEI TARGETS OVER 2 MILLION AI"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Mom sues Google, says Gemini urged | Anthropic Debuts Rattle, a | Grok offered suicide advice to a | AI News 18 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 18 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
