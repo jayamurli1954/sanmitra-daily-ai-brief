@@ -1,6 +1,6 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "stories": [
     {
       "story_id": "story_20261204_mistral_launches_crashtral_an_ai_mo",
@@ -2804,6 +2804,171 @@
       ],
       "first_covered": "2026-12-19",
       "last_major_update": "2026-12-19",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_deepseek_open_sources_3fs_vnext_sto",
+      "story_chain_id": "chain_global_deepseek_open_source",
+      "headline": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://is.gd/WFnkPQ"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 99
+    },
+    {
+      "story_id": "story_20261220_black_box_bags_500_million_dollars_",
+      "story_chain_id": "chain_global_black_box_bags_500_m",
+      "headline": "Black Box Bags 500 million dollars Data Centre Order from Global Hyperscaler in US",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/2uWxr1"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261220_artificial_chatgpt_s_origin_story_i",
+      "story_chain_id": "chain_global_artificial_chatgpt_s",
+      "headline": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/k3ztxA"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261220_deepseek_v4_1_flash_1214_vs_gpt_6_3",
+      "story_chain_id": "chain_global_deepseek_v4_1_flash_",
+      "headline": "DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://is.gd/83XtKS"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_character_ai_gets_court_approval_to",
+      "story_chain_id": "chain_global_character_ai_gets_co",
+      "headline": "Character.AI gets court approval to sell its business for 25 million dollars",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/articleshow/136807870.cms"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_hygon_launches_next_generation_dcu_",
+      "story_chain_id": "chain_global_hygon_launches_next_",
+      "headline": "Hygon Launches Next-Generation DCU-4G AI Accelerator and Supernode System Design, Begins Sampling",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://is.gd/L1C324"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_unitree_open_sources_300_hour_unifo",
+      "story_chain_id": "chain_global_unitree_open_sources",
+      "headline": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://is.gd/agzRVD"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_alibaba_s_latest_ai_release_adds_to",
+      "story_chain_id": "chain_global_alibaba_s_latest_ai_",
+      "headline": "Alibaba’s latest AI release adds to the global race for world models",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://is.gd/RVrrMM"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_bengaluru_startup_general_autonomy_",
+      "story_chain_id": "chain_global_bengaluru_startup_ge",
+      "headline": "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://is.gd/tjmbwU"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_us_states_sue_ai_companies_to_requi",
+      "story_chain_id": "chain_global_us_states_sue_ai_com",
+      "headline": "US states sue AI companies to require safety measures before release of 'high-risk' models",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/articleshow/136807220.cms"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261220_nextron_next_generation_training_en",
+      "story_chain_id": "chain_global_nextron_next_generat",
+      "headline": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.20313"
+      ],
+      "first_covered": "2026-12-20",
+      "last_major_update": "2026-12-20",
       "update_phase": "initial_break",
       "impact_score": 90
     }

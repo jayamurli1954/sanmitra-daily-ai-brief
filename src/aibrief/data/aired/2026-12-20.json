@@ -1,0 +1,433 @@
+{
+  "weekly": true,
+  "date": "2026-12-20",
+  "formattedDate": "20 December 2026",
+  "title": "This Week in AI | DeepSeek Open-Sources 3FS vnext | Black Box Bags 500 million dollars | 'Artificial,' ChatGPT's origin | Weekly Round-up 20 December 2026",
+  "intro": {
+    "durationSeconds": 20,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "This week in AI, the stories you may have missed: DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper. From the SanMitra Newsroom, this is the Weekly AI Round-up for the week ending 20 December 2026: important developments that did not make our daily briefs.",
+    "headlines": [
+      "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper",
+      "Black Box Bags 500 million dollars Data Centre Order from Global Hyperscaler in US",
+      "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?",
+      "Character.AI gets court approval to sell its business for 25 million dollars",
+      "Hygon Launches Next-Generation DCU-4G AI Accelerator and Supernode System Design, Begins Sampling",
+      "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+      "Alibaba’s latest AI release adds to the global race for world models",
+      "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
+      "US states sue AI companies to require safety measures before release of 'high-risk' models"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_deepseek_open_sources_3fs_vnext",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 99,
+      "durationSeconds": 57,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/WFnkPQ",
+      "researchDesk": "",
+      "script": "Our lead story today. DeepSeek has open-sourced vnext, the next-generation branch of its distributed storage system, the Fire-Flyer File System, known as 3FS, Pandaily reports, citing the company's GitHub repository and Chinese tech media. The code is released under the MIT license, together with a 15-page system paper describing the storage infrastructure DeepSeek runs in production. The new version adds erasure coding, a data-protection technique, along with a KVCache client built on a chunk API. In the paper, DeepSeek says its inference and training clusters handle over 100 trillion tokens each day and hold about 1 exbibyte of data spread across several 3FS deployments. Instead of depending on volatile memory to cache long-context inference, the company runs a dedicated 3FS instance of 300 nodes, supported by roughly 100 pebibytes of solid-state drives, purely for offloading key-value cache.",
+      "whyThisMatters": "DeepSeek has open-sourced vnext, the next-generation branch of its distributed storage system, the Fire-Flyer File System, known as 3FS, Pandaily reports, citing the company's GitHub repository and Chinese tech media.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s1_cut1.jpg",
+          "badge": "DEEPSEEK • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_black_box_bags_500_million_dolla",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Black Box Bags 500 million dollars Data Centre Order from Global Hyperscaler in US",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 95,
+      "durationSeconds": 51,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/2uWxr1",
+      "researchDesk": "",
+      "script": "Turning to the United States. Digital infrastructure company Black Box says it has won orders worth more than 500 million dollars , or 4,618 crore rupees , from one of the world's biggest hyperscalers, Analytics India Magazine reports. The work covers a data centre infrastructure project in the US, and the company announced the deal on December 14. According to its exchange filing, roughly 200 million dollars in interim orders and authorisations, which were already counted in the company's backlog, have now been turned into a firm contract. On top of that, the deal brings in more than 300 million dollars in new business. The order is the largest Black Box has ever received, and it reflects a long-standing relationship with the client.",
+      "whyThisMatters": "Digital infrastructure company Black Box says it has won orders worth more than $500 million, or ₹4,618 crore, from one of the world's biggest hyperscalers, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Black Box Bags 500 million dollars Data Centre Order from Global Hyperscaler in ",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s2_cut1.jpg",
+          "badge": "USA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_artificial_chatgpt_s_origin_sto",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "subheadline": "Source: NPR",
+      "importanceScore": 95,
+      "durationSeconds": 55,
+      "source": "NPR",
+      "sourceUrl": "https://is.gd/k3ztxA",
+      "researchDesk": "",
+      "script": "In other news. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy AI is reshaping our lives at such a dizzying speed that any movie on the subject might already qualify as a period piece. That's true to some extent of Luca Guadagnino's new film, Artificial. The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight. And it ends in 2023, which, given the AI-related headlines of the past few weeks alone from Nvidia becoming embroiled in scandal to Anthropic CEO Dario Amodei being named Time's Person of the Year might already sound out of date. But Guadagnino, working from a sharp script by Simon Rich, isn't aiming for up-to-the-minute.",
+      "whyThisMatters": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy AI is reshaping our lives at such a dizzying speed that any movie on the subject might already qualify as a period piece.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest ",
+        "NPR"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s3_cut1.jpg",
+          "badge": "CHATGPT • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_deepseek_v4_1_flash_1214_vs_gpt",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/83XtKS",
+      "researchDesk": "",
+      "script": "In China. DeepSeek has released V4.1 Flash-1214, an update focused on low costs and the ability to carry out long, multi-step agent tasks, TechNode reports. The new version, launched on Monday, was trained on a combination of Nvidia GPUs and Huawei Ascend 950DT chips. DeepSeek has also moved its website, app and API over to the new model.",
+      "whyThisMatters": "DeepSeek has released V4.1 Flash-1214, an update focused on low costs and the ability to carry out long, multi-step agent tasks, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two dif",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s4_cut1.jpg",
+          "badge": "DEEPSEEK • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_character_ai_gets_court_approval",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Character.AI gets court approval to sell its business for 25 million dollars",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136807870.cms",
+      "researchDesk": "",
+      "script": "Turning to India. A US bankruptcy judge on Wednesday cleared Character.AI to sell its app and chatbot business for 24.7 million dollars , The Economic Times reports. The ruling overrode objections from a higher bidder that had been barred from the auction.",
+      "whyThisMatters": "A US bankruptcy judge on Wednesday cleared Character.AI to sell its app and chatbot business for $24.7 million, The Economic Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Character.AI gets court approval to sell its business for 25 million dollars",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s5_cut1.jpg",
+          "badge": "CHARACTER.AI • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_hygon_launches_next_generation_d",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Hygon Launches Next-Generation DCU-4G AI Accelerator and Supernode System Design, Begins Sampling",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 42,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/L1C324",
+      "researchDesk": "",
+      "script": "In China. Hygon Information Technology has launched its next-generation AI accelerator, the DCU-4G, along with a supernode system design, according to a December 14 filing reported by Pandaily, citing IT Home. DCU stands for deep computing unit. The company said the product is currently being sampled by customers and adapted for its ecosystem, with engineering samples going to selected key customers and partners so they can tune hardware and software and validate real-world uses. The filing said the DCU-4G is built from multiple chiplets, smaller chips combined into one package, and keeps the series' focus on compatibility with mainstream AI computing ecosystems.",
+      "whyThisMatters": "Hygon Information Technology has launched its next-generation AI accelerator, the DCU-4G, along with a supernode system design, according to a December 14 filing reported by Pandaily, citing IT Home.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Hygon Launches Next-Generation DCU-4G AI Accelerator and Supernode System Design",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s6_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_unitree_open_sources_300_hour_un",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/agzRVD",
+      "researchDesk": "",
+      "script": "In other news. Unitree Robotics has made a large set of humanoid robot training data freely available, according to Pandaily. The company published UnifoLM-WBT-Dataset V3.0 on Hugging Face, offering more than 300 hours of real-world whole-body manipulation recordings gathered on its G1 humanoid. The release was announced in an official post from the company's robotics team on December 17. The dataset holds 25,760 demonstration episodes captured through teleoperation, meaning a human remotely guided the robot. They cover 213 tasks and over 200 objects the robot interacts with. The recordings come from eight physical settings: kitchens, bedrooms, offices, shops, restaurants, restrooms, living rooms and logistics facilities. Unitree formatted the data in LeRobot v3.0, with a separate repository for each task. That structure lets developers stream episodes for training straight from the Hugging Face Hub, rather than downloading the whole archive in one go.",
+      "whyThisMatters": "Unitree Robotics has made a large set of humanoid robot training data freely available, according to Pandaily.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s7_cut1.jpg",
+          "badge": "HUMANOID • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_alibaba_s_latest_ai_release_adds",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Alibaba’s latest AI release adds to the global race for world models",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/RVrrMM",
+      "researchDesk": "",
+      "script": "Next. Alibaba released HappyOyster 1.5 on December 15, an upgraded AI world model that lets users create digital environments and interact with them in real time, TechNode reports. The model was built by Alibaba Token Hub. It arrives as tech firms in China and the US pursue AI that can simulate environments and react to human actions.",
+      "whyThisMatters": "Alibaba released HappyOyster 1.5 on December 15, an upgraded AI world model that lets users create digital environments and interact with them in real time, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Alibaba’s latest AI release adds to the global race for world models",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s8_cut1.jpg",
+          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_bengaluru_startup_general_autono",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/tjmbwU",
+      "researchDesk": "",
+      "script": "Turning to India. Bengaluru's General Autonomy showed off a 1.43-metre two-legged robot at Shaurya Sandhya, Analytics India Magazine reports. The Indian Army has announced no plans to deploy it.",
+      "whyThisMatters": "Bengaluru's General Autonomy showed off a 1.43-metre two-legged robot at Shaurya Sandhya, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s9_cut1.jpg",
+          "badge": "BENGALURU",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_us_states_sue_ai_companies_to_re",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "US states sue AI companies to require safety measures before release of 'high-risk' models",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136807220.cms",
+      "researchDesk": "",
+      "script": "Also today. Four US states have sued AI companies seeking safety steps before high-risk models are released, The Economic Times reports. The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico said they do not oppose AI but want to shield their states from dangers posed by cutting-edge models.",
+      "whyThisMatters": "Four US states have sued AI companies seeking safety steps before high-risk models are released, The Economic Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "US states sue AI companies to require safety measures before release of 'high-ri",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s10_cut1.jpg",
+          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_nextron_next_generation_training",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "subheadline": "Source: arXiv",
+      "importanceScore": 90,
+      "durationSeconds": 149,
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.20313",
+      "researchDesk": "Research of the Week",
+      "script": "And now, our research story of the week. The cost of advancing frontier intelligence depends as much on software as on hardware. The researchers present NexTron, Physion Labs’ GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs. Existing training backends tie the scale and efficiency of training to the memory capacity of GPUs. NexTron, Physion Labs’ next-generation training engine, breaks this coupling through software. By overcoming GPU memory bottlenecks, NexTron enables intelligence to scale more efficiently within a given GPU budget, shifting the intelligence-per-dollar frontier, as shown in Fig. 1: greater intelligence, lower cost, faster iteration. The implications span the entire training cycle, from pre-training and post-training to recursive self-improvement (RSI). Greater training efficiency can reduce energy consumption and environmental impact, reshape the economics of AI development, and lower the barriers to frontier AI research. Training requires far more memory to store model states than to use them. Mixed-precision training with Adam requires 16 bytes per parameter: half-precision weights and gradients, FP32 master weights, and two FP32 optimizer moments. For trillion-parameter models, this amounts to tens of terabytes before activations. Conventional backends accommodate these states in GPU High-Bandwidth Memory (HBM) through model parallelism or sharding. Yet only a fraction of these states is needed at any given moment, and optimizer states are accessed only during parameter updates.",
+      "whyThisMatters": "The cost of advancing frontier intelligence depends as much on software as on hardware.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "NexTron: Next-Generation Training Engine for Frontier Models",
+        "arXiv"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-20/s11_cut1.jpg",
+          "badge": "FRONTIER • CONTEXTUAL REPORTING",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap this week's top stories. DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper. Black Box Bags 500 million dollars Data Centre Order from Global Hyperscaler in US. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy. DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?. Character.AI gets court approval to sell its business for 25 million dollars. Hygon Launches Next-Generation DCU-4G AI Accelerator and Supernode System Design, Begins Sampling.",
+    "items": [
+      "✓ DeepSeek Open-Sources 3FS vnext Storage Architec",
+      "✓ Black Box Bags 500 million dollars Data Centre O",
+      "✓ 'Artificial,' ChatGPT's origin story, is the yea",
+      "✓ DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are ",
+      "✓ Character.AI gets court approval to sell its bus",
+      "✓ Hygon Launches Next-Generation DCU-4G AI Acceler",
+      "✓ Unitree Open-Sources 300-Hour UnifoLM-WBT-Datase"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were the week's important developments beyond the daily headlines. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "DeepSeek Open-Sources 3FS vnext Storage Archi",
+    "Black Box Bags 500 million dollars Data Centr",
+    "'Artificial,' ChatGPT's origin story, is the ",
+    "DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: a",
+    "Character.AI gets court approval to sell its ",
+    "Hygon Launches Next-Generation DCU-4G AI Acce",
+    "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dat",
+    "Alibaba’s latest AI release adds to the globa",
+    "Bengaluru Startup General Autonomy Unveils Hu",
+    "US states sue AI companies to require safety ",
+    "NexTron: Next-Generation Training Engine for "
+  ],
+  "thumbnail": {
+    "date": "20 DECEMBER 2026",
+    "headline": "DEEPSEEK OPEN-SOURCES 3FS VNEXT STORAGE",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "DEEPSEEK OPEN-SOURCES 3FS VNEXT",
+      "BLACK BOX BAGS 500 MILLION DOLLARS",
+      "'ARTIFICIAL,' CHATGPT'S ORIGIN",
+      "DEEPSEEK V4.1 FLASH-1214 VS."
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "This Week in AI | DeepSeek Open-Sources 3FS vnext | Black Box Bags 500 million dollars | 'Artificial,' ChatGPT's origin | Weekly Round-up 20 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 20 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
