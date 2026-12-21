@@ -74,12 +74,12 @@
       "headline": "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data",
       "subheadline": "Source: Pandaily",
       "importanceScore": 99,
-      "durationSeconds": 53,
+      "durationSeconds": 54,
       "source": "Pandaily",
       "sourceUrl": "https://is.gd/pxxDvM",
       "researchDesk": "",
-      "script": "Our lead story today. X Square Robot's XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms. X Square Robot on December 17 introduced XRZero-G1, a whole-body mobile manipulation system that aims to finish task post-training without real-robot demonstrations, relying instead on data collected by people wearing a portable capture kit, Phoenix Tech reported. The company said the same post-trained policy can be deployed zero-shot onto three different robot morphologies. Code and evaluation tools are public on GitHub. The capture kit pairs a wireless visual-inertial odometry headset with two handheld tracked grippers and needs no external base stations, so operators can walk, squat and push carts in apartments or stores while recording a full-body trajectory.",
-      "whyThisMatters": "X Square Robot's XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms.",
+      "script": "Our lead story today. X Square Robot has unveiled XRZero-G1, a system for robots that move and handle objects using their whole bodies, Pandaily reports, citing Phoenix Tech. Announced on December 17, the system is designed to complete task post-training without demonstrations recorded on real robots. Instead, it learns from data gathered by people wearing a portable capture kit. The kit combines a wireless headset that tracks position through vision and motion sensors with two handheld grippers, and it requires no external base stations. That lets operators walk, crouch and push carts through homes or shops while capturing their full-body movements. The company said one post-trained policy can run zero-shot, meaning without extra training, on three different robot body types. Its code and evaluation tools are available on GitHub.",
+      "whyThisMatters": "X Square Robot has unveiled XRZero-G1, a system for robots that move and handle objects using their whole bodies, Pandaily reports, citing Phoenix Tech.",
       "sourceType": "reporting",
       "keyPoints": [
         "X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human ",
@@ -105,8 +105,8 @@
       "source": "BBC",
       "sourceUrl": "https://is.gd/rxWjKl",
       "researchDesk": "",
-      "script": "Turning to the United States. Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "whyThisMatters": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "script": "Turning to the United States. Google, which faces a record one billion dollar payment over its AI push toward children and schools, says schools may keep using its search engine even if they ban AI, the BBC reports, reversing its November position.",
+      "whyThisMatters": "Google, which faces a record one billion dollar payment over its AI push toward children and schools, says schools may keep using its search engine even if they ban AI, the BBC reports, reversing its November position.",
       "sourceType": "reporting",
       "keyPoints": [
         "Google to pay record 1 billion dollars over 'pushing' AI tools on children and s",
@@ -115,7 +115,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s2_cut1.jpg",
-          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
+          "badge": "GOOGLE • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
@@ -132,8 +132,8 @@
       "source": "TechCrunch",
       "sourceUrl": "https://is.gd/vLZvEa",
       "researchDesk": "",
-      "script": "In other news. The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "whyThisMatters": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "script": "In other news. Cognition, the company behind the AI coding agent Devin, has bought Zellic, TechCrunch reports, its second cybersecurity deal in two months.",
+      "whyThisMatters": "Cognition, the company behind the AI coding agent Devin, has bought Zellic, TechCrunch reports, its second cybersecurity deal in two months.",
       "sourceType": "reporting",
       "keyPoints": [
         "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -142,7 +142,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s3_cut1.jpg",
-          "badge": "TSMC • OFFICIAL LOGO",
+          "badge": "COGNITION AI • OFFICIAL LOGO",
           "panDirection": "panLeft"
         }
       ]
@@ -159,8 +159,8 @@
       "source": "Pandaily",
       "sourceUrl": "https://is.gd/Y041KY",
       "researchDesk": "",
-      "script": "In China. Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement. Horizon Robotics Lab on December 16 released HoloAgent-1, an embodied agent framework that puts navigation, manipulation, single-robot execution and heterogeneous multi-robot collaboration under one Robot Unified Agent setup, IT Home reported. The lab said the stack supports both simulation checks and deployment on physical robots. According to IT Home, HoloAgent-1 keeps a large model's decision loop in the loop for task planning, tool scheduling, execution checks and task control, and can revise plans from live observations and execution feedback. It also supports offline recursive self-improvement: the system reviews execution logs, finds failure causes, updates the harness and re-evaluates, aiming to raise success rates without always retraining the base model.",
-      "whyThisMatters": "Horizon Robotics Lab released HoloAgent-1, a unified robot agent framework that links navigation, manipulation and multi-robot collaboration with offline recursive self-improvement.",
+      "script": "In China. Horizon Robotics Lab has released HoloAgent-1, a framework that brings robot navigation, object manipulation, single-robot work and teamwork among different kinds of robots into one system, Pandaily reports, citing IT Home. The lab released the framework on December 16 and said it can be tested in simulation as well as run on physical robots. According to the report, a large AI model stays involved throughout, handling task planning, scheduling of tools, checking execution and overall control, and it can adjust plans based on what it observes and on feedback as tasks unfold. The framework can also improve itself offline. It studies its own execution logs, works out why tasks failed, updates its supporting setup and tests again, with the goal of lifting success rates without always retraining the underlying model.",
+      "whyThisMatters": "Horizon Robotics Lab has released HoloAgent-1, a framework that brings robot navigation, object manipulation, single-robot work and teamwork among different kinds of robots into one system, Pandaily reports, citing IT Ho",
       "sourceType": "reporting",
       "keyPoints": [
         "Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigatio",
@@ -169,7 +169,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s4_cut1.jpg",
-          "badge": "PHYSICAL AI • OFFICIAL IMAGE",
+          "badge": "HORIZON ROBOTICS • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
@@ -196,7 +196,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s5_cut1.jpg",
-          "badge": "CHARACTER.AI • OFFICIAL LOGO",
+          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
           "panDirection": "zoomIn"
         }
       ]
@@ -213,8 +213,8 @@
       "source": "The Economic Times",
       "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136809369.cms",
       "researchDesk": "",
-      "script": "Turning to India. Physical Intelligence has raised over 1.5 billion dollars in funding led by Avenir and Lux Capital at a 20.6 billion dollars valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
-      "whyThisMatters": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesd",
+      "script": "Turning to India. Robotics startup Physical Intelligence has raised more than 1.5 billion dollars at a valuation of 20.6 billion dollars , according to a source familiar with the matter cited by The Economic Times. Avenir and Lux Capital led the round. The company also unveiled a new AI model on Wednesday.",
+      "whyThisMatters": "Robotics startup Physical Intelligence has raised more than $1.5 billion at a valuation of $20.6 billion, according to a source familiar with the matter cited by The Economic Times.",
       "sourceType": "reporting",
       "keyPoints": [
         "Physical Intelligence launches new model after raising 1.5 billion dollars in ne",
@@ -223,7 +223,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s6_cut1.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "badge": "PHYSICAL AI • OFFICIAL IMAGE",
           "panDirection": "zoomOut"
         }
       ]
@@ -236,12 +236,12 @@
       "headline": "A company has been hacked and my data has been stolen",
       "subheadline": "Source: BBC",
       "importanceScore": 90,
-      "durationSeconds": 36,
+      "durationSeconds": 39,
       "source": "BBC",
       "sourceUrl": "https://is.gd/OWrLTk",
       "researchDesk": "",
-      "script": "Around the world. In the past week, a string of cyber security incidents has seen household names such as The Range , Sainsbury's and Ryanair warn customers their personal information has been compromised. That's not to mention financial firms such as AJ Bell and Hargreaves Lansdown as well as the Department of Work and Pensions (DWP) . Prime Minister Andy Burnham told MPs there had been \"more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone than in the previous six months combined\".",
-      "whyThisMatters": "In the past week, a string of cyber security incidents has seen household names such as The Range , Sainsbury's and Ryanair warn customers their personal information has been compromised.",
+      "script": "Around the world. A wave of cyber security breaches over the past week has left several well-known British brands telling customers that their personal details may have been exposed, the BBC reports. The Range, Sainsbury's and Ryanair are among the companies affected, along with the financial firms AJ Bell and Hargreaves Lansdown. The Department of Work and Pensions has also been caught up. Prime Minister Andy Burnham told MPs that the National Cyber Security Centre received more reports of AI-assisted cyber attacks in November than in the six months before it put together.",
+      "whyThisMatters": "A wave of cyber security breaches over the past week has left several well-known British brands telling customers that their personal details may have been exposed, the BBC reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "A company has been hacked and my data has been stolen",
@@ -250,7 +250,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s7_cut1.jpg",
-          "badge": "HORIZON ROBOTICS • OFFICIAL LOGO",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
           "panDirection": "panLeft"
         }
       ]
@@ -267,8 +267,8 @@
       "source": "TechNode",
       "sourceUrl": "https://is.gd/OCzOud",
       "researchDesk": "",
-      "script": "In China. Tencent on Thursday launched Hy Image 3.5 , its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 (0.03 dollars ) per image through its cloud API. The model supports text-to-image and image-to-image generation, accepts up to five reference images at a time, and retains context across multiple rounds of editing. New capabilities include generating images with transparent backgrounds, producing visually consistent image sets, and allowing users to point to specific elements for targeted edits. Tencent said Hy Image 3.5 outperformed its preview version by more than 30% in internal blind tests. The model is available through Tencent’s Yuanbao AI assistant, workplace agent WorkBuddy, and several of its creative tools, as well as Tencent Cloud’s TokenHub.",
-      "whyThisMatters": "Tencent on Thursday launched Hy Image 3.5 , its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 ($0.03) per image through its cloud API.",
+      "script": "In China. Tencent on Thursday released Hy Image 3.5, a new image generation model aimed at AI agents and professional creative work, TechNode reports. Through its cloud API, the company is charging RMB 0.20, or about 0.03, dollars for each 2K image. The model can create images from text or from other images, take as many as five reference images at once, and remember context through several rounds of edits. Additions include images with transparent backgrounds, sets of images with a consistent look, and the ability to select particular elements for precise changes. Tencent said the model beat its preview version by more than 30% in internal blind testing. It is offered through the Yuanbao AI assistant, the WorkBuddy workplace agent, several creative tools and Tencent Cloud's TokenHub.",
+      "whyThisMatters": "Tencent on Thursday released Hy Image 3.5, a new image generation model aimed at AI agents and professional creative work, TechNode reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "Tencent launches Hy Image 3.5 with 2K image generation at 0.03 dollars per image",
@@ -294,8 +294,8 @@
       "source": "TechNode",
       "sourceUrl": "https://is.gd/Y5HDio",
       "researchDesk": "",
-      "script": "Elsewhere. China has issued a national standard that will assign robots unique 20-character identification codes, establishing a unified system for tracking individual machines across industrial, service, and specialized applications. The standard will take effect on February 1, 2027. Approved by the State Administration for Market Regulation, the standard specifies how manufacturers must generate and display identification […]",
-      "whyThisMatters": "China has issued a national standard that will assign robots unique 20-character identification codes, establishing a unified system for tracking individual machines across industrial, service, and specialized applicatio",
+      "script": "Elsewhere. China has released a national standard giving each robot its own 20-character identification code, TechNode reports. The system is meant to track individual machines across industrial, service and specialized uses. Approved by the State Administration for Market Regulation, the rules set out how manufacturers must create and show these codes. The standard takes effect on February 1, 2027.",
+      "whyThisMatters": "China has released a national standard giving each robot its own 20-character identification code, TechNode reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "China introduces digital IDs for robots starting in February",
@@ -304,7 +304,7 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s9_cut1.jpg",
-          "badge": "MICROSOFT",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
@@ -317,12 +317,12 @@
       "headline": "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
       "subheadline": "Source: TechNode",
       "importanceScore": 90,
-      "durationSeconds": 24,
+      "durationSeconds": 27,
       "source": "TechNode",
       "sourceUrl": "https://is.gd/N8NVLt",
       "researchDesk": "",
-      "script": "Also today. Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy. Players can apply for a full refund through February 23, 2027. Released in August 2025, the interactive sci-fi game lets players communicate in real time with […]",
-      "whyThisMatters": "Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy.",
+      "script": "Also today. Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, is closing its first game, Whispers from the Star, for good on December 24, TechNode reports. The company pointed to a change in company policy. Players can request a full refund until February 23, 2027. The interactive science fiction game launched in August 2025 and lets players talk with a character in real time.",
+      "whyThisMatters": "Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, is closing its first game, Whispers from the Star, for good on December 24, TechNode reports.",
       "sourceType": "reporting",
       "keyPoints": [
         "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
@@ -331,8 +331,35 @@
       "visualCuts": [
         {
           "image": "aibrief/assets/editorial/2026-12-17/s10_cut1.jpg",
-          "badge": "ANTHROPIC • CONTEXTUAL REPORTING",
+          "badge": "STAR • CONTEXTUAL REPORTING",
           "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_embodied_safeworld_a_comprehensi",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 43,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.21936",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. As robots and other physical AI systems get better at sensing, predicting and acting, testing their safety before they reach the real world matters more and more. In a paper titled Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI, the researchers argue that current tests focus too narrowly on the machine itself, checking movement and physical limits. Obeying those limits, they note, does not ensure a robot causes no harm, and safety depends on the task and setting. They call for measuring whether robot actions hurt people and others affected, and built a benchmark to do so.",
+      "whyThisMatters": "As robots and other physical AI systems get better at sensing, predicting and acting, testing their safety before they reach the real world matters more and more.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodi",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-17/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
         }
       ]
     }
@@ -376,7 +403,8 @@
     "A company has been hacked and my data has bee",
     "Tencent launches Hy Image 3.5 with 2K image g",
     "China introduces digital IDs for robots start",
-    "miHoYo co-founder’s AI game Whispers from the"
+    "miHoYo co-founder’s AI game Whispers from the",
+    "Embodied-SafeWorld: A Comprehensive Benchmark"
   ],
   "thumbnail": {
     "date": "17 DECEMBER 2026",

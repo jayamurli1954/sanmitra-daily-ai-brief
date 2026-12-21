@@ -1,18 +1,18 @@
 {
   "intro": {
     "audioFile": "audio/aibrief/s0_intro.mp3",
-    "audioDurationSeconds": 76.9,
-    "sceneDurationSeconds": 78.1,
-    "durationInFrames": 2343,
+    "audioDurationSeconds": 72.84,
+    "sceneDurationSeconds": 74.04,
+    "durationInFrames": 2221,
     "title": "Intro: Today's Biggest AI Developments",
     "voice": "en-US-ChristopherNeural"
   },
-  "s1_fingpt_v3_flash_preview_released": {
-    "audioFile": "audio/aibrief/s1_s1_fingpt_v3_flash_preview_released.mp3",
-    "audioDurationSeconds": 60.77,
-    "sceneDurationSeconds": 61.97,
-    "durationInFrames": 1859,
-    "title": "Story 1: FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+  "s1_physis_unveils_physissilicon_wor": {
+    "audioFile": "audio/aibrief/s1_s1_physis_unveils_physissilicon_wor.mp3",
+    "audioDurationSeconds": 64.22,
+    "sceneDurationSeconds": 65.42,
+    "durationInFrames": 1963,
+    "title": "Story 1: Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
     "voice": "en-US-AriaNeural"
   },
   "transition_usa": {
@@ -22,20 +22,20 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
   },
-  "s2_goodfire_one_of_openai_s_safety": {
-    "audioFile": "audio/aibrief/s2_s2_goodfire_one_of_openai_s_safety.mp3",
-    "audioDurationSeconds": 12.86,
-    "sceneDurationSeconds": 14.06,
-    "durationInFrames": 422,
-    "title": "Story 2: Goodfire, one of OpenAI\u2019s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
+  "s2_microsoft_sued_over_technology_u": {
+    "audioFile": "audio/aibrief/s2_s2_microsoft_sued_over_technology_u.mp3",
+    "audioDurationSeconds": 18.46,
+    "sceneDurationSeconds": 19.66,
+    "durationInFrames": 590,
+    "title": "Story 2: Microsoft sued over technology used in AI processing chips",
     "voice": "en-US-ChristopherNeural"
   },
-  "s3_a_new_kind_of_cyberattack_is_tar": {
-    "audioFile": "audio/aibrief/s3_s3_a_new_kind_of_cyberattack_is_tar.mp3",
-    "audioDurationSeconds": 12.12,
-    "sceneDurationSeconds": 13.32,
-    "durationInFrames": 400,
-    "title": "Story 3: A new kind of cyberattack is targeting coding agents",
+  "s3_anthropic_debuts_rattle_a_progra": {
+    "audioFile": "audio/aibrief/s3_s3_anthropic_debuts_rattle_a_progra.mp3",
+    "audioDurationSeconds": 17.81,
+    "sceneDurationSeconds": 19.01,
+    "durationInFrames": 570,
+    "title": "Story 3: Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
     "voice": "en-US-AriaNeural"
   },
   "transition_china": {
@@ -45,13 +45,28 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
   },
-  "s4_bytedance_unveils_doubao_world_m": {
-    "audioFile": "audio/aibrief/s4_s4_bytedance_unveils_doubao_world_m.mp3",
-    "audioDurationSeconds": 54.19,
-    "sceneDurationSeconds": 55.39,
-    "durationInFrames": 1662,
-    "title": "Story 4: ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
+  "s4_x_humanoid_unveils_wheeled_human": {
+    "audioFile": "audio/aibrief/s4_s4_x_humanoid_unveils_wheeled_human.mp3",
+    "audioDurationSeconds": 59.52,
+    "sceneDurationSeconds": 60.72,
+    "durationInFrames": 1822,
+    "title": "Story 4: X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
     "voice": "en-US-ChristopherNeural"
+  },
+  "transition_asia": {
+    "audioFile": "",
+    "audioDurationSeconds": 0.0,
+    "sceneDurationSeconds": 2.0,
+    "durationInFrames": 60,
+    "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
+  },
+  "s5_p_g_korea_pivots_to_bet_on_peopl": {
+    "audioFile": "audio/aibrief/s5_s5_p_g_korea_pivots_to_bet_on_peopl.mp3",
+    "audioDurationSeconds": 56.06,
+    "sceneDurationSeconds": 57.26,
+    "durationInFrames": 1718,
+    "title": "Story 5: P&G Korea pivots to bet on people in AI era",
+    "voice": "en-US-AriaNeural"
   },
   "transition_india": {
     "audioFile": "",
@@ -60,67 +75,51 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
   },
-  "s5_mettle_capital_launches_335_mill": {
-    "audioFile": "audio/aibrief/s5_s5_mettle_capital_launches_335_mill.mp3",
-    "audioDurationSeconds": 13.97,
-    "sceneDurationSeconds": 15.17,
-    "durationInFrames": 455,
-    "title": "Story 5: Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
-    "voice": "en-US-AriaNeural"
-  },
-  "s6_deepfake_among_100_new_ai_terms": {
-    "audioFile": "audio/aibrief/s6_s6_deepfake_among_100_new_ai_terms.mp3",
-    "audioDurationSeconds": 9.48,
-    "sceneDurationSeconds": 10.68,
-    "durationInFrames": 320,
-    "title": "Story 6: 'Deepfake' among 100 new AI terms developed for BSL users",
+  "s6_every_indian_ai_funding_round_of": {
+    "audioFile": "audio/aibrief/s6_s6_every_indian_ai_funding_round_of.mp3",
+    "audioDurationSeconds": 54.67,
+    "sceneDurationSeconds": 55.87,
+    "durationInFrames": 1676,
+    "title": "Story 6: Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
     "voice": "en-US-ChristopherNeural"
   },
-  "s7_inspur_linked_firms_shipped_4_bi": {
-    "audioFile": "audio/aibrief/s7_s7_inspur_linked_firms_shipped_4_bi.mp3",
-    "audioDurationSeconds": 16.49,
-    "sceneDurationSeconds": 17.69,
-    "durationInFrames": 531,
-    "title": "Story 7: Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
+  "s7_leading_google_ai_researcher_res": {
+    "audioFile": "audio/aibrief/s7_s7_leading_google_ai_researcher_res.mp3",
+    "audioDurationSeconds": 55.73,
+    "sceneDurationSeconds": 56.93,
+    "durationInFrames": 1708,
+    "title": "Story 7: Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
     "voice": "en-US-AriaNeural"
   },
-  "s8_meituan_launches_tabbit_2_0_ai_b": {
-    "audioFile": "audio/aibrief/s8_s8_meituan_launches_tabbit_2_0_ai_b.mp3",
-    "audioDurationSeconds": 49.75,
-    "sceneDurationSeconds": 50.95,
-    "durationInFrames": 1529,
-    "title": "Story 8: Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
+  "s8_openai_says_its_researchers_ofte": {
+    "audioFile": "audio/aibrief/s8_s8_openai_says_its_researchers_ofte.mp3",
+    "audioDurationSeconds": 52.13,
+    "sceneDurationSeconds": 53.33,
+    "durationInFrames": 1600,
+    "title": "Story 8: OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
     "voice": "en-US-ChristopherNeural"
   },
-  "s9_action_intelligence_launches_due": {
-    "audioFile": "audio/aibrief/s9_s9_action_intelligence_launches_due.mp3",
-    "audioDurationSeconds": 52.44,
-    "sceneDurationSeconds": 53.64,
-    "durationInFrames": 1609,
-    "title": "Story 9: Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
+  "s9_former_employees_say_openai_and": {
+    "audioFile": "audio/aibrief/s9_s9_former_employees_say_openai_and.mp3",
+    "audioDurationSeconds": 53.95,
+    "sceneDurationSeconds": 55.15,
+    "durationInFrames": 1655,
+    "title": "Story 9: Former employees say OpenAI and Anthropic prioritized winning over safety",
     "voice": "en-US-AriaNeural"
   },
-  "s10_national_supercomputing_internet": {
-    "audioFile": "audio/aibrief/s10_s10_national_supercomputing_internet.mp3",
-    "audioDurationSeconds": 55.06,
-    "sceneDurationSeconds": 56.26,
-    "durationInFrames": 1688,
-    "title": "Story 10: National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research",
+  "s10_a16z_star_martin_casado_on_why_w": {
+    "audioFile": "audio/aibrief/s10_s10_a16z_star_martin_casado_on_why_w.mp3",
+    "audioDurationSeconds": 52.78,
+    "sceneDurationSeconds": 53.98,
+    "durationInFrames": 1619,
+    "title": "Story 10: a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
     "voice": "en-US-ChristopherNeural"
-  },
-  "s11_360_jepa_latent_prediction_is_al": {
-    "audioFile": "audio/aibrief/s11_s11_360_jepa_latent_prediction_is_al.mp3",
-    "audioDurationSeconds": 58.39,
-    "sceneDurationSeconds": 59.59,
-    "durationInFrames": 1788,
-    "title": "Story 11: 360\u00b0-JEPA: Latent Prediction Is All You Need",
-    "voice": "en-US-AriaNeural"
   },
   "recap": {
     "audioFile": "audio/aibrief/s_recap.mp3",
-    "audioDurationSeconds": 41.16,
-    "sceneDurationSeconds": 42.36,
-    "durationInFrames": 1271,
+    "audioDurationSeconds": 39.12,
+    "sceneDurationSeconds": 40.32,
+    "durationInFrames": 1210,
     "title": "Headlines Recap: Today's Critical Developments",
     "voice": "en-US-ChristopherNeural"
   },

@@ -1,197 +1,177 @@
 {
-  "date": "2026-12-16",
-  "dateLabel": "16 DECEMBER 2026",
+  "date": "2026-12-19",
+  "dateLabel": "19 DECEMBER 2026",
   "kicker": "BREAKING",
-  "headline": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
+  "headline": "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
   "subhead": "",
   "source": "Source: Pandaily",
-  "audioFile": "audio/aibrief/short_2026-12-16_lead.mp3",
-  "voiceFrames": 1666,
+  "audioFile": "audio/aibrief/short_2026-12-19_lead.mp3",
+  "voiceFrames": 1452,
   "endCardFrames": 75,
   "images": [
     {
-      "src": "aibrief/assets/editorial/2026-12-16/s1_cut1.jpg",
-      "label": "ADOBE FLASH • OFFICIAL LOGO"
+      "src": "aibrief/assets/editorial/2026-12-19/s1_cut1.jpg",
+      "label": "FRAMEWORK • OFFICIAL LOGO"
     }
   ],
   "cues": [
     {
-      "text": "A Beijing-based financial",
+      "text": "Chinese world-model",
       "start": 0,
-      "end": 40
+      "end": 34
     },
     {
-      "text": "AI company has unveiled",
-      "start": 40,
-      "end": 90
+      "text": "developer Physis has",
+      "start": 34,
+      "end": 70
     },
     {
-      "text": "FinGPT v3 Flash Preview,",
-      "start": 90,
-      "end": 157
+      "text": "released PhysisSilicon, an",
+      "start": 70,
+      "end": 121
     },
     {
-      "text": "a financial foundation",
-      "start": 173,
-      "end": 202
+      "text": "artificial intelligence",
+      "start": 121,
+      "end": 155
     },
     {
-      "text": "model with roughly 125",
-      "start": 202,
-      "end": 247
+      "text": "framework for designing",
+      "start": 155,
+      "end": 187
     },
     {
-      "text": "billion parameters built",
-      "start": 247,
-      "end": 312
+      "text": "chips, according to",
+      "start": 187,
+      "end": 226
     },
     {
-      "text": "for quantitative research,",
-      "start": 312,
-      "end": 352
+      "text": "Pandaily.",
+      "start": 226,
+      "end": 239
     },
     {
-      "text": "according to Pandaily,",
-      "start": 365,
-      "end": 395
+      "text": "The company says the tool",
+      "start": 257,
+      "end": 311
     },
     {
-      "text": "citing 36Kr.",
-      "start": 410,
-      "end": 455
+      "text": "cut simulated specific",
+      "start": 311,
+      "end": 350
     },
     {
-      "text": "The model was released on",
+      "text": "on-resistance by 51.7",
+      "start": 350,
+      "end": 413
+    },
+    {
+      "text": "percent for 30-volt SGT",
+      "start": 413,
+      "end": 478
+    },
+    {
+      "text": "power devices.",
       "start": 478,
-      "end": 521
+      "end": 500
     },
     {
-      "text": "December 15, and the",
-      "start": 521,
-      "end": 566
+      "text": "Physis unveiled the",
+      "start": 546,
+      "end": 572
     },
     {
-      "text": "company intends to",
-      "start": 566,
-      "end": 598
+      "text": "framework on December 18.",
+      "start": 572,
+      "end": 613
     },
     {
-      "text": "open-source it in stages.",
-      "start": 598,
-      "end": 634
+      "text": "It was built together with",
+      "start": 634,
+      "end": 685
     },
     {
-      "text": "The update is designed to",
-      "start": 671,
-      "end": 711
+      "text": "the foundry United Nova",
+      "start": 685,
+      "end": 721
     },
     {
-      "text": "strengthen the model's",
-      "start": 711,
-      "end": 740
+      "text": "Technology and SineSemi,",
+      "start": 721,
+      "end": 768
     },
     {
-      "text": "capacity to carry out",
-      "start": 740,
-      "end": 778
+      "text": "a Shanghai-based virtual",
+      "start": 779,
+      "end": 818
     },
     {
-      "text": "research, check",
-      "start": 778,
-      "end": 810
+      "text": "IDM focused on power",
+      "start": 818,
+      "end": 862
     },
     {
-      "text": "experiments and reach",
-      "start": 810,
-      "end": 848
+      "text": "semiconductors.",
+      "start": 862,
+      "end": 892
     },
     {
-      "text": "decisions independently in",
-      "start": 848,
-      "end": 899
+      "text": "The framework uses",
+      "start": 922,
+      "end": 951
     },
     {
-      "text": "complicated financial",
-      "start": 899,
-      "end": 936
+      "text": "physical world models to",
+      "start": 951,
+      "end": 994
     },
     {
-      "text": "environments.",
-      "start": 936,
-      "end": 954
+      "text": "help with the architecture",
+      "start": 994,
+      "end": 1022
     },
     {
-      "text": "Rather than training on",
-      "start": 954,
-      "end": 1027
+      "text": "and simulation of power",
+      "start": 1022,
+      "end": 1067
     },
     {
-      "text": "isolated pieces, FinGPT v3",
-      "start": 1027,
-      "end": 1100
+      "text": "semiconductor devices.",
+      "start": 1067,
+      "end": 1101
     },
     {
-      "text": "learns from entire",
-      "start": 1100,
-      "end": 1126
+      "text": "The goal is to carry",
+      "start": 1142,
+      "end": 1172
     },
     {
-      "text": "quantitative research",
-      "start": 1126,
-      "end": 1157
+      "text": "AI-generated device shapes",
+      "start": 1172,
+      "end": 1222
     },
     {
-      "text": "tasks.",
-      "start": 1157,
-      "end": 1179
+      "text": "out of simulation and into",
+      "start": 1222,
+      "end": 1270
     },
     {
-      "text": "Those span forming",
-      "start": 1211,
-      "end": 1240
-    },
-    {
-      "text": "hypotheses, handling and",
-      "start": 1240,
+      "text": "actual production.",
+      "start": 1270,
       "end": 1294
     },
     {
-      "text": "modeling data, discovering",
-      "start": 1294,
-      "end": 1335
-    },
-    {
-      "text": "factors, backtesting",
-      "start": 1335,
-      "end": 1381
-    },
-    {
-      "text": "strategies, building",
-      "start": 1381,
-      "end": 1422
-    },
-    {
-      "text": "portfolios, managing risk",
-      "start": 1422,
-      "end": 1476
-    },
-    {
-      "text": "and attributing results.",
-      "start": 1476,
-      "end": 1508
-    },
-    {
       "text": "Watch the full episode on",
-      "start": 1544,
-      "end": 1588
+      "start": 1324,
+      "end": 1372
     },
     {
       "text": "SanMitra AI News Wire.",
-      "start": 1588,
-      "end": 1634
+      "start": 1372,
+      "end": 1420
     }
   ],
   "ctaTitle": "Full episode on YouTube",
   "ctaLine": "SanMitra AI News Wire",
-  "ctaSub": "All 11 of today's AI stories"
+  "ctaSub": "All 10 of today's AI stories"
 }

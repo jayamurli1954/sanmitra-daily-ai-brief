@@ -1,577 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "stories": [
-    {
-      "story_id": "story_20261204_mistral_launches_crashtral_an_ai_mo",
-      "story_chain_id": "chain_global_mistral_launches_cra",
-      "headline": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 91
-    },
-    {
-      "story_id": "story_20261204_ai_startup_cognition_valued_at_78_b",
-      "story_chain_id": "chain_global_ai_startup_cognition",
-      "headline": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261204_the_board_did_not_ask_me_to_leave_j",
-      "story_chain_id": "chain_global_the_board_did_not_as",
-      "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261204_anthropic_rises_8_closing_above_111",
-      "story_chain_id": "chain_global_anthropic_rises_8_cl",
-      "headline": "Anthropic rises 8%, closing above $111.50 debut price",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261204_devin_maker_cognition_s_valuation_s",
-      "story_chain_id": "chain_global_devin_maker_cognitio",
-      "headline": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261204_alibaba_opens_qwen4_35b_a3b_with_mu",
-      "story_chain_id": "chain_global_alibaba_opens_qwen4_",
-      "headline": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261204_tencent_formally_open_sources_hy_em",
-      "story_chain_id": "chain_global_tencent_formally_ope",
-      "headline": "Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/tencent-hy-embodied-apexio-1-0-open-source"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261204_fear_ai_could_break_encryption_send",
-      "story_chain_id": "chain_global_fear_ai_could_break_",
-      "headline": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/articleshow/136441815.cms"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261204_xiaomi_ai_glasses_pro_reportedly_ad",
-      "story_chain_id": "chain_global_xiaomi_ai_glasses_pr",
-      "headline": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/04/xiaomi-ai-glasses-pro-reportedly-adds-eye-tracking-and-50mp-camera/"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261204_poke_aurora_leads_robocurve_robodoj",
-      "story_chain_id": "chain_global_poke_aurora_leads_ro",
-      "headline": "Poke-Aurora Leads Robocurve RoboDojo-RC Tier 1 Among Tested Robot Models",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/pokebot-poke-aurora-robocurve-robodojo-rc"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261204_anthropic_rises_8_closing_above_111",
-      "story_chain_id": "chain_global_anthropic_rises_8_cl",
-      "headline": "Anthropic rises 8%, closing above 111.50 dollars debut price",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/m4fBRZ"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261204_ai_startup_cognition_valued_at_78_b",
-      "story_chain_id": "chain_global_ai_startup_cognition",
-      "headline": "AI startup Cognition valued at 78 billion dollars in 3 billion dollars funding round",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/articleshow/136438642.cms"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_tech_giants_agree_to_10_rules_for_a",
-      "story_chain_id": "chain_global_tech_giants_agree_to",
-      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/4TDzo9"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_the_biggest_obstacle_to_runaway_ai_",
-      "story_chain_id": "chain_global_the_biggest_obstacle",
-      "headline": "The biggest obstacle to runaway AI is paying for compute",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/h3SMkm"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_vibe_coding_startups_look_to_advert",
-      "story_chain_id": "chain_global_vibe_coding_startups",
-      "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/KO3Zhl"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261204_puzzlemixescape_let_multimodal_larg",
-      "story_chain_id": "chain_global_puzzlemixescape_let_",
-      "headline": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.00725"
-      ],
-      "first_covered": "2026-12-04",
-      "last_major_update": "2026-12-04",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261205_bitcoin_drops_below_50_000_for_the_",
-      "story_chain_id": "chain_global_bitcoin_drops_below_",
-      "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261205_business_leaders_warn_ai_boom_could",
-      "story_chain_id": "chain_global_business_leaders_war",
-      "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261205_openai_tells_employees_it_must_lean",
-      "story_chain_id": "chain_global_openai_tells_employe",
-      "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261205_xiaomi_open_sources_xiaomi_robotics",
-      "story_chain_id": "chain_global_xiaomi_open_sources_",
-      "headline": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261205_bitcoin_drops_below_50_000_dollars_",
-      "story_chain_id": "chain_global_bitcoin_drops_below_",
-      "headline": "Bitcoin drops below 50,000 dollars for the first time in 2 years on fears AI will crack its encryption",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/K06ffZ"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261205_mi6_chief_warns_of_catastrophic_ris",
-      "story_chain_id": "chain_global_mi6_chief_warns_of_c",
-      "headline": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/iH25jo"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261205_ai_and_the_power_to_transform_socie",
-      "story_chain_id": "chain_global_ai_and_the_power_to_",
-      "headline": "AI and the power to transform society",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/mSrisM"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261205_last_minute_scramble_to_inject_more",
-      "story_chain_id": "chain_global_last_minute_scramble",
-      "headline": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/3a6ALw"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261205_openai_s_annualized_revenue_reporte",
-      "story_chain_id": "chain_global_openai_s_annualized_",
-      "headline": "OpenAI’s annualized revenue reportedly hovers at 50 billion dollars",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/axotne"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261205_openai_is_restricting_its_independe",
-      "story_chain_id": "chain_global_openai_is_restrictin",
-      "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/WcY5lQ"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261205_jensen_huang_s_drubbing_in_washingt",
-      "story_chain_id": "chain_global_jensen_huang_s_drubb",
-      "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/GvnUHH"
-      ],
-      "first_covered": "2026-12-05",
-      "last_major_update": "2026-12-05",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_huawei_could_make_nvidia_irrelevant",
-      "story_chain_id": "chain_global_huawei_could_make_nv",
-      "headline": "Huawei Could Make NVIDIA Irrelevant in China",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/xa2sHd"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 99
-    },
-    {
-      "story_id": "story_20261206_expanding_ai_access_for_california_",
-      "story_chain_id": "chain_global_expanding_ai_access_",
-      "headline": "Expanding AI access for California’s public servants",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/p5ENdk"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261206_deepseek_recruits_for_office_and_co",
-      "story_chain_id": "chain_global_deepseek_recruits_fo",
-      "headline": "DeepSeek recruits for office and computer-use AI agent teams",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/kHJAr9"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261206_devin_maker_cognition_s_valuation_s",
-      "story_chain_id": "chain_global_devin_maker_cognitio",
-      "headline": "Devin Maker Cognition's Valuation Soars to 78 billion dollars on Agentic Coding Boom",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/St5S9W"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_deepseek_opens_production_inference",
-      "story_chain_id": "chain_global_deepseek_opens_produ",
-      "headline": "DeepSeek opens production inference code for Huawei Ascend chips",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/I7sA6j"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_taiwan_s_gigabyte_traces_ai_servers",
-      "story_chain_id": "chain_global_taiwan_s_gigabyte_tr",
-      "headline": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/articleshow/136281801.cms"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_xpeng_plans_megawatt_charging_rollo",
-      "story_chain_id": "chain_global_xpeng_plans_megawatt",
-      "headline": "Xpeng plans megawatt charging rollout in Germany and Australia",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/18mSmj"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_deepinder_goyal_opens_ether_enterpr",
-      "story_chain_id": "chain_global_deepinder_goyal_open",
-      "headline": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/xpUoHW"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_coforge_unveils_seven_stage_adlc_pl",
-      "story_chain_id": "chain_global_coforge_unveils_seve",
-      "headline": "Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/9xSwc8"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_after_year_long_push_soket_ai_close",
-      "story_chain_id": "chain_global_after_year_long_push",
-      "headline": "After Year-Long Push, Soket AI Closes 27 million dollars Seed Funding Round",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/4vpXJc"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261206_recurloop_transformer_superposition",
-      "story_chain_id": "chain_global_recurloop_transforme",
-      "headline": "Recurloop Transformer: Superposition Across Depth and Tokens",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.03907"
-      ],
-      "first_covered": "2026-12-06",
-      "last_major_update": "2026-12-06",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261207_owning_ai_infrastructure_won_t_win_",
       "story_chain_id": "chain_global_owning_ai_infrastruc",
@@ -2971,6 +2401,186 @@
       "last_major_update": "2026-12-20",
       "update_phase": "initial_break",
       "impact_score": 90
+    },
+    {
+      "story_id": "story_20261221_china_threatens_measures_against_us",
+      "story_chain_id": "chain_global_china_threatens_meas",
+      "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 84
+    },
+    {
+      "story_id": "story_20261221_openai_faces_first_lawsuit_over_tee",
+      "story_chain_id": "chain_global_openai_faces_first_l",
+      "headline": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 79
+    },
+    {
+      "story_id": "story_20261221_deloitte_india_launches_ai_data_cen",
+      "story_chain_id": "chain_global_deloitte_india_launc",
+      "headline": "Deloitte India Launches AI Data Centre Digital Twin, Plans ₹100 Cr Investment",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 79
+    },
+    {
+      "story_id": "story_20261221_ubtech_unveils_thinker_rsi_self_imp",
+      "story_chain_id": "chain_global_ubtech_unveils_think",
+      "headline": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261221_nanjing_university_mig_group_open_s",
+      "story_chain_id": "chain_global_nanjing_university_m",
+      "headline": "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261221_taichuai_open_sources_zdtaichu5_1_4",
+      "story_chain_id": "chain_global_taichuai_open_source",
+      "headline": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261221_meituan_launches_new_xiaomei_person",
+      "story_chain_id": "chain_global_meituan_launches_new",
+      "headline": "Meituan Launches New Xiaomei Personal Agent App With AI Wallet for Budgeted Ordering",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/meituan-xiaomei-personal-agent-app-ai-wallet-budgeted-ordering"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261221_microsoft_ceo_warns_ai_could_impose",
+      "story_chain_id": "chain_global_microsoft_ceo_warns_",
+      "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 75
+    },
+    {
+      "story_id": "story_20261221_singapore_widens_megaspeed_probe_to",
+      "story_chain_id": "chain_global_singapore_widens_meg",
+      "headline": "Singapore widens Megaspeed probe to three more companies",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/technology/singapore-widens-megaspeed-probe-to-three-more-companies/articleshow/136922929.cms"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261221_ai_powered_hacking_kits_supercharge",
+      "story_chain_id": "chain_global_ai_powered_hacking_k",
+      "headline": "AI-powered hacking kits supercharge cyber criminals",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-powered-hacking-kits-supercharge-cyber-criminals/articleshow/136909654.cms"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261221_tracing_the_nvidia_gpu_smuggling_tr",
+      "story_chain_id": "chain_global_tracing_the_nvidia_g",
+      "headline": "Tracing the NVIDIA GPU Smuggling Trail",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/deep-tech/tracing-the-nvidia-gpu-smuggling-trail"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261221_openai_s_agents_had_to_optimise_chi",
+      "story_chain_id": "chain_global_openai_s_agents_had_",
+      "headline": "OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/openais-agents-had-to-optimise-chips-they-ended-up-having-a-wedding"
+      ],
+      "first_covered": "2026-12-21",
+      "last_major_update": "2026-12-21",
+      "update_phase": "initial_break",
+      "impact_score": 68
     }
   ],
   "entity_index": {}

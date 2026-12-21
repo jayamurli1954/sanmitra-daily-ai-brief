@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-19T19:04:34.463780",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 75.46/100)",
+    "score_details": {
+      "date": "2026-12-19",
+      "composite_quality_score": 75.46,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 67.83,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "CHINA",
+        "USA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 65.0,
+      "category_distribution": {
+        "government": 5,
+        "researcher": 1,
+        "robotics": 1,
+        "boardroom": 3
+      },
+      "failed_checks": [
+        "Average Source Authority 67.83 < 85.0 required",
+        "Only 2 bureaus active (minimum 3 required)",
+        "Visual diversity cap exceeded in categories: ['government', 'boardroom']"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-14T19:04:23.039632",
     "severity": "HIGH",
     "message": "Episode failed Editorial Quality Gate (Composite: 75.36/100)",

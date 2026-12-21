@@ -1,0 +1,405 @@
+{
+  "weekly": false,
+  "date": "2026-12-19",
+  "formattedDate": "19 December 2026",
+  "title": "Physis Unveils PhysisSilicon World | Microsoft sued over technology | Anthropic Debuts Rattle, a | AI News 19 December 2026",
+  "intro": {
+    "durationSeconds": 61,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 19 December 2026. First, today's top headlines: Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%. Microsoft sued over technology used in AI processing chips. Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code. X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models. P&G Korea pivots to bet on people in AI era. Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown. OpenAI says its researchers often can't tell what their AI tools decided, even on key choices. Former employees say OpenAI and Anthropic prioritized winning over safety. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse. And now, the news in brief.",
+    "headlines": [
+      "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
+      "Microsoft sued over technology used in AI processing chips",
+      "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+      "P&G Korea pivots to bet on people in AI era",
+      "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+      "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_physis_unveils_physissilicon_wor",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 99,
+      "durationSeconds": 56,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/sPbknT",
+      "researchDesk": "",
+      "script": "Our lead story today. Chinese world-model developer Physis has released PhysisSilicon, an artificial intelligence framework for designing chips, according to Pandaily. The company says the tool cut simulated specific on-resistance by 51.7 percent for 30-volt SGT power devices. Physis unveiled the framework on December 18. It was built together with the foundry United Nova Technology and SineSemi, a Shanghai-based virtual IDM focused on power semiconductors. The framework uses physical world models to help with the architecture and simulation of power semiconductor devices. The goal is to carry AI-generated device shapes out of simulation and into actual production. Physis calls it a recursive self-improvement system that sits atop its own general physical foundation model, which is also named Physis. A second-stage domain backbone, called PhysisSilicon Backbone, learns how device structures and material parameters shape electrical behavior.",
+      "whyThisMatters": "Chinese world-model developer Physis has released PhysisSilicon, an artificial intelligence framework for designing chips, according to Pandaily.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Re",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s1_cut1.jpg",
+          "badge": "FRAMEWORK • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_microsoft_sued_over_technology_u",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Microsoft sued over technology used in AI processing chips",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136870384.cms",
+      "researchDesk": "",
+      "script": "Turning to the United States. Microsoft is facing a patent lawsuit from Neural AI, the Economic Times reports. In a complaint filed Thursday, the patent holder alleges Microsoft violates three of its patents covering the use of graphics processing units for heavy AI workloads.",
+      "whyThisMatters": "Microsoft is facing a patent lawsuit from Neural AI, the Economic Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Microsoft sued over technology used in AI processing chips",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s2_cut1.jpg",
+          "badge": "REDMOND • MICROSOFT REDMOND CAMPUS",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_anthropic_debuts_rattle_a_progra",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/fC3atw",
+      "researchDesk": "",
+      "script": "In other news. Anthropic has introduced Rattle, a programming language for mathematically checking programs, Analytics India Magazine reports. It combines dependent types with AnTT, a proof assistant, and Anthropic advises against using it in production.",
+      "whyThisMatters": "Anthropic has introduced Rattle, a programming language for mathematically checking programs, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s3_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_x_humanoid_unveils_wheeled_human",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 52,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/hWjFvO",
+      "researchDesk": "",
+      "script": "In China. The Beijing Innovation Center of Humanoid Robotics, known as X-Humanoid, has introduced its third-generation general-purpose wheeled humanoid robot designed for mass production, Pandaily reports. The unveiling took place on December 19 at the company's Global Ecosystem Conference in Beijing. Alongside the robot, X-Humanoid presented a trio of core embodied AI technologies: Pelican-VL 3.0, TG-WGI and Pelican-Unify 2.0. The wheeled machine is separate from the company's two-legged Embodied TianGong 3.0 platform, and it is being pitched as a robot \"built for real work.\" It is aimed at practical industrial settings, among them factory production lines, logistics and warehouse operations, research labs and inspection of the power grid. X-Humanoid highlighted the robot's reliability, its manipulation capabilities, its ease of deployment and its scalable delivery.",
+      "whyThisMatters": "The Beijing Innovation Center of Humanoid Robotics, known as X-Humanoid, has introduced its third-generation general-purpose wheeled humanoid robot designed for mass production, Pandaily reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Emb",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s4_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_p_g_korea_pivots_to_bet_on_peopl",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "P&G Korea pivots to bet on people in AI era",
+      "subheadline": "Source: The Korea Times",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "The Korea Times",
+      "sourceUrl": "https://is.gd/M2Y4Bu",
+      "researchDesk": "",
+      "script": "In Asia. Rohini Venkateswaran, who became head of P&G Korea in August, says the company builds its future leaders by handing junior staff responsibility and chances to learn, the Korea Times reports. P&G Korea runs a two-month internship in which interns receive clearly defined assignments and are each paired with a senior colleague who supports them. Venkateswaran also hosts small-group meetings at the Seoul office, called Ro-Soon-Do-Soon, which gather six to seven employees so she can hear their views and act on their feedback. She said P&G has 65 regional offices around the world and fills more than 90 percent of its senior leadership roles through internal promotion. The average age of P&G Korea employees is in the mid-30s. The company has also held a hackathon in which younger staff pitched ideas on productivity, business challenges and solutions using AI.",
+      "whyThisMatters": "Rohini Venkateswaran, who became head of P&G Korea in August, says the company builds its future leaders by handing junior staff responsibility and chances to learn, the Korea Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "P&G Korea pivots to bet on people in AI era",
+        "The Korea Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s5_cut1.jpg",
+          "badge": "PROCTER & GAMBLE • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_every_indian_ai_funding_round_of",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/n6MYU1",
+      "researchDesk": "",
+      "script": "Turning to India. Indian AI and deep-tech startups raised about 1.87 billion dollars across 90 venture rounds in 2026, according to a tally by Analytics India Magazine. The money was heavily concentrated. Four companies, Sarvam AI, Brahma AI, Emergent and Pixxel, captured a third of the total, while the median round came in at roughly 8 million dollars , a sign that a small number of large deals dominated. Sarvam AI became India's first unicorn built on foundation models, raising 234 million dollars at a valuation of 1.5 billion dollars . Many of the deals were early-stage, with a significant share classed as seed or pre-Series A rounds. The publication also found that data centres and GPU cloud providers raised more than double the combined amount of all 90 startup rounds.",
+      "whyThisMatters": "Indian AI and deep-tech startups raised about $1.87 billion across 90 venture rounds in 2026, according to a tally by Analytics India Magazine.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed C",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s6_cut1.jpg",
+          "badge": "SARVAM AI • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_leading_google_ai_researcher_res",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/Zd2zE0",
+      "researchDesk": "",
+      "script": "Around the world. Neel Nanda, a prominent researcher at Google DeepMind, has left the company, cautioning that the artificial intelligence industry could bring about an \"AI Chernobyl,\" the Guardian reports. Nanda said he believes the sector is moving too quickly and may lose its capacity to keep track of how AI models work. He warned that the bigger worry for the industry should be a single large and dramatic incident, one that could turn both the public and regulators even more sharply against AI companies. Nanda was a lead on Google DeepMind's mechanistic interpretability team and served as a staff research scientist. He joined in 2023 and departed on Thursday. His research centered on interpretability, the broad field devoted to understanding how AI models actually function. It is an area where even the leading AI companies concede their understanding remains incomplete.",
+      "whyThisMatters": "Neel Nanda, a prominent researcher at Google DeepMind, has left the company, cautioning that the artificial intelligence industry could bring about an \"AI Chernobyl,\" the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for ",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s7_cut1.jpg",
+          "badge": "KING'S CROSS • GOOGLE DEEPMIND CAMPUS",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_openai_says_its_researchers_ofte",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136867779.cms",
+      "researchDesk": "",
+      "script": "Next. OpenAI says its own researchers frequently cannot identify what decisions its AI coding tool made, even on important matters, according to the Economic Times. In an internal survey, 94 researchers were given 540 multiple-choice questions on the actions taken by Codex, OpenAI's software-writing tool, during a recent work session. On the decisions they rated as most important, researchers who attempted an answer were right 51% of the time, compared with 33% for random guessing. OpenAI pointed out that significant results go through extra checks. Leaving out large automated jobs, research design decisions made by Codex increased 16-fold from April to November, while Codex traffic rose eightfold. Such choices can alter what an experiment is actually testing.",
+      "whyThisMatters": "OpenAI says its own researchers frequently cannot identify what decisions its AI coding tool made, even on important matters, according to the Economic Times.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "OpenAI says its researchers often can't tell what their AI tools decided, even o",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s8_cut1.jpg",
+          "badge": "MISSION BAY • OPENAI HEADQUARTERS",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_former_employees_say_openai_and",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "subheadline": "Source: NPR",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "NPR",
+      "sourceUrl": "https://is.gd/Q0EhdO",
+      "researchDesk": "",
+      "script": "Turning to the United States. Former employees allege that OpenAI and Anthropic put winning ahead of safety, NPR reports. One former Anthropic staffer says that roughly eight days before a new model launched in early 2026, the company loosened at least one element of its security standards, which are designed to stop bad actors from stealing or misusing models. According to that account, Anthropic abandoned its commitments to defend against sophisticated attackers and concentrated only on basic insider risks involving model theft. Recently filed court documents show chief executive Dario Amodei wrote in an internal document that the company only just met the security standard for the release of Opus 4. He described security as \"held together with bobby pins and duct tape,\" and said the standard had been read in a way that made it easier to satisfy.",
+      "whyThisMatters": "Former employees allege that OpenAI and Anthropic put winning ahead of safety, NPR reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "NPR"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s9_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_a16z_star_martin_casado_on_why_w",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/aGLBCp",
+      "researchDesk": "",
+      "script": "Also today. Martin Casado, a leading AI investor at Andreessen Horowitz, says cybersecurity is not among his worries about artificial intelligence, TechCrunch reports. His comments come as corporate chief information security officers contend with an increase in AI-powered attacks and grow anxious about what may follow. TechCrunch notes that the AI labs have spent billions of dollars developing, among other things, what amounts to the world's most dangerous hacker. Casado, who acknowledges he has his own list of concerns about AI, said cybersecurity in general is a genuine issue. But he argued that AI cuts both ways: it can turn anyone into a top-tier hacker, and it can equally turn anyone into a top-tier defender. On that basis, he told TechCrunch in a recent interview, he regards cybersecurity as \"a very low risk.\"",
+      "whyThisMatters": "Martin Casado, a leading AI investor at Andreessen Horowitz, says cybersecurity is not among his worries about artificial intelligence, TechCrunch reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-19/s10_cut1.jpg",
+          "badge": "TECHCRUNCH • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%. Microsoft sued over technology used in AI processing chips. Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code. X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models. P&G Korea pivots to bet on people in AI era. Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque.",
+    "items": [
+      "✓ Physis Unveils PhysisSilicon World Model Framewo",
+      "✓ Microsoft sued over technology used in AI proces",
+      "✓ Anthropic Debuts Rattle, a Programming Language ",
+      "✓ X-Humanoid Unveils Wheeled Humanoid Robot for In",
+      "✓ P&G Korea pivots to bet on people in AI era",
+      "✓ Every Indian AI Funding Round of 2026, Ranked Fr",
+      "✓ Leading Google AI researcher resigns, warning of"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Physis Unveils PhysisSilicon World Model Fram",
+    "Microsoft sued over technology used in AI pro",
+    "Anthropic Debuts Rattle, a Programming Langua",
+    "X-Humanoid Unveils Wheeled Humanoid Robot for",
+    "P&G Korea pivots to bet on people in AI era",
+    "Every Indian AI Funding Round of 2026, Ranked",
+    "Leading Google AI researcher resigns, warning",
+    "OpenAI says its researchers often can't tell ",
+    "Former employees say OpenAI and Anthropic pri",
+    "a16z star Martin Casado on why we shouldn’t f"
+  ],
+  "thumbnail": {
+    "date": "19 DECEMBER 2026",
+    "headline": "PHYSIS UNVEILS PHYSISSILICON WORLD MODEL",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "PHYSIS UNVEILS PHYSISSILICON WORLD",
+      "MICROSOFT SUED OVER TECHNOLOGY USED",
+      "ANTHROPIC DEBUTS RATTLE, A",
+      "X-HUMANOID UNVEILS WHEELED HUMANOID"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Physis Unveils PhysisSilicon World | Microsoft sued over technology | Anthropic Debuts Rattle, a | AI News 19 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 19 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
