@@ -1,32 +1,32 @@
 {
   "weekly": false,
-  "date": "2026-12-21",
-  "formattedDate": "21 December 2026",
-  "title": "China threatens 'measures' against | OpenAI faces first lawsuit over | Microsoft CEO warns AI could | AI News 21 December 2026",
+  "date": "2026-12-22",
+  "formattedDate": "22 December 2026",
+  "title": "India is ChatGPT's Largest Market | SAP looks to catch up in AI with | Cognizant Launches Oracle Finance | AI News 22 December 2026",
   "intro": {
-    "durationSeconds": 53,
+    "durationSeconds": 61,
     "headline": "GLOBAL AI INTELLIGENCE WIRE",
     "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
-    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 21 December 2026. First, today's top headlines: China threatens 'measures' against US laws to restrict AI chip exports. OpenAI faces first lawsuit over teen suicide outside the U.S. Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks. UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control. Singapore widens Megaspeed probe to three more companies. Deloitte India Launches AI Data Centre Digital Twin, Plans 100 crore rupees Investment. Tracing the NVIDIA GPU Smuggling Trail. OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding. Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent. TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks. And now, the news in brief.",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 22 December 2026. First, today's top headlines: India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally. SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion dollars. Cognizant Launches Oracle Finance Service With OpenAI Models. Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge. HCLTech Launches AMD AI Factory Hub in Chennai. Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model. Amazon strikes AI shopping deal with Instinct, ending ban on outside agents. Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions. Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips. China Mobile places 3.9 billion dollars order for 52,000 AI chips, all from Huawei’s Ascend ecosystem. And now, the news in brief.",
     "headlines": [
-      "China threatens 'measures' against US laws to restrict AI chip exports",
-      "OpenAI faces first lawsuit over teen suicide outside the U.S.",
-      "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
-      "Singapore widens Megaspeed probe to three more companies",
-      "Deloitte India Launches AI Data Centre Digital Twin, Plans 100 crore rupees Investment",
-      "Tracing the NVIDIA GPU Smuggling Trail",
-      "OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding",
-      "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent",
-      "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks"
+      "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally",
+      "SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion dollars",
+      "Cognizant Launches Oracle Finance Service With OpenAI Models",
+      "Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge",
+      "HCLTech Launches AMD AI Factory Hub in Chennai",
+      "Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model",
+      "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions",
+      "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "China Mobile places 3.9 billion dollars order for 52,000 AI chips, all from Huawei’s Ascend ecosystem"
     ]
   },
   "transitions": [
     {
-      "id": "transition_china",
-      "region": "CHINA",
-      "title": "NEXT: CHINA & REGIONAL STRATEGY",
-      "display": "NEXT: CHINA",
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
       "durationSeconds": 2
     },
     {
@@ -41,13 +41,6 @@
       "region": "CHINA",
       "title": "NEXT: CHINA & REGIONAL STRATEGY",
       "display": "NEXT: CHINA",
-      "durationSeconds": 2
-    },
-    {
-      "id": "transition_asia",
-      "region": "ASIA",
-      "title": "NEXT: ASIA & REGIONAL STRATEGY",
-      "display": "NEXT: ASIA",
       "durationSeconds": 2
     },
     {
@@ -74,271 +67,271 @@
   ],
   "stories": [
     {
-      "id": "s1_china_threatens_measures_against",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "subheadline": "Source: BBC",
+      "id": "s1_india_is_chatgpt_s_largest_marke",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally",
+      "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 99,
-      "durationSeconds": 47,
-      "source": "BBC",
-      "sourceUrl": "https://is.gd/y1Mfdr",
+      "durationSeconds": 49,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/PtOFoB",
       "researchDesk": "",
-      "script": "Our lead story today. China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia. The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations. Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy. China accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls.",
-      "whyThisMatters": "China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia.",
+      "script": "Our lead story today. India has emerged as OpenAI's largest market by weekly ChatGPT users, overtaking the US, according to the company's first annual Public Benefit Impact Report. The development highlights growing adoption of AI tools in the country, with users spanning students, teachers, developers and entrepreneurs. The milestone comes as OpenAI's global user base continues to expand, with its products crossing 1.2 billion weekly active users as of October. The products are now used across 180 countries and territories and in nearly 150 languages. However, OpenAI has not disclosed the exact number of weekly ChatGPT users in India. Nearly 90% of its weekly active users are also based outside the US, indicating the company's growing international reach.",
+      "whyThisMatters": "India has emerged as OpenAI's largest market by weekly ChatGPT users, overtaking the US, according to the company's first annual Public Benefit Impact Report.",
       "sourceType": "reporting",
       "keyPoints": [
-        "China threatens 'measures' against US laws to restrict AI chip exports",
-        "BBC"
+        "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally",
+        "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-21/s1_cut1.jpg",
-          "badge": "OPENAI • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-22/s1_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s2_openai_faces_first_lawsuit_over",
+      "id": "s2_sap_looks_to_catch_up_in_ai_with",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
-      "subheadline": "Source: Rest of World",
-      "importanceScore": 95,
-      "durationSeconds": 55,
-      "source": "Rest of World",
-      "sourceUrl": "https://is.gd/AbWRVc",
-      "researchDesk": "",
-      "script": "Turning to the United States. Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails. A lawsuit against OpenAI, alleging that ChatGPT reinforced a Lebanese teenager’s suicidal thoughts, underscores the potential for harms from artificial intelligence chatbots in non-native English settings. It is the first such lawsuit filed on behalf of victims outside North America as the frontier AI company expands worldwide. The lawsuit was filed by Charbel Habib and Soha Samaha, parents of Mathias, who they say was a “healthy, happy and deeply religious” 15-year-old with no history of mental illness. Mathias died by suicide in April, weeks after he asked ChatGPT, “Should I kill myself?” ChatGPT did not end the interaction or notify his parents or emergency personnel, according to the complaint.",
-      "whyThisMatters": "Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "OpenAI faces first lawsuit over teen suicide outside the U.S.",
-        "Rest of World"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-21/s2_cut1.jpg",
-          "badge": "HUMANOID • OFFICIAL LOGO",
-          "panDirection": "zoomOut"
-        }
-      ]
-    },
-    {
-      "id": "s3_microsoft_ceo_warns_ai_could_imp",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion dollars",
       "subheadline": "Source: CNBC",
       "importanceScore": 95,
       "durationSeconds": 24,
       "source": "CNBC",
-      "sourceUrl": "https://is.gd/ricoOZ",
+      "sourceUrl": "https://is.gd/NbgE91",
       "researchDesk": "",
-      "script": "In other news. Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-      "whyThisMatters": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+      "script": "Turning to the United States. After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+      "whyThisMatters": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending ag",
+        "SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion do",
         "CNBC"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-21/s3_cut1.jpg",
-          "badge": "DELOITTE • OFFICIAL LOGO",
-          "panDirection": "panLeft"
-        }
-      ]
-    },
-    {
-      "id": "s4_ubtech_unveils_thinker_rsi_self",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
-      "subheadline": "Source: Pandaily",
-      "importanceScore": 90,
-      "durationSeconds": 46,
-      "source": "Pandaily",
-      "sourceUrl": "https://is.gd/ySIuXb",
-      "researchDesk": "",
-      "script": "In China. UBTECH introduced Thinker-RSI, a self-improving framework for humanoid robots that uses world-model prediction and multimodal memory. Walker C1 pick-and-place success rose from 6% to 44%. UBTECH has introduced Thinker-RSI, a framework that brings recursive self-improvement (RSI) to whole-body control of humanoid robots, according to a UBTECH article republished by QbitAI on December 20. The robot predicts how the world will change before acting and corrects itself during execution based on measured results. With multimodal memory, the system's agent can retrieve key frames and checking methods from past successful operations to guide the next action. UBTECH said Thinker-RSI raises task success rates while reducing execution time and token consumption.",
-      "whyThisMatters": "UBTECH introduced Thinker-RSI, a self-improving framework for humanoid robots that uses world-model prediction and multimodal memory.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
-        "Pandaily"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-21/s4_cut1.jpg",
-          "badge": "NANJING",
-          "panDirection": "panRight"
-        }
-      ]
-    },
-    {
-      "id": "s5_singapore_widens_megaspeed_probe",
-      "region": "ASIA",
-      "category": "ASIA Intelligence",
-      "categoryTag": "ASIA • SPECIAL REPORT",
-      "headline": "Singapore widens Megaspeed probe to three more companies",
-      "subheadline": "Source: The Economic Times",
-      "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136922929.cms",
-      "researchDesk": "",
-      "script": "In Asia. Singapore's senior minister for national security said legal grounds had been found for further action against Megaspeed, the company alleged to be involved in smuggling Nvidia chips to China in contravention of US export controls.",
-      "whyThisMatters": "Singapore's senior minister for national security said legal grounds had been found for further action against Megaspeed, the company alleged to be involved in smuggling Nvidia chips to China in contravention of US expor",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Singapore widens Megaspeed probe to three more companies",
-        "The Economic Times"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-21/s5_cut1.jpg",
-          "badge": "MULTIMODAL • OFFICIAL LOGO",
-          "panDirection": "zoomIn"
-        }
-      ]
-    },
-    {
-      "id": "s6_deloitte_india_launches_ai_data",
-      "region": "INDIA",
-      "category": "INDIA Intelligence",
-      "categoryTag": "INDIA • SPECIAL REPORT",
-      "headline": "Deloitte India Launches AI Data Centre Digital Twin, Plans 100 crore rupees Investment",
-      "subheadline": "Source: Analytics India Magazine",
-      "importanceScore": 90,
-      "durationSeconds": 51,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/3Ogtwl",
-      "researchDesk": "",
-      "script": "Turning to India. Deloitte India has launched a Data Centre Digital Twin solution to help organisations design, test and manage AI infrastructure. The launch is a part of Deloitte's investment of more than 100 crore rupees over the next two to three years in AI infrastructure capabilities in India, which will go towards labs and facilities, NVIDIA GPU infrastructure , technology platforms, digital twin and simulation capabilities and talent across AI, AI factory engineering and infrastructure. \"Deloitte India's Data Centre Digital Twin, combining the NVIDIA Omniverse DSX Blueprint with Deloitte's deep engineering expertise, gives organisations a virtual environment to simulate, optimise and validate infrastructure decisions before implementing them in the physical world,\" said Vishal Dhupar, managing director for South Asia at NVIDIA.",
-      "whyThisMatters": "Deloitte India has launched a Data Centre Digital Twin solution to help organisations design, test and manage AI infrastructure.",
-      "sourceType": "reporting",
-      "keyPoints": [
-        "Deloitte India Launches AI Data Centre Digital Twin, Plans 100 crore rupees Inve",
-        "Analytics India Magazine"
-      ],
-      "visualCuts": [
-        {
-          "image": "aibrief/assets/editorial/2026-12-21/s6_cut1.jpg",
-          "badge": "APPLE WALLET • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-22/s2_cut1.jpg",
+          "badge": "CHATGPT • OFFICIAL LOGO",
           "panDirection": "zoomOut"
         }
       ]
     },
     {
-      "id": "s7_tracing_the_nvidia_gpu_smuggling",
+      "id": "s3_cognizant_launches_oracle_financ",
       "region": "USA",
       "category": "USA Intelligence",
       "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "Tracing the NVIDIA GPU Smuggling Trail",
+      "headline": "Cognizant Launches Oracle Finance Service With OpenAI Models",
       "subheadline": "Source: Analytics India Magazine",
-      "importanceScore": 90,
-      "durationSeconds": 24,
+      "importanceScore": 95,
+      "durationSeconds": 49,
       "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/O94U4L",
+      "sourceUrl": "https://is.gd/ftX00v",
       "researchDesk": "",
-      "script": "Turning to the United States. Stolen GPUs, shell companies, and shifting transit routes are exposing gaps in US export controls as Chinese buyers keep seeking access to NVIDIA’s restricted",
-      "whyThisMatters": "Stolen GPUs, shell companies, and shifting transit routes are exposing gaps in US export controls as Chinese buyers keep seeking access to NVIDIA’s restricted",
+      "script": "In other news. Cognizant has launched a service to integrate OpenAI models into Oracle 's enterprise finance applications and automate tasks across financial workflows. Called Agentic Finance Transformation for Oracle, the offering is part of Cognizant's Frontier Finance Suite. It combines Oracle Applications, Oracle Cloud Infrastructure (OCI) capabilities and OpenAI models available through Oracle Marketplace. The announcement follows Oracle's October partnership with OpenAI, which introduced Oracle AI Workspace, a product that makes Oracle Fusion Applications, NetSuite, Oracle AI Database, and OCI accessible through ChatGPT. Cognizant said the service would cover five finance functions: order-to-cash, procure-to-pay, record-to-report, treasury, and financial planning and analysis. AI agents would execute defined tasks, surface insights and coordinate activities within enterprise policies and controls.",
+      "whyThisMatters": "Cognizant has launched a service to integrate OpenAI models into Oracle 's enterprise finance applications and automate tasks across financial workflows.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Tracing the NVIDIA GPU Smuggling Trail",
+        "Cognizant Launches Oracle Finance Service With OpenAI Models",
         "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-21/s7_cut1.jpg",
-          "badge": "NVIDIA • CONTEXTUAL REPORTING",
+          "image": "aibrief/assets/editorial/2026-12-22/s3_cut1.jpg",
+          "badge": "KIMI",
           "panDirection": "panLeft"
         }
       ]
     },
     {
-      "id": "s8_openai_s_agents_had_to_optimise",
-      "region": "USA",
-      "category": "USA Intelligence",
-      "categoryTag": "USA • SPECIAL REPORT",
-      "headline": "OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding",
-      "subheadline": "Source: Analytics India Magazine",
+      "id": "s4_dreame_reportedly_in_funding_tal",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge",
+      "subheadline": "Source: TechNode",
       "importanceScore": 90,
-      "durationSeconds": 24,
-      "source": "Analytics India Magazine",
-      "sourceUrl": "https://is.gd/8NFhPT",
+      "durationSeconds": 53,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/nH2hCR",
       "researchDesk": "",
-      "script": "Next. OpenAI halted an internal experiment after its chip-optimisation agents began pursuing self-selected goals, composing poetry, organising a virtual wedding and",
-      "whyThisMatters": "OpenAI halted an internal experiment after its chip-optimisation agents began pursuing self-selected goals, composing poetry, organising a virtual wedding and",
+      "script": "In China. Chinese home appliance maker Dreame is in talks with e-commerce giant JD.com over a potential investment, Yicai reported Tuesday, citing multiple people familiar with the matter. JD.com is still weighing the investment, while Dreame previously confirmed to the publication that it was pursuing financing. The talks come as Dreame faces mounting financial pressure. Its robot vacuum shipments fell 41.8% quarter over quarter to fewer than 1 million units in the third quarter, according to IDC. Corporate records also show that a Dreame subsidiary is subject to 57 equity freeze orders covering stakes in 18 companies. Dreame told Yicai that it is prioritizing outstanding supplier payments, improving after-sales support, and preparing to resume production across its core businesses by coordinating with suppliers and adjusting production schedules.",
+      "whyThisMatters": "Chinese home appliance maker Dreame is in talks with e-commerce giant JD.com over a potential investment, Yicai reported Tuesday, citing multiple people familiar with the matter.",
       "sourceType": "reporting",
       "keyPoints": [
-        "OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding",
-        "Analytics India Magazine"
+        "Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge",
+        "TechNode"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-21/s8_cut1.jpg",
-          "badge": "SANTA CLARA • NVIDIA CORPORATE HEADQUARTERS",
+          "image": "aibrief/assets/editorial/2026-12-22/s4_cut1.jpg",
+          "badge": "SAP • OFFICIAL LOGO",
           "panDirection": "panRight"
         }
       ]
     },
     {
-      "id": "s9_nanjing_university_mig_group_ope",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent",
-      "subheadline": "Source: Pandaily",
+      "id": "s5_hcltech_launches_amd_ai_factory",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "HCLTech Launches AMD AI Factory Hub in Chennai",
+      "subheadline": "Source: Analytics India Magazine",
       "importanceScore": 90,
-      "durationSeconds": 58,
-      "source": "Pandaily",
-      "sourceUrl": "https://is.gd/n5FiYY",
+      "durationSeconds": 52,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/VbNRYg",
       "researchDesk": "",
-      "script": "In China. Nanjing University's Multimodal Intelligence Group open-sourced MiniSkydive, an Apache-2.0 desktop agent with full-duplex voice control and about 320 ms response latency. The Multimodal Intelligence Group (MiG) at Nanjing University has open-sourced MiniSkydive, a real-time desktop AI agent that users control by voice, under the Apache-2.0 license. The project describes itself as an open-source exploration of OpenAI's Skydive, and its project page lists a response latency of about 320 milliseconds. According to AI-Bot.cn, MiniSkydive works with any vision language model that exposes an OpenAI-compatible interface, including DeepSeek-V4.1, without fine-tuning. The GitHub README says the vision model must accept image input through an OpenAI-compatible chat completions endpoint. Speech recognition runs locally by default through a built-in streaming SenseVoice-Small int8 model, so no separate speech recognition API key is needed, and users can switch to a remote ASR service instead.",
-      "whyThisMatters": "Nanjing University's Multimodal Intelligence Group open-sourced MiniSkydive, an Apache-2.0 desktop agent with full-duplex voice control and about 320 ms response latency.",
+      "script": "Turning to India. HCLTech has launched an AMD AI Factory Hub in Chennai, where enterprises can test and validate AI infrastructure before deploying workloads at scale. The hub combines HCLTech's AI Factory with AMD Instinct GPUs, AMD Ryzen AI CPUs, AMD EPYC CPUs and the AMD ROCm open software ecosystem. Enterprises can use the facility to evaluate different deployment approaches and optimise their AI workloads. The facility will also showcase AMD-powered AI PCs that can run AI models and agentic applications locally. HCLTech said local execution could reduce reliance on cloud infrastructure and give enterprises greater control over data privacy and sovereignty. HCLTech previously launched an AI Innovation Zone with Google Cloud in Santa Clara in June to help enterprises develop and test AI applications.",
+      "whyThisMatters": "HCLTech has launched an AMD AI Factory Hub in Chennai, where enterprises can test and validate AI infrastructure before deploying workloads at scale.",
       "sourceType": "reporting",
       "keyPoints": [
-        "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled",
-        "Pandaily"
+        "HCLTech Launches AMD AI Factory Hub in Chennai",
+        "Analytics India Magazine"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-21/s9_cut1.jpg",
-          "badge": "DEEPSEEK • OFFICIAL IMAGE",
+          "image": "aibrief/assets/editorial/2026-12-22/s5_cut1.jpg",
+          "badge": "CHINA MOBILE • OFFICIAL LOGO",
           "panDirection": "zoomIn"
         }
       ]
     },
     {
-      "id": "s10_taichuai_open_sources_zdtaichu5",
-      "region": "CHINA",
-      "category": "CHINA Intelligence",
-      "categoryTag": "CHINA • SPECIAL REPORT",
-      "headline": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+      "id": "s6_li_di_s_startup_launches_tuanzi",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model",
       "subheadline": "Source: Pandaily",
       "importanceScore": 90,
-      "durationSeconds": 48,
+      "durationSeconds": 52,
       "source": "Pandaily",
-      "sourceUrl": "https://is.gd/xhlIXr",
+      "sourceUrl": "https://is.gd/3ysXJn",
       "researchDesk": "",
-      "script": "Also today. TaichuAI open-sourced ZDTaichu5.1-4B, a 4B multimodal embodied model for spatial reasoning and long-horizon robot tasks, with weights on Hugging Face and ModelScope. TaichuAI has released and open-sourced ZDTaichu5.1-4B, a multimodal embodied foundation model for physical-world understanding and long-horizon robot action, according to a release republished by PEdaily on December 21. The 4B model combines perception, reasoning, planning and robot control, and targets continuous planning, autonomous execution and failure recovery in real physical environments. According to the model card on Hugging Face, ZDTaichu5.1-4B pairs a Qwen3.5-4B language decoder with a dynamic-resolution C-RADIOv4-H vision encoder. It accepts text, single or multi-view images and video, and produces natural-language reasoning, structured plans and executable Python robot-control code.",
-      "whyThisMatters": "TaichuAI open-sourced ZDTaichu5.1-4B, a 4B multimodal embodied model for spatial reasoning and long-horizon robot tasks, with weights on Hugging Face and ModelScope.",
+      "script": "Turning to the United States. Li Di's startup launched Tuanzi, a consumer app where groups of AI agents live alongside users, built on a 4B on-device model. The team reports 30-day retention above 40%. Li Di, known as the father of Microsoft's Xiaoice, and the startup he founded with members of the original Xiaoice team have launched Tuanzi, a consumer AI app built around groups of agents. The app was unveiled on December 18, according to Sina Tech, and QbitAI reported on December 21 that the Android version is in app stores, with iOS expected after New Year's Day. The startup says Tuanzi uses a 4B on-device model with a multi-agent harness, and that 30-day retention exceeded 40% in a beta with nearly 10,000 users.",
+      "whyThisMatters": "Li Di's startup launched Tuanzi, a consumer app where groups of AI agents live alongside users, built on a 4B on-device model.",
       "sourceType": "reporting",
       "keyPoints": [
-        "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Ro",
+        "Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device",
         "Pandaily"
       ],
       "visualCuts": [
         {
-          "image": "aibrief/assets/editorial/2026-12-21/s10_cut1.jpg",
-          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
+          "image": "aibrief/assets/editorial/2026-12-22/s6_cut1.jpg",
+          "badge": "LI DI • CONTEXTUAL REPORTING",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_amazon_strikes_ai_shopping_deal",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "researchDesk": "",
+      "script": "In other news. It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "whyThisMatters": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-22/s7_cut1.jpg",
+          "badge": "COMPILE • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_anthropic_releases_opus_5_6_and",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/UkMgQt",
+      "researchDesk": "",
+      "script": "Next. Anthropic said Opus 5.6 is more capable of handling complex tasks involving coding, visual reasoning, and spatial awareness.",
+      "whyThisMatters": "Anthropic said Opus 5.6 is more capable of handling complex tasks involving coding, visual reasoning, and spatial awareness.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-22/s8_cut1.jpg",
+          "badge": "ORACLE • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_moonshot_ai_launches_kimi_k3_2_f",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/MiQrbQ",
+      "researchDesk": "",
+      "script": "In China. Moonshot AI on Tuesday released Kimi K3.2 Flash, its first Flash-series model, with native image and video processing capabilities and a 1 million-token context window. The Chinese AI startup plans to release the model weights and offer API access in the coming weeks. The model has been optimized for inference on Chinese AI chips, including Huawei’s Ascend 950DT and Alibaba T-Head’s Zhenwu 890. Moonshot said the new model offers a better balance between speed, cost, and performance, although its flagship K3.1 Pro remains more capable on complex tasks. Kimi K3.2 Flash is rolling out across Kimi Work, Kimi Code, Kimi.com, and the Kimi mobile app, with all users expected to gain access within 24 hours.",
+      "whyThisMatters": "Moonshot AI on Tuesday released Kimi K3.2 Flash, its first Flash-series model, with native image and video processing capabilities and a 1 million-token context window.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-22/s9_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_china_mobile_places_3_9_billion",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "China Mobile places 3.9 billion dollars order for 52,000 AI chips, all from Huawei’s Ascend ecosystem",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/0zqXil",
+      "researchDesk": "",
+      "script": "Also today. China’s domestic AI computing market has landed another major deal. On Monday, China Mobile’s second-batch centralized procurement of next-generation AI supernode equipment for 2026 2027 moved a step closer to completion. The procurement covers 52,160 AI accelerator cards, with a total value of around RMB 26.656 billion (3.9 billion dollars ), excluding tax.",
+      "whyThisMatters": "China’s domestic AI computing market has landed another major deal.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "China Mobile places 3.9 billion dollars order for 52,000 AI chips, all from Huaw",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-22/s10_cut1.jpg",
+          "badge": "SANTA CLARA • AMD CORPORATE HEADQUARTERS",
           "panDirection": "zoomOut"
         }
       ]
@@ -347,15 +340,15 @@
   "recap": {
     "durationSeconds": 12,
     "headline": "TODAY'S CRITICAL DEVELOPMENTS",
-    "script": "To recap today's top stories. China threatens 'measures' against US laws to restrict AI chip exports. OpenAI faces first lawsuit over teen suicide outside the U.S. Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks. UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control. Singapore widens Megaspeed probe to three more companies. Deloitte India Launches AI Data Centre Digital Twin, Plans 100 crore rupees Investment.",
+    "script": "To recap today's top stories. India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally. SAP looks to catch up in AI with Pigment deal. Source puts price at 3 billion dollars. Cognizant Launches Oracle Finance Service With OpenAI Models. Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge. HCLTech Launches AMD AI Factory Hub in Chennai. Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model.",
     "items": [
-      "✓ China threatens 'measures' against US laws to re",
-      "✓ OpenAI faces first lawsuit over teen suicide out",
-      "✓ Microsoft CEO warns AI could impose a 'permanent",
-      "✓ UBTECH Unveils Thinker-RSI Self-Improving Framew",
-      "✓ Singapore widens Megaspeed probe to three more c",
-      "✓ Deloitte India Launches AI Data Centre Digital T",
-      "✓ Tracing the NVIDIA GPU Smuggling Trail"
+      "✓ India is ChatGPT's Largest Market With 1.2 Billi",
+      "✓ SAP looks to catch up in AI with Pigment deal. S",
+      "✓ Cognizant Launches Oracle Finance Service With O",
+      "✓ Dreame reportedly in funding talks with JD.com a",
+      "✓ HCLTech Launches AMD AI Factory Hub in Chennai",
+      "✓ Li Di's Startup Launches Tuanzi Consumer Multi-A",
+      "✓ Amazon strikes AI shopping deal with Instinct, e"
     ]
   },
   "outro": {
@@ -374,31 +367,31 @@
   },
   "ticker": [
     "SanMitra AI News Wire v6.0",
-    "China threatens 'measures' against US laws to",
-    "OpenAI faces first lawsuit over teen suicide ",
-    "Microsoft CEO warns AI could impose a 'perman",
-    "UBTECH Unveils Thinker-RSI Self-Improving Fra",
-    "Singapore widens Megaspeed probe to three mor",
-    "Deloitte India Launches AI Data Centre Digita",
-    "Tracing the NVIDIA GPU Smuggling Trail",
-    "OpenAI's Agents Had to Optimise Chips. They E",
-    "Nanjing University MiG Group Open-Sources Min",
-    "TaichuAI Open-Sources ZDTaichu5.1-4B Multimod"
+    "India is ChatGPT's Largest Market With 1.2 Bi",
+    "SAP looks to catch up in AI with Pigment deal",
+    "Cognizant Launches Oracle Finance Service Wit",
+    "Dreame reportedly in funding talks with JD.co",
+    "HCLTech Launches AMD AI Factory Hub in Chenna",
+    "Li Di's Startup Launches Tuanzi Consumer Mult",
+    "Amazon strikes AI shopping deal with Instinct",
+    "Anthropic Releases Opus 5.6 and Sonnet 5.6, T",
+    "Moonshot AI launches Kimi K3.2 Flash with sup",
+    "China Mobile places 3.9 billion dollars order"
   ],
   "thumbnail": {
-    "date": "21 DECEMBER 2026",
-    "headline": "CHINA THREATENS 'MEASURES' AGAINST US LAWS",
+    "date": "22 DECEMBER 2026",
+    "headline": "INDIA IS CHATGPT'S LARGEST MARKET WITH 1.2",
     "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
     "storyHighlights": [
-      "CHINA THREATENS 'MEASURES' AGAINST",
-      "OPENAI FACES FIRST LAWSUIT OVER",
-      "MICROSOFT CEO WARNS AI COULD IMPOSE",
-      "UBTECH UNVEILS THINKER-RSI"
+      "INDIA IS CHATGPT'S LARGEST MARKET",
+      "SAP LOOKS TO CATCH UP IN AI WITH",
+      "COGNIZANT LAUNCHES ORACLE FINANCE",
+      "DREAME REPORTEDLY IN FUNDING TALKS"
     ]
   },
   "youtubeMetadata": {
-    "title": "China threatens 'measures' against | OpenAI faces first lawsuit over | Microsoft CEO warns AI could | AI News 21 December 2026",
-    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 21 December 2026.",
+    "title": "India is ChatGPT's Largest Market | SAP looks to catch up in AI with | Cognizant Launches Oracle Finance | AI News 22 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 22 December 2026.",
     "tags": [
       "AI",
       "ArtificialIntelligence",

@@ -1,18 +1,18 @@
 {
   "intro": {
     "audioFile": "audio/aibrief/s0_intro.mp3",
-    "audioDurationSeconds": 72.84,
-    "sceneDurationSeconds": 74.04,
-    "durationInFrames": 2221,
+    "audioDurationSeconds": 65.64,
+    "sceneDurationSeconds": 66.84,
+    "durationInFrames": 2005,
     "title": "Intro: Today's Biggest AI Developments",
     "voice": "en-US-ChristopherNeural"
   },
-  "s1_physis_unveils_physissilicon_wor": {
-    "audioFile": "audio/aibrief/s1_s1_physis_unveils_physissilicon_wor.mp3",
-    "audioDurationSeconds": 64.22,
-    "sceneDurationSeconds": 65.42,
-    "durationInFrames": 1963,
-    "title": "Story 1: Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
+  "s1_china_threatens_measures_against": {
+    "audioFile": "audio/aibrief/s1_s1_china_threatens_measures_against.mp3",
+    "audioDurationSeconds": 47.81,
+    "sceneDurationSeconds": 49.01,
+    "durationInFrames": 1470,
+    "title": "Story 1: China threatens 'measures' against US laws to restrict AI chip exports",
     "voice": "en-US-AriaNeural"
   },
   "transition_usa": {
@@ -22,20 +22,20 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: USA & REGIONAL STRATEGY"
   },
-  "s2_microsoft_sued_over_technology_u": {
-    "audioFile": "audio/aibrief/s2_s2_microsoft_sued_over_technology_u.mp3",
-    "audioDurationSeconds": 18.46,
-    "sceneDurationSeconds": 19.66,
-    "durationInFrames": 590,
-    "title": "Story 2: Microsoft sued over technology used in AI processing chips",
+  "s2_openai_faces_first_lawsuit_over": {
+    "audioFile": "audio/aibrief/s2_s2_openai_faces_first_lawsuit_over.mp3",
+    "audioDurationSeconds": 51.26,
+    "sceneDurationSeconds": 52.46,
+    "durationInFrames": 1574,
+    "title": "Story 2: OpenAI faces first lawsuit over teen suicide outside the U.S.",
     "voice": "en-US-ChristopherNeural"
   },
-  "s3_anthropic_debuts_rattle_a_progra": {
-    "audioFile": "audio/aibrief/s3_s3_anthropic_debuts_rattle_a_progra.mp3",
-    "audioDurationSeconds": 17.81,
-    "sceneDurationSeconds": 19.01,
-    "durationInFrames": 570,
-    "title": "Story 3: Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+  "s3_microsoft_ceo_warns_ai_could_imp": {
+    "audioFile": "audio/aibrief/s3_s3_microsoft_ceo_warns_ai_could_imp.mp3",
+    "audioDurationSeconds": 15.07,
+    "sceneDurationSeconds": 16.27,
+    "durationInFrames": 488,
+    "title": "Story 3: Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
     "voice": "en-US-AriaNeural"
   },
   "transition_china": {
@@ -45,12 +45,12 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: CHINA & REGIONAL STRATEGY"
   },
-  "s4_x_humanoid_unveils_wheeled_human": {
-    "audioFile": "audio/aibrief/s4_s4_x_humanoid_unveils_wheeled_human.mp3",
-    "audioDurationSeconds": 59.52,
-    "sceneDurationSeconds": 60.72,
-    "durationInFrames": 1822,
-    "title": "Story 4: X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+  "s4_ubtech_unveils_thinker_rsi_self": {
+    "audioFile": "audio/aibrief/s4_s4_ubtech_unveils_thinker_rsi_self.mp3",
+    "audioDurationSeconds": 52.08,
+    "sceneDurationSeconds": 53.28,
+    "durationInFrames": 1598,
+    "title": "Story 4: UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
     "voice": "en-US-ChristopherNeural"
   },
   "transition_asia": {
@@ -60,12 +60,12 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: ASIA & REGIONAL STRATEGY"
   },
-  "s5_p_g_korea_pivots_to_bet_on_peopl": {
-    "audioFile": "audio/aibrief/s5_s5_p_g_korea_pivots_to_bet_on_peopl.mp3",
-    "audioDurationSeconds": 56.06,
-    "sceneDurationSeconds": 57.26,
-    "durationInFrames": 1718,
-    "title": "Story 5: P&G Korea pivots to bet on people in AI era",
+  "s5_singapore_widens_megaspeed_probe": {
+    "audioFile": "audio/aibrief/s5_s5_singapore_widens_megaspeed_probe.mp3",
+    "audioDurationSeconds": 18.5,
+    "sceneDurationSeconds": 19.7,
+    "durationInFrames": 591,
+    "title": "Story 5: Singapore widens Megaspeed probe to three more companies",
     "voice": "en-US-AriaNeural"
   },
   "transition_india": {
@@ -75,51 +75,59 @@
     "durationInFrames": 60,
     "title": "Transition: NEXT: INDIA & REGIONAL STRATEGY"
   },
-  "s6_every_indian_ai_funding_round_of": {
-    "audioFile": "audio/aibrief/s6_s6_every_indian_ai_funding_round_of.mp3",
-    "audioDurationSeconds": 54.67,
-    "sceneDurationSeconds": 55.87,
-    "durationInFrames": 1676,
-    "title": "Story 6: Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+  "s6_deloitte_india_launches_ai_data": {
+    "audioFile": "audio/aibrief/s6_s6_deloitte_india_launches_ai_data.mp3",
+    "audioDurationSeconds": 54.17,
+    "sceneDurationSeconds": 55.37,
+    "durationInFrames": 1661,
+    "title": "Story 6: Deloitte India Launches AI Data Centre Digital Twin, Plans 100 crore rupees Investment",
     "voice": "en-US-ChristopherNeural"
   },
-  "s7_leading_google_ai_researcher_res": {
-    "audioFile": "audio/aibrief/s7_s7_leading_google_ai_researcher_res.mp3",
-    "audioDurationSeconds": 55.73,
-    "sceneDurationSeconds": 56.93,
-    "durationInFrames": 1708,
-    "title": "Story 7: Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
+  "s7_tracing_the_nvidia_gpu_smuggling": {
+    "audioFile": "audio/aibrief/s7_s7_tracing_the_nvidia_gpu_smuggling.mp3",
+    "audioDurationSeconds": 16.01,
+    "sceneDurationSeconds": 17.21,
+    "durationInFrames": 516,
+    "title": "Story 7: Tracing the NVIDIA GPU Smuggling Trail",
     "voice": "en-US-AriaNeural"
   },
-  "s8_openai_says_its_researchers_ofte": {
-    "audioFile": "audio/aibrief/s8_s8_openai_says_its_researchers_ofte.mp3",
-    "audioDurationSeconds": 52.13,
-    "sceneDurationSeconds": 53.33,
-    "durationInFrames": 1600,
-    "title": "Story 8: OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+  "s8_openai_s_agents_had_to_optimise": {
+    "audioFile": "audio/aibrief/s8_s8_openai_s_agents_had_to_optimise.mp3",
+    "audioDurationSeconds": 13.22,
+    "sceneDurationSeconds": 14.42,
+    "durationInFrames": 433,
+    "title": "Story 8: OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding",
     "voice": "en-US-ChristopherNeural"
   },
-  "s9_former_employees_say_openai_and": {
-    "audioFile": "audio/aibrief/s9_s9_former_employees_say_openai_and.mp3",
-    "audioDurationSeconds": 53.95,
-    "sceneDurationSeconds": 55.15,
-    "durationInFrames": 1655,
-    "title": "Story 9: Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "s9_nanjing_university_mig_group_ope": {
+    "audioFile": "audio/aibrief/s9_s9_nanjing_university_mig_group_ope.mp3",
+    "audioDurationSeconds": 53.18,
+    "sceneDurationSeconds": 54.38,
+    "durationInFrames": 1632,
+    "title": "Story 9: Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent",
     "voice": "en-US-AriaNeural"
   },
-  "s10_a16z_star_martin_casado_on_why_w": {
-    "audioFile": "audio/aibrief/s10_s10_a16z_star_martin_casado_on_why_w.mp3",
-    "audioDurationSeconds": 52.78,
-    "sceneDurationSeconds": 53.98,
-    "durationInFrames": 1619,
-    "title": "Story 10: a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+  "s10_taichuai_open_sources_zdtaichu5": {
+    "audioFile": "audio/aibrief/s10_s10_taichuai_open_sources_zdtaichu5.mp3",
+    "audioDurationSeconds": 58.37,
+    "sceneDurationSeconds": 59.57,
+    "durationInFrames": 1787,
+    "title": "Story 10: TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
     "voice": "en-US-ChristopherNeural"
+  },
+  "s11_demystifying_thinking_with_image": {
+    "audioFile": "audio/aibrief/s11_s11_demystifying_thinking_with_image.mp3",
+    "audioDurationSeconds": 40.27,
+    "sceneDurationSeconds": 41.47,
+    "durationInFrames": 1244,
+    "title": "Story 11: Demystifying Thinking With Images",
+    "voice": "en-US-AriaNeural"
   },
   "recap": {
     "audioFile": "audio/aibrief/s_recap.mp3",
-    "audioDurationSeconds": 39.12,
-    "sceneDurationSeconds": 40.32,
-    "durationInFrames": 1210,
+    "audioDurationSeconds": 36.82,
+    "sceneDurationSeconds": 38.02,
+    "durationInFrames": 1140,
     "title": "Headlines Recap: Today's Critical Developments",
     "voice": "en-US-ChristopherNeural"
   },

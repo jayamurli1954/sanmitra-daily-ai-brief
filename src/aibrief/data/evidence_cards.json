@@ -1,147 +1,111 @@
 {
-  "s1_physis_unveils_physissilicon_wor": [
-    {
-      "type": "reported",
-      "text": "Chinese world-model developer Physis has released PhysisSilicon, an artificial intelligence framework for designing chips, according to Pandaily.",
-      "highlight": "PhysisSilicon, an artificial intelligence framework for designing chips, according to Pandaily",
-      "source": "Pandaily",
-      "start": 2.1,
-      "end": 7.6
-    },
-    {
-      "type": "stat",
-      "shown": "51.7%",
-      "label": "for 30-volt SGT power devices",
-      "start": 14.86,
-      "end": 20.36
-    }
-  ],
-  "s2_microsoft_sued_over_technology_u": [],
-  "s3_anthropic_debuts_rattle_a_progra": [],
-  "s4_x_humanoid_unveils_wheeled_human": [
+  "s1_china_threatens_measures_against": [
     {
       "type": "dateline",
-      "place": "BEIJING",
+      "place": "WASHINGTON",
       "date": null,
       "start": 0.4,
       "end": 4.5
     },
-    {
-      "type": "quote",
-      "text": "built for real work.",
-      "speaker": null,
-      "source": "Pandaily",
-      "start": 38.42,
-      "end": 43.92
-    }
-  ],
-  "s5_p_g_korea_pivots_to_bet_on_peopl": [
-    {
-      "type": "dateline",
-      "place": "SEOUL",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "reported",
-      "text": "Rohini Venkateswaran, who became head of P&G Korea in August, says the company builds its future leaders by handing junior staff responsibility and chances to learn, the Korea Times reports.",
-      "highlight": "the company builds its future leaders by handing junior staff responsibility and chances to learn, the Korea Times reports",
-      "source": "The Korea Times",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "stat",
-      "shown": "90%+",
-      "label": "of its senior leadership roles through internal…",
-      "start": 38.16,
-      "end": 43.66
-    }
-  ],
-  "s6_every_indian_ai_funding_round_of": [
-    {
-      "type": "stat",
-      "shown": "$1.87 BILLION",
-      "label": "across 90 venture rounds in 2026",
-      "start": 4.46,
-      "end": 9.96
-    },
-    {
-      "type": "stat",
-      "shown": "$8 MILLION",
-      "label": "a sign that a small number of…",
-      "start": 23.9,
-      "end": 29.4
-    }
-  ],
-  "s7_leading_google_ai_researcher_res": [
-    {
-      "type": "reported",
-      "text": "Nanda said he believes the sector is moving too quickly and may lose its capacity to keep track of how AI models work.",
-      "highlight": "he believes the sector is moving too quickly and may lose its capacity to keep track of how AI models work",
-      "source": "The Guardian",
-      "start": 12.84,
-      "end": 18.34
-    },
-    {
-      "type": "reported",
-      "text": "He warned that the bigger worry for the industry should be a single large and dramatic incident, one that could turn both the public and regulators even more sharply against AI companies.",
-      "highlight": "the bigger worry for the industry should be a single large and dramatic incident",
-      "source": "The Guardian",
-      "start": 20.16,
-      "end": 25.66
-    }
-  ],
-  "s8_openai_says_its_researchers_ofte": [
-    {
-      "type": "reported",
-      "text": "OpenAI says its own researchers frequently cannot identify what decisions its AI coding tool made, even on important matters, according to the Economic Times.",
-      "highlight": "its own researchers frequently cannot identify what decisions its AI coding tool made, even on important matters, according to the Economic Times",
-      "source": "The Economic Times",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "stat",
-      "shown": "540",
-      "label": "multiple-choice questions on the actions taken by…",
-      "start": 14.48,
-      "end": 19.98
-    },
-    {
-      "type": "stat",
-      "shown": "51%",
-      "label": "of the time",
-      "start": 27.34,
-      "end": 32.84
-    }
-  ],
-  "s9_former_employees_say_openai_and": [
     {
       "type": "name",
-      "name": "DARIO AMODEI",
-      "role": "Chief executive",
-      "start": 37.52,
-      "end": 41.52
+      "name": "JENSEN HUANG",
+      "role": "Chief executive, Nvidia",
+      "start": 34.18,
+      "end": 38.18
     },
     {
-      "type": "quote",
-      "text": "held together with bobby pins and duct tape,",
-      "speaker": "Dario Amodei",
-      "source": "NPR",
-      "start": 46.44,
-      "end": 51.94
+      "type": "reported",
+      "text": "Beijing has warned it will respond with \"resolute measures\" as American lawmakers prepare to vote on legislation limiting China's access to advanced AI chips, the BBC reports.",
+      "highlight": "it will respond with \"resolute measures\" as American lawmakers prepare to vote on legislation limiting China's access to advanced AI chips, the BBC reports",
+      "source": "BBC",
+      "start": 2.08,
+      "end": 7.58
     }
   ],
-  "s10_a16z_star_martin_casado_on_why_w": [
+  "s2_openai_faces_first_lawsuit_over": [
+    {
+      "type": "quote",
+      "text": "healthy, happy and deeply religious.",
+      "speaker": null,
+      "source": "Rest of World",
+      "start": 28.16,
+      "end": 33.66
+    }
+  ],
+  "s3_microsoft_ceo_warns_ai_could_imp": [
+    {
+      "type": "name",
+      "name": "SATYA NADELLA",
+      "role": "Chief executive, Microsoft",
+      "start": 3.24,
+      "end": 7.24
+    }
+  ],
+  "s4_ubtech_unveils_thinker_rsi_self": [
+    {
+      "type": "stat",
+      "shown": "6%",
+      "label": "to 44%",
+      "start": 38.28,
+      "end": 43.78
+    }
+  ],
+  "s5_singapore_widens_megaspeed_probe": [
     {
       "type": "reported",
-      "text": "Casado, who acknowledges he has his own list of concerns about AI, said cybersecurity in general is a genuine issue.",
-      "highlight": "cybersecurity in general is a genuine issue",
-      "source": "TechCrunch",
-      "start": 28.68,
-      "end": 34.18
+      "text": "Singapore's senior minister for national security says authorities have identified a legal basis for additional action against Megaspeed, according to The Economic Times.",
+      "highlight": "authorities have identified a legal basis for additional action against Megaspeed, according to The Economic Times",
+      "source": "The Economic Times",
+      "start": 2.06,
+      "end": 7.56
     }
-  ]
+  ],
+  "s6_deloitte_india_launches_ai_data": [
+    {
+      "type": "stat",
+      "shown": "₹100 CRORE+",
+      "label": "in India on AI infrastructure capabilities across…",
+      "start": 15.74,
+      "end": 21.24
+    },
+    {
+      "type": "reported",
+      "text": "Vishal Dhupar, NVIDIA's managing director for South Asia, said it offers a virtual space where organisations can simulate, refine and confirm infrastructure choices before building them in reality.",
+      "highlight": "it offers a virtual space where organisations can simulate, refine and confirm infrastructure choices before building them in reality",
+      "source": "Analytics India Magazine",
+      "start": 41.94,
+      "end": 47.44
+    }
+  ],
+  "s7_tracing_the_nvidia_gpu_smuggling": [],
+  "s8_openai_s_agents_had_to_optimise": [],
+  "s9_nanjing_university_mig_group_ope": [
+    {
+      "type": "reported",
+      "text": "Researchers at Nanjing University have released MiniSkydive, a voice-controlled desktop AI agent, as open-source software, Pandaily reports.",
+      "highlight": "MiniSkydive, a voice-controlled desktop AI agent, as open-source software, Pandaily reports",
+      "source": "Pandaily",
+      "start": 2.0,
+      "end": 7.5
+    },
+    {
+      "type": "stat",
+      "shown": "320",
+      "label": "milliseconds",
+      "start": 27.12,
+      "end": 32.62
+    }
+  ],
+  "s10_taichuai_open_sources_zdtaichu5": [
+    {
+      "type": "reported",
+      "text": "The Hugging Face model card says the system combines a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder that handles dynamic resolutions.",
+      "highlight": "the system combines a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder that handles dynamic resolutions",
+      "source": "Pandaily",
+      "start": 33.4,
+      "end": 38.9
+    }
+  ],
+  "s11_demystifying_thinking_with_image": []
 }
