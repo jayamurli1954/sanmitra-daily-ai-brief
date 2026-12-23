@@ -1,187 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "stories": [
-    {
-      "story_id": "story_20261208_emergent_launches_ai_agents_to_help",
-      "story_chain_id": "chain_global_emergent_launches_ai",
-      "headline": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 79
-    },
-    {
-      "story_id": "story_20261208_minimax_open_sources_mflashkv_shift",
-      "story_chain_id": "chain_global_minimax_open_sources",
-      "headline": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds/"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 77
-    },
-    {
-      "story_id": "story_20261208_alibaba_unveils_happywan_ai_video_m",
-      "story_chain_id": "chain_global_alibaba_unveils_happ",
-      "headline": "Alibaba unveils HappyWan AI video model with up to 45 seconds of video generation in a single run",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 77
-    },
-    {
-      "story_id": "story_20261208_instinct_and_doordash_team_up_for_a",
-      "story_chain_id": "chain_global_instinct_and_doordas",
-      "headline": "Instinct and DoorDash team up for agent-led deliveries",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261208_inco_ai_wants_to_speed_up_ai_infere",
-      "story_chain_id": "chain_global_inco_ai_wants_to_spe",
-      "headline": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/lmN9wJ"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261208_gov_t_nvidia_join_hands_to_establis",
-      "story_chain_id": "chain_global_gov_t_nvidia_join_ha",
-      "headline": "Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://is.gd/8AjYXn"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261208_cyient_semiconductors_taps_cg_semi_",
-      "story_chain_id": "chain_global_cyient_semiconductor",
-      "headline": "Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/OSF0R8"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261208_new_york_times_sues_elon_musk_s_ai_",
-      "story_chain_id": "chain_global_new_york_times_sues_",
-      "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/fTtUIe"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261208_ai_is_helping_people_break_up_and_a",
-      "story_chain_id": "chain_global_ai_is_helping_people",
-      "headline": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/lupiYt"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261208_openai_claims_breakthrough_on_centu",
-      "story_chain_id": "chain_global_openai_claims_breakt",
-      "headline": "OpenAI claims breakthrough on century-old mathematics question",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/rH7i6O"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261208_british_fbi_may_fall_outside_freedo",
-      "story_chain_id": "chain_global_british_fbi_may_fall",
-      "headline": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/MxY4hu"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261208_vidu_s3_real_time_interaction_editi",
-      "story_chain_id": "chain_global_vidu_s3_real_time_in",
-      "headline": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.05429"
-      ],
-      "first_covered": "2026-12-08",
-      "last_major_update": "2026-12-08",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261209_anthropic_tries_to_block_claude_ai_",
       "story_chain_id": "chain_global_anthropic_tries_to_b",
@@ -2729,6 +2549,216 @@
       ],
       "first_covered": "2026-12-22",
       "last_major_update": "2026-12-22",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261223_sap_eyes_french_startup_pigment_in_",
+      "story_chain_id": "chain_global_sap_eyes_french_star",
+      "headline": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 91
+    },
+    {
+      "story_id": "story_20261223_the_endless_frontier_releases_fx_bi",
+      "story_chain_id": "chain_global_the_endless_frontier",
+      "headline": "The Endless Frontier Releases FX-Bio-1215 Bioinformatics Model for DP Technology's Bohrium BioMaster",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/endless-frontier-fx-bio-1215-bioinformatics-model-dp-technology-bohrium-biomaster"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 89
+    },
+    {
+      "story_id": "story_20261223_tencent_hunyuan_releases_hy_world_3",
+      "story_chain_id": "chain_global_tencent_hunyuan_rele",
+      "headline": "Tencent Hunyuan Releases Hy World 3 to Generate Navigable, Editable 3D Worlds",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/tencent-hunyuan-hy-world-3-navigable-editable-3d-worlds"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 89
+    },
+    {
+      "story_id": "story_20261223_ai_advances_raise_hacking_cyberatta",
+      "story_chain_id": "chain_global_ai_advances_raise_ha",
+      "headline": "AI advances raise hacking, cyberattack risks",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-advances-raise-hacking-cyberattack-risks/articleshow/136968114.cms"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261223_jd_com_confirms_investment_in_dream",
+      "story_chain_id": "chain_global_jd_com_confirms_inve",
+      "headline": "JD.com confirms investment in Dreame, reportedly worth $285 million",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/23/jd-com-confirms-investment-in-dreame-reportedly-worth-285-million/"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261223_ai_for_the_real_world_industrial_ai",
+      "story_chain_id": "chain_global_ai_for_the_real_worl",
+      "headline": "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261223_the_10_biggest_ai_compute_deals_of_",
+      "story_chain_id": "chain_global_the_10_biggest_ai_co",
+      "headline": "The 10 Biggest AI Compute Deals of 2026",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261223_bytedance_s_doubao_takes_control_of",
+      "story_chain_id": "chain_global_bytedance_s_doubao_t",
+      "headline": "ByteDance’s Doubao takes control of in-car features in AIVA’s $36,000 electric SUV",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/23/bytedances-doubao-takes-control-of-in-car-features-in-aivas-36000-electric-suv/"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 66
+    },
+    {
+      "story_id": "story_20261223_friend_s_ai_pendant_now_does_errand",
+      "story_chain_id": "chain_global_friend_s_ai_pendant_",
+      "headline": "Friend’s AI pendant now does errands for a whopping 999 dollars a month",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/R7M5aW"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261223_ai_agents_threaten_financial_platfo",
+      "story_chain_id": "chain_global_ai_agents_threaten_f",
+      "headline": "AI agents threaten financial platforms' loan brokerage revenue: report",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://is.gd/G6GCrX"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261223_anthropic_ai_agents_could_lie_cheat",
+      "story_chain_id": "chain_global_anthropic_ai_agents_",
+      "headline": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/bdbGsd"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261223_ai_agents_are_asking_questions_abou",
+      "story_chain_id": "chain_global_ai_agents_are_asking",
+      "headline": "AI agents are asking questions about their consciousness",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/UGhXGK"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261223_jd_com_confirms_investment_in_dream",
+      "story_chain_id": "chain_global_jd_com_confirms_inve",
+      "headline": "JD.com confirms investment in Dreame, reportedly worth 285 million dollars",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://is.gd/VPlsnQ"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261223_workx_a_privacy_first_and_cost_effi",
+      "story_chain_id": "chain_global_workx_a_privacy_firs",
+      "headline": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.36899"
+      ],
+      "first_covered": "2026-12-23",
+      "last_major_update": "2026-12-23",
       "update_phase": "initial_break",
       "impact_score": 90
     }
