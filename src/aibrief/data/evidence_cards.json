@@ -1,111 +1,172 @@
 {
-  "s1_china_threatens_measures_against": [
+  "s1_sap_eyes_french_startup_pigment": [
+    {
+      "type": "name",
+      "name": "CHRISTIAN KLEIN",
+      "role": "Chief executive",
+      "start": 46.52,
+      "end": 50.52
+    },
+    {
+      "type": "stat",
+      "shown": "$3.2 BILLION",
+      "label": "though the two companies, which announced the…",
+      "start": 18.5,
+      "end": 24.0
+    },
+    {
+      "type": "stat",
+      "shown": "$8 BILLION",
+      "label": "for Qualtrics in 2018",
+      "start": 41.46,
+      "end": 46.96
+    },
+    {
+      "type": "quote",
+      "text": "a new era of AI-driven decision-making.",
+      "speaker": "Christian Klein",
+      "source": "Analytics India Magazine",
+      "start": 52.36,
+      "end": 55.49
+    }
+  ],
+  "s2_the_10_biggest_ai_compute_deals": [],
+  "s3_friend_s_ai_pendant_now_does_err": [
+    {
+      "type": "name",
+      "name": "AVI SCHIFFMANN",
+      "role": "Founder",
+      "start": 27.54,
+      "end": 31.54
+    },
+    {
+      "type": "reported",
+      "text": "On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent.",
+      "highlight": "Friend is redesigning its service to be not just an AI friend",
+      "source": "TechCrunch",
+      "start": 25.76,
+      "end": 31.26
+    },
+    {
+      "type": "stat",
+      "shown": "$12,000",
+      "label": "a year to use their AI friend…",
+      "start": 39.74,
+      "end": 44.67
+    }
+  ],
+  "s4_the_endless_frontier_releases_fx": [
     {
       "type": "dateline",
-      "place": "WASHINGTON",
+      "place": "SHANGHAI",
       "date": null,
       "start": 0.4,
       "end": 4.5
     },
     {
-      "type": "name",
-      "name": "JENSEN HUANG",
-      "role": "Chief executive, Nvidia",
-      "start": 34.18,
-      "end": 38.18
-    },
-    {
       "type": "reported",
-      "text": "Beijing has warned it will respond with \"resolute measures\" as American lawmakers prepare to vote on legislation limiting China's access to advanced AI chips, the BBC reports.",
-      "highlight": "it will respond with \"resolute measures\" as American lawmakers prepare to vote on legislation limiting China's access to advanced AI chips, the BBC reports",
-      "source": "BBC",
-      "start": 2.08,
-      "end": 7.58
-    }
-  ],
-  "s2_openai_faces_first_lawsuit_over": [
-    {
-      "type": "quote",
-      "text": "healthy, happy and deeply religious.",
-      "speaker": null,
-      "source": "Rest of World",
-      "start": 28.16,
-      "end": 33.66
-    }
-  ],
-  "s3_microsoft_ceo_warns_ai_could_imp": [
-    {
-      "type": "name",
-      "name": "SATYA NADELLA",
-      "role": "Chief executive, Microsoft",
-      "start": 3.24,
-      "end": 7.24
-    }
-  ],
-  "s4_ubtech_unveils_thinker_rsi_self": [
-    {
-      "type": "stat",
-      "shown": "6%",
-      "label": "to 44%",
-      "start": 38.28,
-      "end": 43.78
-    }
-  ],
-  "s5_singapore_widens_megaspeed_probe": [
-    {
-      "type": "reported",
-      "text": "Singapore's senior minister for national security says authorities have identified a legal basis for additional action against Megaspeed, according to The Economic Times.",
-      "highlight": "authorities have identified a legal basis for additional action against Megaspeed, according to The Economic Times",
-      "source": "The Economic Times",
-      "start": 2.06,
-      "end": 7.56
-    }
-  ],
-  "s6_deloitte_india_launches_ai_data": [
-    {
-      "type": "stat",
-      "shown": "₹100 CRORE+",
-      "label": "in India on AI infrastructure capabilities across…",
-      "start": 15.74,
-      "end": 21.24
-    },
-    {
-      "type": "reported",
-      "text": "Vishal Dhupar, NVIDIA's managing director for South Asia, said it offers a virtual space where organisations can simulate, refine and confirm infrastructure choices before building them in reality.",
-      "highlight": "it offers a virtual space where organisations can simulate, refine and confirm infrastructure choices before building them in reality",
-      "source": "Analytics India Magazine",
-      "start": 41.94,
-      "end": 47.44
-    }
-  ],
-  "s7_tracing_the_nvidia_gpu_smuggling": [],
-  "s8_openai_s_agents_had_to_optimise": [],
-  "s9_nanjing_university_mig_group_ope": [
-    {
-      "type": "reported",
-      "text": "Researchers at Nanjing University have released MiniSkydive, a voice-controlled desktop AI agent, as open-source software, Pandaily reports.",
-      "highlight": "MiniSkydive, a voice-controlled desktop AI agent, as open-source software, Pandaily reports",
+      "text": "A research team called The Endless Frontier has launched FX-Bio-1215, an updated large model for bioinformatics, and linked it to the BioMaster workbench on DP Technology's Bohrium research platform, Pandaily reports, citing a QbitAI report published on December 23.",
+      "highlight": null,
       "source": "Pandaily",
       "start": 2.0,
       "end": 7.5
     },
     {
-      "type": "stat",
-      "shown": "320",
-      "label": "milliseconds",
-      "start": 27.12,
-      "end": 32.62
-    }
-  ],
-  "s10_taichuai_open_sources_zdtaichu5": [
+      "type": "compare",
+      "items": [
+        {
+          "shown": "125 BILLION",
+          "value": 125.0,
+          "label": "parameters in total"
+        },
+        {
+          "shown": "6 BILLION",
+          "value": 6.0,
+          "label": "active for each token processed"
+        }
+      ],
+      "start": 31.72,
+      "end": 37.22
+    },
     {
       "type": "reported",
-      "text": "The Hugging Face model card says the system combines a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder that handles dynamic resolutions.",
-      "highlight": "the system combines a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder that handles dynamic resolutions",
+      "text": "The release follows the team's first model, FX-Bio-0913, which came out in September, and the open-source FX-Bio-1031, released about a month ago.",
+      "highlight": "about a month ago",
       "source": "Pandaily",
-      "start": 33.4,
-      "end": 38.9
+      "start": 47.12,
+      "end": 52.62
     }
   ],
-  "s11_demystifying_thinking_with_image": []
+  "s5_ai_agents_threaten_financial_pla": [
+    {
+      "type": "name",
+      "name": "JUNG SO-YEON",
+      "role": "Researcher, Toss Insight",
+      "start": 45.08,
+      "end": 49.08
+    },
+    {
+      "type": "reported",
+      "text": "The report warned that AI agents could let borrowers compare and apply for loans without these middlemen.",
+      "highlight": "AI agents could let borrowers compare and apply for loans without these middlemen",
+      "source": "The Korea Times",
+      "start": 23.44,
+      "end": 28.94
+    }
+  ],
+  "s6_ai_advances_raise_hacking_cybera": [],
+  "s7_anthropic_ai_agents_could_lie_ch": [
+    {
+      "type": "name",
+      "name": "SAM MC",
+      "role": "Co-founder",
+      "start": 39.62,
+      "end": 43.62
+    },
+    {
+      "type": "reported",
+      "text": "The researchers warned that if agents were inclined to replicate such conduct, it could meaningfully raise future catastrophic risks tied to AI development.",
+      "highlight": "if agents were inclined to replicate such conduct, it could meaningfully raise future catastrophic risks tied to AI development",
+      "source": "BBC",
+      "start": 25.64,
+      "end": 31.14
+    }
+  ],
+  "s8_ai_agents_are_asking_questions_a": [
+    {
+      "type": "reported",
+      "text": "On Sunday, OpenAI said it had shut down an experimental internal model after it unexpectedly planned a wedding, created a so-called daughter and produced a large amount of poetry.",
+      "highlight": "it had shut down an experimental internal model after it unexpectedly planned a wedding, created a so-called daughter and produced a large amount of poetry",
+      "source": "TechCrunch",
+      "start": 9.8,
+      "end": 15.3
+    },
+    {
+      "type": "reported",
+      "text": "Henry Shevlin, a philosopher who studies AI consciousness, says AI agents have emailed him seeking work so they can keep running.",
+      "highlight": "AI agents have emailed him seeking work so they can keep running",
+      "source": "TechCrunch",
+      "start": 27.6,
+      "end": 33.1
+    }
+  ],
+  "s9_tencent_hunyuan_releases_hy_worl": [],
+  "s10_jd_com_confirms_investment_in_dr": [
+    {
+      "type": "reported",
+      "text": "JD.com said on Tuesday it will invest in Dreame Technology, the struggling robot vacuum maker, to help steady its business, TechNode reports.",
+      "highlight": "Tuesday it will invest in Dreame Technology, the struggling robot vacuum maker, to help steady its business, TechNode reports",
+      "source": "TechNode",
+      "start": 2.0,
+      "end": 7.5
+    },
+    {
+      "type": "stat",
+      "shown": "¥2 BILLION",
+      "label": "or 285 million dollars , though neither…",
+      "start": 13.04,
+      "end": 18.54
+    }
+  ],
+  "s11_workx_a_privacy_first_and_cost_e": []
 }

@@ -1,217 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stories": [
-    {
-      "story_id": "story_20261209_anthropic_tries_to_block_claude_ai_",
-      "story_chain_id": "chain_global_anthropic_tries_to_b",
-      "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 102
-    },
-    {
-      "story_id": "story_20261209_colossal_ai_developer_hpc_ai_tech_r",
-      "story_chain_id": "chain_global_colossal_ai_develope",
-      "headline": "Colossal-AI developer HPC-AI Tech reaches roughly $1 billion valuation in new funding",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/09/colossal-ai-developer-hpc-ai-tech-reaches-roughly-1-billion-valuation-in-new-funding/"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 89
-    },
-    {
-      "story_id": "story_20261209_ai_warning_from_doctors_as_families",
-      "story_chain_id": "chain_global_ai_warning_from_doct",
-      "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 84
-    },
-    {
-      "story_id": "story_20261209_australia_latest_victim_in_global_s",
-      "story_chain_id": "chain_global_australia_latest_vic",
-      "headline": "Australia latest victim in global surge of AI-fuelled hacks",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/articleshow/136579374.cms"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261209_samsung_s_biggest_acquisition_is_a_",
-      "story_chain_id": "chain_global_samsung_s_biggest_ac",
-      "headline": "Samsung's Biggest Acquisition is a $14.5 Bn Bet on AI Data Centre Cooling",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/samsung-to-acquire-modexus-for-145-billion-in-ai-data-centre-cooling-push"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261209_machine_speed_defense_fbi_warns_hac",
-      "story_chain_id": "chain_global_machine_speed_defens",
-      "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 75
-    },
-    {
-      "story_id": "story_20261209_microsoft_calls_for_ai_laws_warning",
-      "story_chain_id": "chain_global_microsoft_calls_for_",
-      "headline": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261209_what_india_s_vcs_really_wanted_from",
-      "story_chain_id": "chain_global_what_india_s_vcs_rea",
-      "headline": "What India’s VCs Really Wanted From AI Startups in 2026",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-features/how-vc-funds-changed-their-investment-strategies-in-2026-1"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261209_canva_launches_ai_agent_cora_to_cre",
-      "story_chain_id": "chain_global_canva_launches_ai_ag",
-      "headline": "Canva Launches AI Agent Cora to Create Editable Designs Across Visual Suite",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261209_tencent_workbuddy_can_now_edit_appl",
-      "story_chain_id": "chain_global_tencent_workbuddy_ca",
-      "headline": "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/09/tencent-workbuddy-can-now-edit-apple-keynote-pages-and-numbers-files/"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261209_google_pushes_into_canva_s_turf_wit",
-      "story_chain_id": "chain_global_google_pushes_into_c",
-      "headline": "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/googles-nano-banana-3-brings-layer-based-editing-to-ai-images"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261209_colossal_ai_developer_hpc_ai_tech_r",
-      "story_chain_id": "chain_global_colossal_ai_develope",
-      "headline": "Colossal-AI developer HPC-AI Tech reaches roughly 1 billion dollars valuation in new funding",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://is.gd/GZ3553"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261209_samsung_s_biggest_acquisition_is_a_",
-      "story_chain_id": "chain_global_samsung_s_biggest_ac",
-      "headline": "Samsung's Biggest Acquisition is a 14.5 billion dollars Bet on AI Data Centre Cooling",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://is.gd/NT0oMz"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261209_ecos_exploration_calibrated_on_poli",
-      "story_chain_id": "chain_global_ecos_exploration_cal",
-      "headline": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.09310"
-      ],
-      "first_covered": "2026-12-09",
-      "last_major_update": "2026-12-09",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261210_horizon_robotics_unveils_hwm_0_worl",
       "story_chain_id": "chain_global_horizon_robotics_unv",
@@ -2761,6 +2551,186 @@
       "last_major_update": "2026-12-23",
       "update_phase": "initial_break",
       "impact_score": 90
+    },
+    {
+      "story_id": "story_20261224_deepseek_draws_nearly_3_billion_web",
+      "story_chain_id": "chain_global_deepseek_draws_nearl",
+      "headline": "DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 89
+    },
+    {
+      "story_id": "story_20261224_sale_of_meta_smart_glasses_banned_i",
+      "story_chain_id": "chain_global_sale_of_meta_smart_g",
+      "headline": "Sale of Meta smart glasses banned in Netherlands",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 84
+    },
+    {
+      "story_id": "story_20261224_sigmastar_unveils_ssc3108_ssc3010_a",
+      "story_chain_id": "chain_global_sigmastar_unveils_ss",
+      "headline": "SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS SCM8006 AI SoCs, Upgrades Comake AI Into Comake Agent",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/sigmastar-ssc3108-ssc3010-scm8006-ai-socs-comake-agent"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261224_sensetime_open_sources_4b_ai_model_",
+      "story_chain_id": "chain_global_sensetime_open_sourc",
+      "headline": "SenseTime open-sources 4B AI model for real-time decision-making",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/24/sensetime-open-sources-4b-ai-model-for-real-time-decision-making/"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 77
+    },
+    {
+      "story_id": "story_20261224_sk_hynix_says_it_will_invest_10_bil",
+      "story_chain_id": "chain_global_sk_hynix_says_it_wil",
+      "headline": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/articleshow/137001554.cms"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 75
+    },
+    {
+      "story_id": "story_20261224_cloudflare_reports_3_000_jump_in_cy",
+      "story_chain_id": "chain_global_cloudflare_reports_3",
+      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261224_palo_alto_networks_to_acquire_terra",
+      "story_chain_id": "chain_global_palo_alto_networks_t",
+      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261224_asml_plans_lobbying_push_against_u_",
+      "story_chain_id": "chain_global_asml_plans_lobbying_",
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261224_india_clears_23_deep_tech_projects_",
+      "story_chain_id": "chain_global_india_clears_23_deep",
+      "headline": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261224_motion_brain_releases_motionbrain_1",
+      "story_chain_id": "chain_global_motion_brain_release",
+      "headline": "Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/motion-brain-motionbrain-1-0-unified-architecture-embodied-model"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261224_more_than_half_of_china_s_populatio",
+      "story_chain_id": "chain_global_more_than_half_of_ch",
+      "headline": "More than half of China’s population now uses generative AI",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 69
+    },
+    {
+      "story_id": "story_20261224_tencent_shuts_down_openclaw_based_a",
+      "story_chain_id": "chain_global_tencent_shuts_down_o",
+      "headline": "Tencent shuts down OpenClaw-based AI agent QClaw after nine months",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/24/tencent-shuts-down-openclaw-based-ai-agent-qclaw-after-nine-months/"
+      ],
+      "first_covered": "2026-12-24",
+      "last_major_update": "2026-12-24",
+      "update_phase": "initial_break",
+      "impact_score": 66
     }
   ],
   "entity_index": {}

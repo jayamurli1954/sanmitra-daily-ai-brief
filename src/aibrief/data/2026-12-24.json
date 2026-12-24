@@ -1,0 +1,412 @@
+{
+  "weekly": false,
+  "date": "2026-12-24",
+  "formattedDate": "24 December 2026",
+  "title": "DeepSeek draws nearly 3 billion | Sale of Meta smart glasses banned | Cloudflare reports 3,000% jump in | AI News 24 December 2026",
+  "intro": {
+    "durationSeconds": 60,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 24 December 2026. First, today's top headlines: DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak. Sale of Meta smart glasses banned in Netherlands. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS SCM8006 AI SoCs, Upgrades Comake AI Into Comake Agent. SK Hynix says it will invest 10 billion dollars in AI, semiconductors. India Clears 23 Deep Tech Projects for 1,214 crore rupees Under Second RDI Cohort: Report. Palo Alto Networks to acquire Terra Security to tackle AI security threats. ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia. SenseTime open-sources 4B AI model for real-time decision-making. Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture. And now, the news in brief.",
+    "headlines": [
+      "DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak",
+      "Sale of Meta smart glasses banned in Netherlands",
+      "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS SCM8006 AI SoCs, Upgrades Comake AI Into Comake Agent",
+      "SK Hynix says it will invest 10 billion dollars in AI, semiconductors",
+      "India Clears 23 Deep Tech Projects for 1,214 crore rupees Under Second RDI Cohort: Report",
+      "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "SenseTime open-sources 4B AI model for real-time decision-making",
+      "Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_deepseek_draws_nearly_3_billion",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 99,
+      "durationSeconds": 48,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/eU010t",
+      "researchDesk": "",
+      "script": "Our lead story today. DeepSeek attracted 2.96 billion website visits in the 12 months through October 2026, up 40.6% year-on-year, climbing one spot to sixth among the world’s most visited AI tools, according to a study by OneLittleWeb . The Chinese AI startup recorded 295 million visits in October alone, surpassing its previous monthly high of 277 million in February 2025, shortly after the release of its R1 reasoning model drew global attention. DeepSeek led the Chinese market with 21.2% of AI tool web traffic, ahead of ByteDance’s Doubao at 17.1% and ChatGPT at 14.4%. It also narrowly overtook ChatGPT in Russia, capturing 22.7% of local AI tool traffic compared with its US rival’s 22.3%.",
+      "whyThisMatters": "DeepSeek attracted 2.96 billion website visits in the 12 months through October 2026, up 40.6% year-on-year, climbing one spot to sixth among the world’s most visited AI tools, according to a study by OneLittleWeb .",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout pea",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s1_cut1.jpg",
+          "badge": "DEEPSEEK • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_sale_of_meta_smart_glasses_banne",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Sale of Meta smart glasses banned in Netherlands",
+      "subheadline": "Source: BBC",
+      "importanceScore": 95,
+      "durationSeconds": 43,
+      "source": "BBC",
+      "sourceUrl": "https://is.gd/UbdSfj",
+      "researchDesk": "",
+      "script": "Turning to the United States. Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled. The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said. The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet. Meta said it would appeal the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+      "whyThisMatters": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Sale of Meta smart glasses banned in Netherlands",
+        "BBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s2_cut1.jpg",
+          "badge": "META AI • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_cloudflare_reports_3_000_jump_in",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/CN3w8t",
+      "researchDesk": "",
+      "script": "In other news. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "whyThisMatters": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI h",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s3_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_sigmastar_unveils_ssc3108_ssc301",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS SCM8006 AI SoCs, Upgrades Comake AI Into Comake Agent",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 52,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/W2F3AP",
+      "researchDesk": "",
+      "script": "In China. SigmaStar introduced the SSC3108 low-power IPC SoC, the SSC3010 for smart glasses and the 20 TOPS SCM8006 at its Comake conference, and upgraded Comake AI into the task-executing Comake Agent. SigmaStar Technology introduced several edge and device AI SoCs at its 2026 Comake Developer Conference in Shenzhen on December 23, and upgraded Comake AI into Comake Agent, which can carry out development tasks, according to Leiphone. SigmaStar chairman and general manager Yongyu Lin said the company aims to be a platform chip company across the edge and device main-control market rather than a single-category champion. Leiphone reported that its compute range runs from 0.1 TOPS chips to a 20 TOPS chip it is focusing on this year, with chips above 500 TOPS in planning.",
+      "whyThisMatters": "SigmaStar introduced the SSC3108 low-power IPC SoC, the SSC3010 for smart glasses and the 20 TOPS SCM8006 at its Comake conference, and upgraded Comake AI into the task-executing Comake Agent.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS SCM8006 AI SoCs, Upgrades Comake ",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s4_cut1.jpg",
+          "badge": "SENSETIME • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_sk_hynix_says_it_will_invest_10",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "SK Hynix says it will invest 10 billion dollars in AI, semiconductors",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/137001554.cms",
+      "researchDesk": "",
+      "script": "In Asia. The investment will be made in cash installments on a quarterly basis, the South Korean chipmaker said. It will select an external asset manager for the fund.",
+      "whyThisMatters": "The investment will be made in cash installments on a quarterly basis, the South Korean chipmaker said.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "SK Hynix says it will invest 10 billion dollars in AI, semiconductors",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s5_cut1.jpg",
+          "badge": "SK HYNIX • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_india_clears_23_deep_tech_projec",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "India Clears 23 Deep Tech Projects for 1,214 crore rupees Under Second RDI Cohort: Report",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/Dwf2bz",
+      "researchDesk": "",
+      "script": "Turning to India. The second cohort includes projects across artificial intelligence, robotics, aerospace, quantum technology and energy storage, with two projects securing the",
+      "whyThisMatters": "The second cohort includes projects across artificial intelligence, robotics, aerospace, quantum technology and energy storage, with two projects securing the",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "India Clears 23 Deep Tech Projects for 1,214 crore rupees Under Second RDI Cohor",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s6_cut1.jpg",
+          "badge": "NVIDIA",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_palo_alto_networks_to_acquire_te",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/TwPy0G",
+      "researchDesk": "",
+      "script": "Turning to the United States. Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "whyThisMatters": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s7_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_asml_plans_lobbying_push_against",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/y6P6L1",
+      "researchDesk": "",
+      "script": "Next. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "whyThisMatters": "legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s8_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_sensetime_open_sources_4b_ai_mod",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "SenseTime open-sources 4B AI model for real-time decision-making",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 50,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/bznWQw",
+      "researchDesk": "",
+      "script": "In China. SenseTime has released SenseNova Decision 4B , a lightweight multimodal AI model designed to make decisions, identify objects and locate specific events in videos without generating lengthy text responses. The four-billion-parameter model supports text, image and video inputs, with a context window of up to 256,000 tokens. It can return structured results such as the probability of an answer being correct, the coordinates of an object in an image or the exact start and end times of an event in a video. SenseTime said the model ranked first among models of comparable size on the visual portion of its Decision Index benchmark. The company has also released lower-precision versions of the model, reducing memory requirements for local deployment.",
+      "whyThisMatters": "SenseTime has released SenseNova Decision 4B , a lightweight multimodal AI model designed to make decisions, identify objects and locate specific events in videos without generating lengthy text responses.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "SenseTime open-sources 4B AI model for real-time decision-making",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s9_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_motion_brain_releases_motionbrai",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/RvE2Dx",
+      "researchDesk": "",
+      "script": "Also today. Motion Brain released MotionBrain 1.0, a natively unified embodied model offered in a device-cloud hybrid version and an on-device version that can run offline. Motion Brain, a Shanghai-based developer of embodied AI brains for robots, released MotionBrain 1.0, a new embodied model, on December 23, according to The Paper. The company said the model uses a natively unified architecture rather than the layered System 0-1-2 design, and comes in two versions: Hybrid, which combines on-device control with cloud guidance, and Edge, which runs entirely on the device and can operate independently without a network connection. In the Hybrid version, the robot handles real-time motion control locally, while a cloud large model provides guidance when needed.",
+      "whyThisMatters": "Motion Brain released MotionBrain 1.0, a natively unified embodied model offered in a device-cloud hybrid version and an on-device version that can run offline.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-24/s10_cut1.jpg",
+          "badge": "MICROSOFT • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak. Sale of Meta smart glasses banned in Netherlands. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS SCM8006 AI SoCs, Upgrades Comake AI Into Comake Agent. SK Hynix says it will invest 10 billion dollars in AI, semiconductors. India Clears 23 Deep Tech Projects for 1,214 crore rupees Under Second RDI Cohort: Report.",
+    "items": [
+      "✓ DeepSeek draws nearly 3 billion web visits as tr",
+      "✓ Sale of Meta smart glasses banned in Netherlands",
+      "✓ Cloudflare reports 3,000% jump in cyberattack re",
+      "✓ SigmaStar Unveils SSC3108, SSC3010 and 20 TOPS S",
+      "✓ SK Hynix says it will invest 10 billion dollars ",
+      "✓ India Clears 23 Deep Tech Projects for 1,214 cro",
+      "✓ Palo Alto Networks to acquire Terra Security to "
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "DeepSeek draws nearly 3 billion web visits as",
+    "Sale of Meta smart glasses banned in Netherla",
+    "Cloudflare reports 3,000% jump in cyberattack",
+    "SigmaStar Unveils SSC3108, SSC3010 and 20 TOP",
+    "SK Hynix says it will invest 10 billion dolla",
+    "India Clears 23 Deep Tech Projects for 1,214 ",
+    "Palo Alto Networks to acquire Terra Security ",
+    "ASML plans lobbying push against U.S. AI chip",
+    "SenseTime open-sources 4B AI model for real-t",
+    "Motion Brain Releases MotionBrain 1.0 Embodie"
+  ],
+  "thumbnail": {
+    "date": "24 DECEMBER 2026",
+    "headline": "DEEPSEEK DRAWS NEARLY 3 BILLION WEB VISITS",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "DEEPSEEK DRAWS NEARLY 3 BILLION WEB",
+      "SALE OF META SMART GLASSES BANNED",
+      "CLOUDFLARE REPORTS 3,000% JUMP IN",
+      "SIGMASTAR UNVEILS SSC3108, SSC3010"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "DeepSeek draws nearly 3 billion | Sale of Meta smart glasses banned | Cloudflare reports 3,000% jump in | AI News 24 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 24 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
