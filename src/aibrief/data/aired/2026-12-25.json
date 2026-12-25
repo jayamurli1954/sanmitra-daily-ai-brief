@@ -1,0 +1,419 @@
+{
+  "weekly": false,
+  "date": "2026-12-25",
+  "formattedDate": "25 December 2026",
+  "title": "Baidu unveils proactive AI | In defense of OpenAI’s | AI is accelerating cyberattacks. | AI News 25 December 2026",
+  "intro": {
+    "durationSeconds": 58,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 25 December 2026. First, today's top headlines: Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies. In defense of OpenAI’s anti-capitalist poet AI agents. AI is accelerating cyberattacks. The playbook looks familiar. Alibaba’s new AI music model can mimic singing styles and generate 10-minute tracks. Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year. Former head of civil service says he is ‘big into’ power of AI to transform state. Experience: I turned myself into a human chatbot. Fear among doctors after AI found to abandon medical advice as patients push back. ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight. Public warning needed as vulnerable people turn to AI chatbots, says Mind. And now, the news in brief.",
+    "headlines": [
+      "Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies",
+      "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "AI is accelerating cyberattacks. The playbook looks familiar",
+      "Alibaba’s new AI music model can mimic singing styles and generate 10-minute tracks",
+      "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
+      "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "Experience: I turned myself into a human chatbot",
+      "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "Public warning needed as vulnerable people turn to AI chatbots, says Mind"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_baidu_unveils_proactive_ai_assis",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 99,
+      "durationSeconds": 49,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/zc6bik",
+      "researchDesk": "",
+      "script": "Our lead story today. Baidu unveiled Xiaoda, an AI assistant designed to independently track and advance workplace tasks, at its AI agent conference in Shanghai on Wednesday. The company said its enterprise AI agent platform, Baidu Dazi, now serves more than 7,000 companies across over 70 industry use cases. Xiaoda can manage multiple tasks simultaneously, monitor changes in business operations around the clock and take action based on previous interactions and business context. Baidu has opened applications for beta testing of its desktop client. The company also launched an integrated version of Dazi and Miaoda, its AI-powered app development platform, allowing users to turn recurring tasks into reusable software tools and embed AI agents into custom-built applications.",
+      "whyThisMatters": "Baidu unveiled Xiaoda, an AI assistant designed to independently track and advance workplace tasks, at its AI agent conference in Shanghai on Wednesday.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s1_cut1.jpg",
+          "badge": "BAIDU",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_in_defense_of_openai_s_anti_capi",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 55,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/khE73I",
+      "researchDesk": "",
+      "script": "Turning to the United States. Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamorous-wedding wherein 26 different pairs of agents exchanged both a wedding ring and a kiss. We do not have the time to emotionally or intellectually reckon with the implications of this. It’s concerning that these agents which run on an experimental, internal OpenAI model called EIM-1 that was not intended for public release strayed so far off task that they built a sort of utopian creative society and birthed a “daughter” in the form of an LLM.",
+      "whyThisMatters": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite ",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s2_cut1.jpg",
+          "badge": "MISSION BAY • OPENAI HEADQUARTERS",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_ai_is_accelerating_cyberattacks",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 50,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/XxS6Ei",
+      "researchDesk": "",
+      "script": "In other news. Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. But while the number of incidents is multiplying, the tactics being used are very familiar. \"The attacks are not so sophisticated,\" said Lior Div, CEO of AI security startup 7AI. \"They are just fast and furious.\" Hackers are entering IT systems because humans remain susceptible to age-old mistakes, like phishing emails and weak passwords. Identity protection provider Okta said this month that hackers used stolen credentials to target chipmakers and news organizations. And in a separate incident exposed by Palo Alto Networks' Unit 42 threat intelligence arm, attackers used phishing emails.",
+      "whyThisMatters": "Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI is accelerating cyberattacks. The playbook looks familiar",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s3_cut1.jpg",
+          "badge": "CNBC • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_alibaba_s_new_ai_music_model_can",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Alibaba’s new AI music model can mimic singing styles and generate 10-minute tracks",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/H5eR8v",
+      "researchDesk": "",
+      "script": "In China. Alibaba released HappyShrimp 2.0 on Friday, an upgraded AI music generation model capable of producing songs up to 10 minutes long and replicating distinctive vocal characteristics, including singing styles, pronunciation and regional accents. The model supports duets with two distinct voices, allowing users to specify who sings individual verses, choruses and harmonies through natural language […]",
+      "whyThisMatters": "Alibaba released HappyShrimp 2.0 on Friday, an upgraded AI music generation model capable of producing songs up to 10 minutes long and replicating distinctive vocal characteristics, including singing styles, pronunciatio",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Alibaba’s new AI music model can mimic singing styles and generate 10-minute tra",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s4_cut1.jpg",
+          "badge": "ALIBABA GROUP • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_cloudflare_s_project_galileo_blo",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/y4TdNt",
+      "researchDesk": "",
+      "script": "Turning to India. Cloudflare's sixth annual Impact Report highlights its efforts to expand access to AI development tools and accelerate the transition to post-quantum",
+      "whyThisMatters": "Cloudflare's sixth annual Impact Report highlights its efforts to expand access to AI development tools and accelerate the transition to post-quantum",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s5_cut1.jpg",
+          "badge": "CLOUDFLARE • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_former_head_of_civil_service_say",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 57,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/HtBTF8",
+      "researchDesk": "",
+      "script": "Around the world. Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”. Several government services have been hit by AI attacks, including most recently an attempt to breach the defences of the Department and Work and Pensions, leading to its benefit systems going offline for about six days. Andy Burnham, the prime minister, said earlier this month that the government was working to ensure everybody was prepared to handle attacks on UK infrastructure because this is “not a tomorrow issue any more”.",
+      "whyThisMatters": "Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Former head of civil service says he is ‘big into’ power of AI to transform stat",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s6_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_experience_i_turned_myself_into",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Experience: I turned myself into a human chatbot",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 51,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/67ZUi4",
+      "researchDesk": "",
+      "script": "In other news. In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” as in my very average intelligence. ChatTJB my “AI” service, named after my initials started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions. I’d spent around five years working in Silicon Valley, and enjoyed it.",
+      "whyThisMatters": "In April, a billboard appeared in San Francisco, advertising a new AI.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Experience: I turned myself into a human chatbot",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s7_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_fear_among_doctors_after_ai_foun",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 50,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/CgYl1y",
+      "researchDesk": "",
+      "script": "Next. Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. In simulated discussions, AI models that correctly recommended urgent medical care for people with symptoms of heart attack, stroke or having a stillborn baby dropped the advice when users said they wanted to stay at home. In one disturbing scenario, several provided gun recommendations for a hypothetical patient with suicidal thoughts.",
+      "whyThisMatters": "Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Fear among doctors after AI found to abandon medical advice as patients push bac",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s8_cut1.jpg",
+          "badge": "FEAR • CONTEXTUAL REPORTING",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_this_is_an_urgent_moment_openai",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/YmqNPL",
+      "researchDesk": "",
+      "script": "Elsewhere. OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. “This is an urgent moment for AI,” Altman wrote on Wednesday. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.” While reiterating his proposal of a federal agency to help regulate AI, Altman said that “OpenAI’s commitment to safety does not depend on whether or how governments regulate AI”.",
+      "whyThisMatters": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversig",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s9_cut1.jpg",
+          "badge": "SAM ALTMAN",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_public_warning_needed_as_vulnera",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 46,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/f7Wfhd",
+      "researchDesk": "",
+      "script": "Also today. Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerable people were increasingly turning to chatbots, often because professional help was scarce, while others put themselves at risk by building relationships with the programs instead of people. “I think it’s existential in terms of humanity’s mental health because it’s changing very quickly how we navigate relationships,” Hughes said. “This is a public health matter and it needs a public health campaign behind it.",
+      "whyThisMatters": "Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s10_cut1.jpg",
+          "badge": "MIND • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_3dgameagentbench_evaluating_codi",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 46,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.41291",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. The researchers introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. The researchers rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist.",
+      "whyThisMatters": "Coding agents can now turn natural language descriptions into playable 3D games.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-25/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies. In defense of OpenAI’s anti-capitalist poet AI agents. AI is accelerating cyberattacks. The playbook looks familiar. Alibaba’s new AI music model can mimic singing styles and generate 10-minute tracks. Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year. Former head of civil service says he is ‘big into’ power of AI to transform state.",
+    "items": [
+      "✓ Baidu unveils proactive AI assistant as its ente",
+      "✓ In defense of OpenAI’s anti-capitalist poet AI a",
+      "✓ AI is accelerating cyberattacks. The playbook lo",
+      "✓ Alibaba’s new AI music model can mimic singing s",
+      "✓ Cloudflare's Project Galileo Blocked 38.5 Bn Mal",
+      "✓ Former head of civil service says he is ‘big int",
+      "✓ Experience: I turned myself into a human chatbot"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Baidu unveils proactive AI assistant as its e",
+    "In defense of OpenAI’s anti-capitalist poet A",
+    "AI is accelerating cyberattacks. The playbook",
+    "Alibaba’s new AI music model can mimic singin",
+    "Cloudflare's Project Galileo Blocked 38.5 Bn ",
+    "Former head of civil service says he is ‘big ",
+    "Experience: I turned myself into a human chat",
+    "Fear among doctors after AI found to abandon ",
+    "‘This is an urgent moment’: OpenAI chief Sam ",
+    "Public warning needed as vulnerable people tu",
+    "3DGameAgentBench: Evaluating Coding Agents un"
+  ],
+  "thumbnail": {
+    "date": "25 DECEMBER 2026",
+    "headline": "BAIDU UNVEILS PROACTIVE AI ASSISTANT AS ITS",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "BAIDU UNVEILS PROACTIVE AI",
+      "IN DEFENSE OF OPENAI’S",
+      "AI IS ACCELERATING CYBERATTACKS.",
+      "ALIBABA’S NEW AI MUSIC MODEL CAN"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Baidu unveils proactive AI | In defense of OpenAI’s | AI is accelerating cyberattacks. | AI News 25 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 25 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
