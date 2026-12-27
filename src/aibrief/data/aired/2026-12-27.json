@@ -1,0 +1,433 @@
+{
+  "weekly": true,
+  "date": "2026-12-27",
+  "formattedDate": "27 December 2026",
+  "title": "This Week in AI | ACE Robotics Unveils XiaoMan, | Tech CEO’s top interview tip: Be | Weaponized AI makes cybersecurity | Weekly Round-up 27 December 2026",
+  "intro": {
+    "durationSeconds": 20,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "This week in AI, the stories you may have missed: ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture. From the SanMitra Newsroom, this is the Weekly AI Round-up for the week ending 27 December 2026: important developments that did not make our daily briefs.",
+    "headlines": [
+      "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+      "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "Tencent shuts down OpenClaw-based AI agent QClaw after nine months",
+      "India's Biggest AI Fundraises of 2026",
+      "AI toys win hearts in China despite safety concerns",
+      "More than half of China’s population now uses generative AI",
+      "Former Xiaomi executive Wang Teng’s sleep tech startup ISHO to make global debut at CES 2027",
+      "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026",
+      "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_ace_robotics_unveils_xiaoman_xia",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 99,
+      "durationSeconds": 56,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/eX1cVd",
+      "researchDesk": "",
+      "script": "Our lead story today. Shanghai-based embodied AI company ACE Robotics has introduced three new robots, Pandaily reports, citing China Youth Daily. At a launch event on December 25, the firm presented XiaoMan, XiaoXin and XiaoTu. The machines are designed for on-demand retail, laundry services in hotels, and autonomous work in open environments. All three were trained using what the company calls a dual-brain architecture. In that setup, a general model takes care of understanding tasks, planning them and coordinating tools. A second component, the company's Kairos 3.2 world model, deals with the physical surroundings, handling perception of the environment, prediction, execution and feedback. According to the report, ACE Robotics has also finished adapting its technology to work with Huawei Cloud. The company is positioning the three robots as practical workers for distinct commercial settings.",
+      "whyThisMatters": "Shanghai-based embodied AI company ACE Robotics has introduced three new robots, Pandaily reports, citing China Youth Daily.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Arch",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s1_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_tech_ceo_s_top_interview_tip_be",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 48,
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "researchDesk": "",
+      "script": "Turning to the United States. A technology chief executive says one question now matters most when he hires: how has a candidate caught artificial intelligence getting something wrong? Paul Stokes, the London-based CEO and co-founder of AI data-unification firm Prevalent AI, told CNBC he sees the ability to challenge machine-generated answers as the trait that lifts a good employee to a great one. Stokes argued that as AI systems take on a bigger role in making decisions and producing results, the cost of errors rises sharply. He said he looks for people curious enough to trace where an answer originated, and intuitive enough to notice when it fails to fit because business context is missing.",
+      "whyThisMatters": "A technology chief executive says one question now matters most when he hires: how has a candidate caught artificial intelligence getting something wrong?",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s2_cut1.jpg",
+          "badge": "CNBC • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_weaponized_ai_makes_cybersecurit",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 59,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/TXw6QB",
+      "researchDesk": "",
+      "script": "In other news. An investor who backed Airbnb and Shopify early says cybersecurity is his leading bet heading into the new year. Rick Heitzmann, founder and partner at FirstMark Capital, told CNBC's Fast Money on Tuesday that he has made aggressive investments in the sector, because progress in artificial intelligence is making cyberattacks easier and less costly to carry out. Heitzmann said AI will strengthen criminals as well as ordinary users, describing the contest as \"spy versus spy.\" He warned that older record-keeping systems face constant attack, and said even the newer companies in his portfolio have seen attacks rise. The sector has been rallying. According to CNBC, the Global X Cybersecurity exchange-traded fund reached a record high on Thursday. The fund has returned more than 100% this year, and over a third of those gains came during the current quarter.",
+      "whyThisMatters": "An investor who backed Airbnb and Shopify early says cybersecurity is his leading bet heading into the new year.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investo",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s3_cut1.jpg",
+          "badge": "AIRBNB • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_tencent_shuts_down_openclaw_base",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Tencent shuts down OpenClaw-based AI agent QClaw after nine months",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/MNJoKd",
+      "researchDesk": "",
+      "script": "In China. Tencent has shut down its consumer AI agent QClaw, according to TechNode. The closure came Thursday, nine months after beta testing began. Developed by Tencent's PC Manager team on the open-source OpenClaw framework, QClaw allowed users to operate their computers remotely via WeChat, passing desktop tasks to an AI agent from a phone.",
+      "whyThisMatters": "Tencent has shut down its consumer AI agent QClaw, according to TechNode.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Tencent shuts down OpenClaw-based AI agent QClaw after nine months",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s4_cut1.jpg",
+          "badge": "TENCENT",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_india_s_biggest_ai_fundraises_of",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "India's Biggest AI Fundraises of 2026",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/wtiZiH",
+      "researchDesk": "",
+      "script": "Turning to India. Artificial intelligence companies in India raised about 1.78 billion dollars in equity funding across 119 rounds in 2026, according to Analytics India Magazine, up 74% from 1.02 billion dollars.",
+      "whyThisMatters": "Artificial intelligence companies in India raised about 1.78 billion dollars in equity funding across 119 rounds in 2026, according to Analytics India Magazine, up 74% from 1.02 billion dollars.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "India's Biggest AI Fundraises of 2026",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s5_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_ai_toys_win_hearts_in_china_desp",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "AI toys win hearts in China despite safety concerns",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 57,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136969222.cms",
+      "researchDesk": "",
+      "script": "In China. Chinese startups are moving into AI-powered toys, a space that major global toy companies have largely avoided because of safety concerns, The Economic Times reports, citing AFP. Many of the young firms market their talking toys as wholesome learning tools that keep children away from screens. Customers include adults drawn by novelty and busy working parents. One of them, a mother named Ye who lives in Hangzhou, southwest of Shanghai, told AFP she is often drained after work and has little energy left for her son. She said that \"all I want to do is lie down.\" Hoping for some quiet, she bought him a Fuzozo, a soft ball that fits in the palm, with expressive electronic eyes. It draws on several AI models to carry on spoken conversations. Regulators elsewhere are taking a tougher line.",
+      "whyThisMatters": "Chinese startups are moving into AI-powered toys, a space that major global toy companies have largely avoided because of safety concerns, The Economic Times reports, citing AFP.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI toys win hearts in China despite safety concerns",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s6_cut1.jpg",
+          "badge": "THE ECONOMIC TIMES • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_more_than_half_of_china_s_popula",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "More than half of China’s population now uses generative AI",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/9vJTO9",
+      "researchDesk": "",
+      "script": "In other news. Figures released Wednesday by the China Internet Network Information Center, known as CNNIC, counted 711 million users at the end of September, an adoption rate of 50.6%. China added 109 million generative AI users in the first nine months of 2026.",
+      "whyThisMatters": "Generative AI now reaches more than half of China's population, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "More than half of China’s population now uses generative AI",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s7_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_former_xiaomi_executive_wang_ten",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Former Xiaomi executive Wang Teng’s sleep tech startup ISHO to make global debut at CES 2027",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 26,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/G1JO2a",
+      "researchDesk": "",
+      "script": "Next. ISHO, a sleep technology company started by former Xiaomi executive Wang Teng, will make its international debut at CES 2027 in Las Vegas in January, TechNode reports. It will be the startup's first step into markets outside China. ISHO launched its first products at home on October 29, including the ISHO Ring smart ring and the iFlow temperature control system powered by AI.",
+      "whyThisMatters": "ISHO, a sleep technology company started by former Xiaomi executive Wang Teng, will make its international debut at CES 2027 in Las Vegas in January, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Former Xiaomi executive Wang Teng’s sleep tech startup ISHO to make global debut",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s8_cut1.jpg",
+          "badge": "CHINA EASTERN AIRLINES",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_ai_for_the_real_world_industrial",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 33,
+      "source": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/articleshow/136973337.cms",
+      "researchDesk": "",
+      "script": "Turning to India. Siemens India has hosted the seventh edition of its Transform Innovation Day 2026, according to The Economic Times. Executives and engineers at the gathering examined how Industrial AI, which connects physical and digital operations, could make supply chains more resilient and lift productivity amid global uncertainty. Sunil Mathur and Dr. Dirk Didascalou delivered keynote addresses. The company also launched its Eigen Engineering Agent, and the event highlighted concrete improvements in manufacturing, energy grids and product lifecycles.",
+      "whyThisMatters": "Siemens India has hosted the seventh edition of its Transform Innovation Day 2026, according to The Economic Times.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Ag",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s9_cut1.jpg",
+          "badge": "MUNICH • SIEMENS GLOBAL HEADQUARTERS",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_1_885_sign_ups_show_what_develop",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/YOsX0E",
+      "researchDesk": "",
+      "script": "Also today. Most of the events AIM runs for brands are small and private. They are open, publicly listed and built to fill a room with people who write code, which makes them the one part of AIM 's custom events business where the numbers can be reported in full. In 2026, AIM ran a series of developer-facing events for technology brands, listed on aim.media . The year opened with a hardware developer meetup in Bengaluru in January and a data-platform masterclass there a few weeks later. It continued with a run of day-long build workshops for an AI services firm in Chennai, Hyderabad, and Kolkata, and two GenAI meetups for a hardware partner in Hyderabad and Mumbai.",
+      "whyThisMatters": "Most of the events AIM runs for brands are small and private.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s10_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_cyberplayground_a_controllable_b",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "subheadline": "Source: arXiv",
+      "importanceScore": 90,
+      "durationSeconds": 113,
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.18102",
+      "researchDesk": "Research of the Week",
+      "script": "And now, our research story of the week. Researchers have built a new test for artificial intelligence agents that hunt for security flaws in software. Their paper is titled CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery. Language model agents, meaning AI systems that act on their own, are increasingly used to inspect entire code repositories for weaknesses. Measuring how well they do this has been difficult. Testing them on CVEs, the publicly documented vulnerabilities, carries a risk that the models already saw those flaws and their fixes during training. Existing artificial datasets often lack realism. The researchers also argue that earlier benchmarks mostly rank which models find more bugs, without showing why an agent catches some flaws and overlooks others. To address this, the team created CyberPlayground. It contains 178 audit tasks and 501 synthesized vulnerabilities spread across 90 real-world open-source projects. Instead of copying known flaws into code, the researchers generate new ones and then check that they are realistic. These range from local mistakes to project-level problems, where an agent must link clues scattered throughout a codebase. Because the flaws are created rather than borrowed, the researchers can control where each one sits, what pattern it follows and how several flaws interact. That lets them study how each of these factors affects an agent's auditing behavior. The researchers tested 9 frontier models. The benchmark is far from solved: even the best performer achieved a verified recall of only 61.7%, meaning it confirmed fewer than two thirds of the planted vulnerabilities. The researchers say measuring recall against a known set of flaws matters more than simply counting findings.",
+      "whyThisMatters": "Researchers have built a new test for artificial intelligence agents that hunt for security flaws in software.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerabi",
+        "arXiv"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-27/s11_cut1.jpg",
+          "badge": "ARXIV • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap this week's top stories. ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture. Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes. Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann. Tencent shuts down OpenClaw-based AI agent QClaw after nine months. India's Biggest AI Fundraises of 2026. AI toys win hearts in China despite safety concerns.",
+    "items": [
+      "✓ ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu",
+      "✓ Tech CEO’s top interview tip: Be ready to explai",
+      "✓ Weaponized AI makes cybersecurity my top play in",
+      "✓ Tencent shuts down OpenClaw-based AI agent QClaw",
+      "✓ India's Biggest AI Fundraises of 2026",
+      "✓ AI toys win hearts in China despite safety conce",
+      "✓ More than half of China’s population now uses ge"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were the week's important developments beyond the daily headlines. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "ACE Robotics Unveils XiaoMan, XiaoXin and Xia",
+    "Tech CEO’s top interview tip: Be ready to exp",
+    "Weaponized AI makes cybersecurity my top play",
+    "Tencent shuts down OpenClaw-based AI agent QC",
+    "India's Biggest AI Fundraises of 2026",
+    "AI toys win hearts in China despite safety co",
+    "More than half of China’s population now uses",
+    "Former Xiaomi executive Wang Teng’s sleep tec",
+    "AI for the real world: Industrial AI, digital",
+    "1,885 Sign-Ups Show What Developers Wanted Fr",
+    "CyberPlayground: A Controllable Benchmark for"
+  ],
+  "thumbnail": {
+    "date": "27 DECEMBER 2026",
+    "headline": "ACE ROBOTICS UNVEILS XIAOMAN, XIAOXIN AND",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "ACE ROBOTICS UNVEILS XIAOMAN,",
+      "TECH CEO’S TOP INTERVIEW TIP: BE",
+      "WEAPONIZED AI MAKES CYBERSECURITY",
+      "TENCENT SHUTS DOWN OPENCLAW-BASED"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "This Week in AI | ACE Robotics Unveils XiaoMan, | Tech CEO’s top interview tip: Be | Weaponized AI makes cybersecurity | Weekly Round-up 27 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 27 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
