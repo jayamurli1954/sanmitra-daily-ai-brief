@@ -1,172 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stories": [
-    {
-      "story_id": "story_20261211_blocked_on_whatsapp_instinct_looks_",
-      "story_chain_id": "chain_global_blocked_on_whatsapp_",
-      "headline": "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 79
-    },
-    {
-      "story_id": "story_20261211_google_engineer_resigns_over_reckle",
-      "story_chain_id": "chain_global_google_engineer_resi",
-      "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261211_gemini_in_chrome_can_now_automatica",
-      "story_chain_id": "chain_global_gemini_in_chrome_can",
-      "headline": "Gemini in Chrome can now automatically apply saved AI skills",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261211_bill_gates_says_cyberattacks_will_b",
-      "story_chain_id": "chain_global_bill_gates_says_cybe",
-      "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261211_petkit_wants_to_be_the_dji_of_pet_t",
-      "story_chain_id": "chain_global_petkit_wants_to_be_t",
-      "headline": "PETKIT wants to be the “DJI” of pet tech by making pet care smarter with hard-to-replicate technology",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/11/petkit-wants-to-be-the-dji-of-pet-tech-by-making-pet-care-smarter-with-hard-to-replicate-technology/"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 69
-    },
-    {
-      "story_id": "story_20261211_australian_researchers_create_font_",
-      "story_chain_id": "chain_global_australian_researche",
-      "headline": "Australian researchers create font to frustrate AI bots",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-researchers-create-font-to-frustrate-ai-bots/articleshow/136645552.cms"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 68
-    },
-    {
-      "story_id": "story_20261211_ai_firms_want_australia_to_change_c",
-      "story_chain_id": "chain_global_ai_firms_want_austra",
-      "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "companies": [],
-      "topics": [],
-      "country": "ASIA",
-      "source_urls": [
-        "https://is.gd/KzmHNL"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261211_chatgpt_spots_man_is_having_stroke_",
-      "story_chain_id": "chain_global_chatgpt_spots_man_is",
-      "headline": "ChatGPT spots man is having stroke in chat about tech support",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/gzmHGo"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261211_ai_is_about_to_bestow_income_inequa",
-      "story_chain_id": "chain_global_ai_is_about_to_besto",
-      "headline": "AI is about to bestow income inequality we’ve never seen before",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://is.gd/X2cVCj"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261211_ai_agent_instinct_rolls_out_its_own",
-      "story_chain_id": "chain_global_ai_agent_instinct_ro",
-      "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/QmfuDo"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261211_object_anchor_scaling_instance_cent",
-      "story_chain_id": "chain_global_object_anchor_scalin",
-      "headline": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.14777"
-      ],
-      "first_covered": "2026-12-11",
-      "last_major_update": "2026-12-11",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261214_hit_shenzhen_led_team_releases_huma",
       "story_chain_id": "chain_global_hit_shenzhen_led_tea",
@@ -2909,6 +2744,186 @@
       ],
       "first_covered": "2026-12-27",
       "last_major_update": "2026-12-27",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261228_ant_group_bars_anthropic_from_using",
+      "story_chain_id": "chain_global_ant_group_bars_anthr",
+      "headline": "Ant Group bars Anthropic from using its AI model as Chinese platforms restrict Claude",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 78
+    },
+    {
+      "story_id": "story_20261228_china_virus_center_warns_of_trojan_",
+      "story_chain_id": "chain_global_china_virus_center_w",
+      "headline": "China Virus Center Warns of Trojan Targeting Windows AI Development Environments",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/cverc-warns-trojan-targets-windows-ai-development-environments"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 78
+    },
+    {
+      "story_id": "story_20261228_ai_generated_words_and_images_requi",
+      "story_chain_id": "chain_global_ai_generated_words_a",
+      "headline": "AI-generated words and images require human oversight | Letters",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261228_britain_s_safeguards_against_ai_att",
+      "story_chain_id": "chain_global_britain_s_safeguards",
+      "headline": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 72
+    },
+    {
+      "story_id": "story_20261228_two_thirds_of_meesho_s_engineering_",
+      "story_chain_id": "chain_global_two_thirds_of_meesho",
+      "headline": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 68
+    },
+    {
+      "story_id": "story_20261228_meizu_teases_pocket_sized_ai_device",
+      "story_chain_id": "chain_global_meizu_teases_pocket_",
+      "headline": "Meizu teases pocket-sized AI device designed to complement smartphones",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/28/meizu-teases-pocket-sized-ai-device-designed-to-complement-smartphones/"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 67
+    },
+    {
+      "story_id": "story_20261228_google_says_it_s_adding_guardrails_",
+      "story_chain_id": "chain_global_google_says_it_s_add",
+      "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/DfZlBy"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261228_singapore_charges_megaspeed_in_case",
+      "story_chain_id": "chain_global_singapore_charges_me",
+      "headline": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://is.gd/sTF5cs"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261228_bakers_bemoan_impossible_cake_desig",
+      "story_chain_id": "chain_global_bakers_bemoan_imposs",
+      "headline": "Bakers bemoan impossible cake designs inspired by AI",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/dl8pyQ"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261228_anthropic_engineer_admits_company_p",
+      "story_chain_id": "chain_global_anthropic_engineer_a",
+      "headline": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/JNHT1P"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261228_2026_tech_wrapped_iphone_duo_ai_age",
+      "story_chain_id": "chain_global_2026_tech_wrapped_ip",
+      "headline": "2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://tinyurl.com/26vdw9bl"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261228_one_native_mllm_to_unify_streaming_",
+      "story_chain_id": "chain_global_one_native_mllm_to_u",
+      "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.41456"
+      ],
+      "first_covered": "2026-12-28",
+      "last_major_update": "2026-12-28",
       "update_phase": "initial_break",
       "impact_score": 90
     }
