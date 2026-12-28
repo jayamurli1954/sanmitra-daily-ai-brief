@@ -81,6 +81,9 @@ DOMAIN_AUTHORITY_MAP = {
     "thehindubusinessline.com": (72, 4, "The Hindu BusinessLine"),
     "timesofindia.indiatimes.com": (68, 4, "The Times of India"),
     "koreatimes.co.kr": (68, 4, "The Korea Times"),
+    # Approved by the editor 2026-12-28; the main wire already used both.
+    "technode.com": (70, 4, "TechNode"),
+    "pandaily.com": (68, 4, "Pandaily"),
 
     # Tier 5: Low-Verification / Unverified (0 - 40)
     "medium.com": (40, 5, "Medium Blog"),
