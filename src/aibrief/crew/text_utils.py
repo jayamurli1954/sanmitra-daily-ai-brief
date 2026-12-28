@@ -235,7 +235,16 @@ ROUNDUP_TITLE_PATTERNS = [
     r"\b(?:top\s+stories|top\s+news|what\s+to\s+know\s+today|things\s+to\s+know\s+today)\b",
     r"\b(?:daily\s+briefing|morning\s+brief|evening\s+brief|news\s+in\s+brief|daily\s+digest|weekly\s+digest)\b",
     r"(?:&|\band\b)\s+more\b",
+    # Year-end wraps: "2026 Tech Wrapped | iPhone Duo, AI Agents..." aired on 2026-12-28.
+    # The separator keeps "talks wrapped up" and "wrapped in" out.
+    r"\b(?:20\d\d|year|tech|ai)\s+(?:\w+\s+)?wrapped\s*(?:[|:\u2013\u2014-]|$)",
+    r"\b(?:year-?ender|(?:20\d\d|the\s+year)\s+in\s+(?:review|tech|ai))\b",
+    r"^(?:the\s+)?(?:top\s+)?\d+\s+(?:biggest|best|top|most)\b.*\bof\s+(?:the\s+year|20\d\d)\b",
 ]
+
+# Readers' letters are opinion: "... are too weak | Letters" aired on 2026-12-28.
+# An "open letter" or a letter in the news itself is still a story.
+LETTERS_TITLE = re.compile(r"\|\s*letters?\s*$|^letters?\s*[:|]|\bletters?\s+to\s+the\s+editor\b", re.IGNORECASE)
 
 ROUNDUP_URL_PATTERNS = [
     r"(?:/|-)(?:roundups?|digests?|newsletters?|weekly-wrap|daily-briefing|top-stories)(?:/|-|$)",
@@ -255,6 +264,20 @@ def is_roundup_or_digest(title="", url=""):
         if re.search(pattern, u, re.IGNORECASE):
             return True
     return False
+
+
+def is_readers_letter(title=""):
+    """True for a newspaper's readers' letters page, which is opinion and not news."""
+    return bool(LETTERS_TITLE.search((title or "").strip()))
+
+
+def not_single_news_story(title="", url=""):
+    """Why an item is not one news story (a readers' letter or a roundup), or ""."""
+    if is_readers_letter(title):
+        return "readers' letter (opinion)"
+    if is_roundup_or_digest(title, url):
+        return "multi-topic roundup or digest"
+    return ""
 
 
 def source_link_problem(url, title=""):

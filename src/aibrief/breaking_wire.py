@@ -17,6 +17,7 @@ from typing import Dict, List, Optional
 import requests
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
+from src.aibrief.crew.text_utils import not_single_news_story
 from src.aibrief.source_authority import is_opinion_url
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -343,7 +344,7 @@ def fetch_feed(feed: Dict) -> List[Dict]:
 
         body = _item_body(node)
         link = _item_link(node)
-        if is_opinion_url(link):
+        if is_opinion_url(link) or not_single_news_story(headline, link):
             continue
         blob = f"{headline} {body}"
         if body and not AI_PATTERN.search(blob) and not BREAKING_PATTERN.search(headline):

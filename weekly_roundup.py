@@ -35,7 +35,7 @@ from datetime import datetime, timedelta
 
 from src.aibrief.crew.fact_checker import MAX_EPISODE_STORIES, MIN_EPISODE_STORIES
 from src.aibrief.crew.editor_brief import _same_story, _summary, parse_stories
-from src.aibrief.crew.text_utils import is_election_story, is_paywalled_url, is_personal_scandal_story, is_roundup_or_digest, is_stock_market_story
+from src.aibrief.crew.text_utils import is_election_story, is_paywalled_url, is_personal_scandal_story, is_stock_market_story, not_single_news_story
 from src.aibrief.impact_scoring import score_story_impact
 from src.aibrief.source_authority import score_source
 from src.aibrief.url_cleaner import clean_and_shorten_url
@@ -108,7 +108,7 @@ def unaired(candidates: list, aired: list) -> list:
         url = s.get("primary_url", "")
         if is_stock_market_story(s["headline"], url) or not is_proper_article_url(url):
             continue
-        if is_paywalled_url(url) or is_roundup_or_digest(s["headline"], url):
+        if is_paywalled_url(url) or not_single_news_story(s["headline"], url):
             continue
         if is_election_story(s["headline"], _summary(s)) or is_personal_scandal_story(s["headline"]):
             continue

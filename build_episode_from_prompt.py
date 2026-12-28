@@ -24,7 +24,7 @@ from src.aibrief.crew.fact_checker import (
     FEATURE_DESK, FEATURE_MAX_SENTENCES, FEATURE_MAX_WORDS, MAX_EPISODE_STORIES, MIN_EPISODE_STORIES,
     STORY_MAX_SENTENCES, STORY_MAX_WORDS, is_research_desk,
 )
-from src.aibrief.crew.text_utils import is_election_story, same_story_in_episode, source_link_problem, split_sentences
+from src.aibrief.crew.text_utils import is_election_story, not_single_news_story, same_story_in_episode, source_link_problem, split_sentences
 from src.aibrief.paywall_detector import find_free_alternative, is_paywalled_url
 from src.aibrief.source_authority import is_company_source, score_source
 from src.aibrief.url_cleaner import clean_and_shorten_url
@@ -365,6 +365,9 @@ def parse_markdown_prompt(md_text: str) -> dict:
 
                 body_lines = [l for l in chunk_lines[1:] if not is_metadata_line(l)]
                 body_clean = strip_unspoken_metadata(" ".join(body_lines))
+                if not_single_news_story(raw_head, source_url):
+                    print(f"[SKIP] Not a single news story ({not_single_news_story(raw_head, source_url)}): {head_clean[:70]!r}.")
+                    continue
                 if is_election_story(head_clean, body_clean):
                     print(f"[SKIP] Election news is not covered (YouTube blocks promotion): {head_clean[:70]!r}.")
                     continue
@@ -401,6 +404,9 @@ def parse_markdown_prompt(md_text: str) -> dict:
                 body_lines = first_lines[1:] if len(first_lines) > 1 else [head_clean]
                 body_clean = strip_unspoken_metadata(" ".join(body_lines))
                 srcs, source_url, research_desk = extract_attribution(clean_block)
+                if not_single_news_story(raw_head, source_url):
+                    print(f"[SKIP] Not a single news story ({not_single_news_story(raw_head, source_url)}): {head_clean[:70]!r}.")
+                    continue
                 if is_election_story(head_clean, body_clean):
                     print(f"[SKIP] Election news is not covered (YouTube blocks promotion): {head_clean[:70]!r}.")
                     continue
