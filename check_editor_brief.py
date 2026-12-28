@@ -20,7 +20,7 @@ from build_episode_from_prompt import clean_text_for_broadcast, parse_markdown_p
 from src.aibrief.crew.editor_brief import merge_editor_brief, parse_stories
 from src.aibrief.crew.fact_checker import MAX_EPISODE_STORIES, MIN_EPISODE_STORIES
 from src.aibrief.crew.text_utils import (is_election_story, is_personal_scandal_story, is_stock_market_story,
-                                         source_link_problem)
+                                         not_single_news_story, source_link_problem)
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -79,6 +79,8 @@ def check(date: str, editor_dir: str = os.path.join("prompts", "editor")) -> int
             notes.append(f"{problem} ({sites}): link free English coverage of the story instead")
         if is_stock_market_story(s["headline"], s["primary_url"]):
             notes.append("stock-market headline: not covered")
+        if not_single_news_story(s["headline"], s["primary_url"]):
+            notes.append(f"{not_single_news_story(s['headline'], s['primary_url'])}: not covered")
         if is_personal_scandal_story(s["headline"]):
             notes.append("personal lawsuit / scandal / celebrity: not AI news")
         if is_election_story(s["headline"], body):

@@ -22,7 +22,7 @@ from src.aibrief.paywall_detector import find_free_alternative, has_paywall_mark
 from src.aibrief.source_authority import is_company_source, is_opinion_url, is_recognised_source, score_source
 from src.aibrief.url_cleaner import clean_and_shorten_url
 
-from .text_utils import contains_any, count_matches, extractive_summary, is_election_story, is_recent, is_roundup_or_digest, same_event, ungrounded_claims
+from .text_utils import contains_any, count_matches, extractive_summary, is_election_story, is_readers_letter, is_recent, is_roundup_or_digest, same_event, ungrounded_claims
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger("FactChecker")
@@ -156,7 +156,7 @@ class FactChecker:
             return self._reject(story, f"social or video platform ({netloc})")
         if not is_recognised_source(url):
             return self._reject(story, f"unrecognised or low-tier outlet ({netloc})")
-        if is_opinion_url(url):
+        if is_opinion_url(url) or is_readers_letter(title):
             return self._reject(story, "opinion or comment piece")
         if len(title) < 15:
             return self._reject(story, "headline too short")

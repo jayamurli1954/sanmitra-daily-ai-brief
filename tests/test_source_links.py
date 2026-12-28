@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from build_episode_from_prompt import extract_attribution, parse_markdown_prompt
 from src.aibrief.breaking_wire import AI_PATTERN, BREAKING_PATTERN, WIRE_FEEDS
-from src.aibrief.crew.text_utils import is_non_english_url, is_roundup_or_digest, is_stock_market_story, source_link_problem
+from src.aibrief.crew.text_utils import is_non_english_url, is_readers_letter, is_roundup_or_digest, is_stock_market_story, source_link_problem
 
 BODY = ("The company said the system is now in use across several states. Officials described the rollout as a "
         "first step and said more details would follow next month after a review of early results and costs.")
@@ -38,6 +38,35 @@ class EnglishLinksTest(unittest.TestCase):
         self.assertTrue(is_roundup_or_digest("Single Story", "https://example.com/buzz/some-news-and-more/"))
         self.assertFalse(is_roundup_or_digest("Soket AI launches EKA-1 foundation model with 4 million dollar backing",
                                              "https://analyticsindiamag.com/ai-news/soket-ai-secures-usd-4-million/"))
+
+    def test_year_end_wraps_are_roundups(self):
+        for h in ("2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables",
+                  "Yearender: How AI reshaped Indian IT", "The Year in AI",
+                  "The 10 Biggest AI Compute Deals of 2026"):
+            self.assertTrue(is_roundup_or_digest(h), h)
+        for h in ("AI talks wrapped up in Geneva without a deal", "Nvidia AI wrapped in secrecy before launch",
+                  "Samsung ships 10 best-selling AI phones to India"):
+            self.assertFalse(is_roundup_or_digest(h), h)
+
+    def test_readers_letters(self):
+        for h in ("Britain\u2019s safeguards against AI attacks are too weak | Letters",
+                  "AI-generated words and images require human oversight | Letters",
+                  "AI in schools | Letter", "Letters: AI and the arts"):
+            self.assertTrue(is_readers_letter(h), h)
+        for h in ("Scientists sign open letter calling for AI pause", "FTC sends letters to seven AI firms",
+                  "Letter from OpenAI staff warns board over safety"):
+            self.assertFalse(is_readers_letter(h), h)
+
+    def test_letters_and_wraps_never_reach_the_episode(self):
+        body = "The company said its artificial intelligence system now handles half of all customer requests in India. " * 3
+        def story(head, slug):
+            return f"### {head}\nSource: TechCrunch\nhttps://techcrunch.com/2026/12/27/{slug}/\n\n{body}\n\n"
+        md = "# WORLD\n\n" + story("AI rules are too weak | Letters", "a-weak-rules") \
+            + story("2026 Tech Wrapped | Phones and Agents", "b-tech-phones") \
+            + story("Acme launches AI agent for hospitals", "c-acme-agent")
+        heads = [s["headline"] for s in parse_markdown_prompt(md)["stories"]]
+        self.assertEqual(len(heads), 1, heads)
+        self.assertIn("Acme", heads[0])
 
     def test_english_also_link_replaces_a_chinese_source(self):
         srcs, url, _ = extract_attribution("Head\nSource: AIbase https://news.aibase.cn/news/31918\n"
