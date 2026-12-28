@@ -63,18 +63,17 @@ def paper_sections(text):
 
 # "outlet" is the name viewers see on screen. It must be the publication,
 # never the feed ("TechCrunch AI") or a bare domain.
+# Checked live 2026-12-28. Removed because the feed is gone, empty or no longer
+# updated: Reuters, The Japan Times, The Times of India, the Economic Times AI feed.
+# KrASIA is read by breaking_wire only; it is not on the fact-checker's outlet list.
 FEEDS = [
-    {"outlet": "Reuters", "url": "https://www.reutersagency.com/feed/?best-topics=tech&post_type=best", "region": "WORLD"},
     {"outlet": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "region": "USA"},
-    {"outlet": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/category/technology/?outputType=xml", "region": "WORLD"},
-    {"outlet": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab", "region": "USA"},
+    {"outlet": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", "region": "WORLD"},
+    {"outlet": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "region": "USA"},
     {"outlet": "VentureBeat", "url": "https://venturebeat.com/category/ai/feed/", "region": "USA"},
     {"outlet": "The Guardian", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss", "region": "WORLD"},
-    {"outlet": "The Economic Times", "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/rssfeeds/81580397.cms", "region": "INDIA"},
     {"outlet": "Analytics India Magazine", "url": "https://analyticsindiamag.com/feed/", "region": "INDIA"},
-    {"outlet": "The Times of India", "url": "https://timesofindia.indiatimes.com/rssfeeds/66949542.cms", "region": "INDIA"},
     {"outlet": "The Korea Times", "url": "https://www.koreatimes.co.kr/www/rss/tech.xml", "region": "ASIA"},
-    {"outlet": "The Japan Times", "url": "https://www.japantimes.co.jp/feed/category/business/tech/", "region": "ASIA"},
     {"outlet": "Google", "url": "https://blog.google/technology/ai/rss/", "region": "USA"},
     {"outlet": "OpenAI", "url": "https://openai.com/news/rss.xml", "region": "USA"},
     # Added 2026-10-11 to reach 12-15 verified stories a day (live-tested).
@@ -83,8 +82,7 @@ FEEDS = [
     {"outlet": "NPR", "url": "https://feeds.npr.org/1019/rss.xml", "region": "USA"},
     {"outlet": "The Guardian", "url": "https://www.theguardian.com/uk/technology/rss", "region": "WORLD"},
     {"outlet": "Rest of World", "url": "https://restofworld.org/feed/latest", "region": "WORLD"},
-    {"outlet": "The Register", "url": "https://www.theregister.com/software/ai_ml/headlines.atom", "region": "WORLD"},
-    {"outlet": "KrASIA", "url": "https://kr-asia.com/feed", "region": "ASIA"},
+    {"outlet": "The Register", "url": "https://www.theregister.com/headlines.atom", "region": "WORLD"},
     # Added 2026-10-27: free China coverage in place of the South China Morning Post,
     # which asks viewers to subscribe (live-tested). Subscription sites are not used.
     {"outlet": "TechNode", "url": "https://technode.com/feed/", "region": "CHINA"},
@@ -94,12 +92,13 @@ FEEDS = [
     {"outlet": "Nvidia", "url": "https://nvidianews.nvidia.com/releases.xml", "region": "USA"},
 ]
 
+# Bing News needs short queries: the longer ones used before returned nothing.
 SEARCH_QUERIES = [
-    ("WORLD", "artificial intelligence defense drone radar supercomputer news"),
-    ("USA", "OpenAI Google Anthropic frontier model clinical healthcare news"),
-    ("CHINA", "China State Council Beijing artificial intelligence microelectronics Qwen"),
-    ("ASIA", "Japan South Korea automated AI cyberattack banking semiconductor"),
-    ("INDIA", "India AI startups sovereign compute MeitY GPU venture capital"),
+    ("WORLD", "artificial intelligence defense"),
+    ("USA", "OpenAI Anthropic Google AI model"),
+    ("CHINA", "China artificial intelligence"),
+    ("ASIA", "Japan South Korea artificial intelligence"),
+    ("INDIA", "India artificial intelligence"),
 ]
 
 # Whole-word matches only (see text_utils.contains_any). Generic company names
@@ -125,6 +124,24 @@ def _entry_published(entry):
     return entry.get("published", "") or entry.get("updated", "")
 
 
+BING_NEWS_RSS = "https://www.bing.com/news/search"
+
+
+def bing_news_url(query):
+    """Bing News search as RSS (no key needed), limited to the last 24 hours."""
+    return BING_NEWS_RSS + "?" + urllib.parse.urlencode(
+        {"q": query, "format": "rss", "setlang": "en-us", "qft": 'interval="7"'})
+
+
+def publisher_url(link):
+    """The article's own address from a Bing redirect link; "" when there is none."""
+    parsed = urllib.parse.urlparse(link or "")
+    host = (parsed.hostname or "").lower()
+    if host == "bing.com" or host.endswith(".bing.com"):
+        return urllib.parse.parse_qs(parsed.query).get("url", [""])[0]
+    return link or ""
+
+
 class NewsHarvester:
     """Harvests candidate AI stories from the window before the broadcast."""
 
@@ -144,6 +161,8 @@ class NewsHarvester:
             try:
                 if feedparser:
                     feed = feedparser.parse(feed_cfg["url"], agent=USER_AGENT)
+                    if not feed.entries:
+                        logger.warning(f"Feed returned no stories: {feed_cfg['outlet']} (HTTP {feed.get('status', 'none')})")
                     entries = [
                         (e.get("title", ""), e.get("link", ""),
                          e.get("summary", "") or e.get("description", ""), _entry_published(e))
@@ -173,7 +192,7 @@ class NewsHarvester:
                             "origin": "feed",
                         })
             except Exception as e:
-                logger.debug(f"Feed fetch failed for {feed_cfg['outlet']}: {e}")
+                logger.warning(f"Feed fetch failed for {feed_cfg['outlet']}: {e}")
 
         logger.info(f"Gathered {len(items)} feed items.")
         return items
@@ -186,27 +205,32 @@ class NewsHarvester:
         """
         results = []
         try:
-            from duckduckgo_search import DDGS
-            with DDGS() as ddgs:
-                for region, q in queries or SEARCH_QUERIES:
-                    try:
-                        for h in ddgs.news(q, max_results=5, timelimit="d"):
-                            url = h.get("url") or h.get("href", "")
-                            if source_link_problem(url):
-                                continue
-                            results.append({
-                                "title": clean_feed_text(h.get("title", "")),
-                                "source": h.get("source", "") or urllib.parse.urlparse(url).netloc.replace("www.", ""),
-                                "url": url,
-                                "summary": clean_feed_text(h.get("body", "")),
-                                "region": region,
-                                "published": h.get("date", ""),
-                                "origin": "search",
-                            })
-                    except Exception as e:
-                        logger.debug(f"Search failed for '{q}': {e}")
-        except Exception as e:
-            logger.debug(f"duckduckgo_search unavailable: {e}")
+            import feedparser
+        except ImportError:
+            logger.warning("feedparser not installed; search skipped.")
+            return results
+
+        for region, q in queries or SEARCH_QUERIES:
+            try:
+                feed = feedparser.parse(bing_news_url(q), agent=USER_AGENT)
+                if not feed.entries:
+                    logger.warning(f"Search returned nothing for '{q}' (HTTP {feed.get('status', 'none')})")
+                for e in feed.entries[:10]:
+                    url = publisher_url(e.get("link", ""))
+                    if not url or source_link_problem(url):
+                        continue
+                    results.append({
+                        "title": clean_feed_text(e.get("title", "")),
+                        "source": e.get("news_source", "") or urllib.parse.urlparse(url).netloc.replace("www.", ""),
+                        "url": url,
+                        "summary": clean_feed_text(e.get("summary", "")),
+                        "region": region,
+                        "published": _entry_published(e),
+                        "origin": "search",
+                    })
+            except Exception as e:
+                logger.warning(f"Search failed for '{q}': {e}")
+        logger.info(f"Gathered {len(results)} search results.")
         return results
 
     def fetch_article(self, url):

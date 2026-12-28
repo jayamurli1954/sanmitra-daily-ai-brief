@@ -48,14 +48,13 @@ WIRE_FEEDS = [
     {"bureau": "USA", "source": "CNBC", "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"},
     {"bureau": "WORLD", "source": "BBC", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
     {"bureau": "WORLD", "source": "The Guardian", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss", "ai_section": True},
-    {"bureau": "WORLD", "source": "United Nations", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
     {"bureau": "CHINA", "source": "Sixth Tone", "url": "https://www.sixthtone.com/rss"},
     {"bureau": "CHINA", "source": "Rest of World", "url": "https://restofworld.org/feed/"},
     # Added 2026-10-28: free English coverage of China, Asia and India in place of the
     # subscription feeds removed on 2026-10-27, which left collector-only nights short.
     {"bureau": "CHINA", "source": "TechNode", "url": "https://technode.com/feed/"},
     {"bureau": "CHINA", "source": "Pandaily", "url": "https://pandaily.com/feed/"},
-    {"bureau": "ASIA", "source": "KrASIA", "url": "https://kr-asia.com/feed"},
+    {"bureau": "ASIA", "source": "KrASIA", "url": "https://console.kr-asia.com/feed"},
     {"bureau": "INDIA", "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/feed/"},
     {"bureau": "INDIA", "source": "The Economic Times", "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms"},
 ]
@@ -311,6 +310,9 @@ def fetch_feed(feed: Dict) -> List[Dict]:
     items = []
     try:
         resp = requests.get(url, headers=HEADERS, timeout=12)
+        if resp.status_code == 403:
+            # The Guardian refuses the browser-style agent but serves a plain feed reader.
+            resp = requests.get(url, headers={"User-Agent": "SanMitraNewsWire/1.1"}, timeout=12)
         if resp.status_code != 200 or not resp.content:
             print(f"    [!] {source} returned {resp.status_code}")
             return []
