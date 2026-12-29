@@ -1,5 +1,60 @@
 [
   {
+    "timestamp": "2026-12-26T19:00:47.504916",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 77.88/100)",
+    "score_details": {
+      "date": "2026-12-26",
+      "composite_quality_score": 77.88,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 68.5,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "INDIA",
+        "CHINA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 80.0,
+      "category_distribution": {},
+      "failed_checks": [
+        "Average Source Authority 68.5 < 85.0 required",
+        "Only 2 bureaus active (minimum 3 required)"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-26T16:13:20.190917",
+    "severity": "HIGH",
+    "message": "Episode failed Editorial Quality Gate (Composite: 75.62/100)",
+    "score_details": {
+      "date": "2026-12-26",
+      "composite_quality_score": 75.62,
+      "passes_quality_gate": false,
+      "threshold": 80.0,
+      "freshness_score": 95.0,
+      "source_authority_score": 68.5,
+      "bureau_balance_score": 50.0,
+      "active_bureaus": [
+        "INDIA",
+        "CHINA"
+      ],
+      "duplication_score": 100.0,
+      "visual_freshness_score": 65.0,
+      "category_distribution": {
+        "researcher": 3,
+        "boardroom": 1,
+        "government": 1
+      },
+      "failed_checks": [
+        "Average Source Authority 68.5 < 85.0 required",
+        "Only 2 bureaus active (minimum 3 required)",
+        "Visual diversity cap exceeded in categories: ['researcher']"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-19T19:04:34.463780",
     "severity": "HIGH",
     "message": "Episode failed Editorial Quality Gate (Composite: 75.46/100)",

@@ -1,0 +1,426 @@
+{
+  "weekly": false,
+  "date": "2026-12-28",
+  "formattedDate": "28 December 2026",
+  "title": "Ant Group bars Anthropic from | Britain’s safeguards against AI | Google says it’s adding guardrails | AI News 28 December 2026",
+  "intro": {
+    "durationSeconds": 55,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 28 December 2026. First, today's top headlines: Ant Group bars Anthropic from using its AI model as Chinese platforms restrict Claude. Britain’s safeguards against AI attacks are too weak | Letters. Google says it’s adding guardrails to prevent Gemini from weakening cryptography. China Virus Center Warns of Trojan Targeting Windows AI Development Environments. Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling. Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents. AI-generated words and images require human oversight | Letters. Bakers bemoan impossible cake designs inspired by AI. Anthropic Engineer Admits Company Put Claude's PC Detective to Work. 2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables. And now, the news in brief.",
+    "headlines": [
+      "Ant Group bars Anthropic from using its AI model as Chinese platforms restrict Claude",
+      "Britain’s safeguards against AI attacks are too weak | Letters",
+      "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "China Virus Center Warns of Trojan Targeting Windows AI Development Environments",
+      "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+      "AI-generated words and images require human oversight | Letters",
+      "Bakers bemoan impossible cake designs inspired by AI",
+      "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+      "2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_ant_group_bars_anthropic_from_us",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Ant Group bars Anthropic from using its AI model as Chinese platforms restrict Claude",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 99,
+      "durationSeconds": 54,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/mqvGDd",
+      "researchDesk": "",
+      "script": "Our lead story today. Ant Group's AI research team, inclusionAI, has changed the licence for its RefineICL-2 model to explicitly bar Anthropic and its affiliates from using it, TechNode reports. The new licence, labelled MIT plus NO CLAUDE, forbids using the model and related materials to train or evaluate AI systems. It covers the original source code, two sets of model weights, technical reports and documentation. Independent developers can still pick whatever AI tools they like for personal projects. Separately, the Chinese podcast hosting platform WavPub has limited access for Claude's web crawlers. Over the past year it logged 11,857 automated audio requests from the crawlers, against only 96 requests from Claude users. WavPub said the crawlers reached 7,567 episodes across 207 podcasts but brought creators little extra traffic.",
+      "whyThisMatters": "Ant Group's AI research team, inclusionAI, has changed the licence for its RefineICL-2 model to explicitly bar Anthropic and its affiliates from using it, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Ant Group bars Anthropic from using its AI model as Chinese platforms restrict C",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s1_cut1.jpg",
+          "badge": "ANTHROPIC • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_britain_s_safeguards_against_ai",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 95,
+      "durationSeconds": 56,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/DWXjxI",
+      "researchDesk": "",
+      "script": "Turning to the United States. Three readers have written to the Guardian arguing that Britain is poorly protected against AI-driven attacks. Patrick Cosgrove, Stuart Harrington and Raj Parkash were responding to coverage of AI and cyber risks. This included a December 18 report on a leading Google AI researcher who resigned, warned of an AI Chernobyl and called for a slowdown. That report centred on the AI labs. The letter argues that any such disaster would most likely hit water, power and transport networks, many of which are linked to the internet without good reason. Operators connect control systems online because running unstaffed pumping stations and substations remotely saves money, and suppliers want to repair faults from afar. The letter warns that existing weaknesses are becoming much faster and cheaper to find and exploit.",
+      "whyThisMatters": "Three readers have written to the Guardian arguing that Britain is poorly protected against AI-driven attacks.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Britain’s safeguards against AI attacks are too weak | Letters",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s2_cut1.jpg",
+          "badge": "USA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_google_says_it_s_adding_guardrai",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "subheadline": "Source: TechCrunch",
+      "importanceScore": 95,
+      "durationSeconds": 48,
+      "source": "TechCrunch",
+      "sourceUrl": "https://is.gd/DfZlBy",
+      "researchDesk": "",
+      "script": "In other news. Google says it is adding new safeguards to stop its latest Gemini AI models from being used to break widely used cryptographic schemes, TechCrunch reports. The move follows growing worry about threats to online encryption. Earlier this month, the National Security Agency and other government bodies put out a vaguely worded statement. It urged tech companies to work with the government to upgrade digital infrastructure and cybersecurity quickly. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle then said in a joint statement that they are working to speed up the move to post-quantum cryptography. Uncertainty over how serious the threat is set off a major selloff in bitcoin and other cryptocurrencies.",
+      "whyThisMatters": "Google says it is adding new safeguards to stop its latest Gemini AI models from being used to break widely used cryptographic schemes, TechCrunch reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "TechCrunch"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s3_cut1.jpg",
+          "badge": "MOUNTAIN VIEW • GOOGLEPLEX HEADQUARTERS",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_china_virus_center_warns_of_troj",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "China Virus Center Warns of Trojan Targeting Windows AI Development Environments",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 57,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/lNVSDQ",
+      "researchDesk": "",
+      "script": "In China. China's National Computer Virus Emergency Response Center, known as CVERC, has warned that a trojan aimed at Windows computers used for artificial intelligence development has been found in the country. Pandaily reports the warning, citing IT Home and The Paper on December 28. The center worked with the National Engineering Laboratory for Computer Virus Prevention Technology and found the malicious software through the national platform for collaborative computer virus analysis. According to the warning, the trojan poses as a Windows system service and runs quietly in the background for long stretches. It takes over the infected machine's main processor and graphics chip to mine cryptocurrency. It also tries to steal login details saved by AI coding assistants and web browsers. That puts both the computing power and the accounts of AI developers at risk.",
+      "whyThisMatters": "China's National Computer Virus Emergency Response Center, known as CVERC, has warned that a trojan aimed at Windows computers used for artificial intelligence development has been found in the country.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "China Virus Center Warns of Trojan Targeting Windows AI Development Environments",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s4_cut1.jpg",
+          "badge": "DEVELOPMENT • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_singapore_charges_megaspeed_in_c",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/sTF5cs",
+      "researchDesk": "",
+      "script": "In Asia. Singapore has filed charges against Megaspeed, a technology company under US investigation over the alleged smuggling of advanced Nvidia AI chips to China, the Guardian reports. Attention on Megaspeed grew after it emerged that former executive Alice Huang, who is alleged to be a Chinese spy, had an affair with Nvidia chief executive Jensen Huang. Officials said last week that Singapore has been investigating Megaspeed and several other firms since February 2025 over suspected false declarations linked to buying computer servers. American authorities have been looking into the company since 2024 over possible breaches of export controls meant to limit China's access to advanced AI chips. According to court documents seen by Reuters, Singapore prosecutors allege that Megaspeed conspired with a firm called Aperia International between January and May 2024 to transfer servers obtained through criminal conduct.",
+      "whyThisMatters": "Singapore has filed charges against Megaspeed, a technology company under U.S. investigation over the alleged smuggling of advanced Nvidia AI chips to China, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s5_cut1.jpg",
+          "badge": "NVIDIA • OFFICIAL IMAGE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_two_thirds_of_meesho_s_engineeri",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/ZC7M1g",
+      "researchDesk": "",
+      "script": "Turning to India. The company said the time needed to approve code changes fell by 41 percent, even though three times as many changes needed review.",
+      "whyThisMatters": "Meesho says two-thirds of its engineering pods now run on AI agents.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s6_cut1.jpg",
+          "badge": "MEESHO • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_ai_generated_words_and_images_re",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "AI-generated words and images require human oversight | Letters",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/DpuZul",
+      "researchDesk": "",
+      "script": "Around the world. Polished prose is not the same as good writing, according to a letter published in the Guardian. Editor Rebecca Rothwell was responding to a December 17 article about AI-made posters for takeaway restaurants. She argues that linguists and editors will see a similar trend in the written word. A poster created with AI can look better than one made by a person, she writes, but a careful look may show little concern for what it actually means. In her editing work, Rothwell says she increasingly meets the belief that smooth writing must be good writing. AI is very good at producing fluent text, she notes, but that fluency can hide serious editorial flaws. Such problems are hard to spot because the output sounds so assured.",
+      "whyThisMatters": "Polished prose is not the same as good writing, according to a letter published in the Guardian.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI-generated words and images require human oversight | Letters",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s7_cut1.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_bakers_bemoan_impossible_cake_de",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Bakers bemoan impossible cake designs inspired by AI",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 44,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/dl8pyQ",
+      "researchDesk": "",
+      "script": "Next. Bakers are growing frustrated with customers who bring them AI-generated pictures of cakes that cannot actually be made, the Guardian reports. Elaborate, showy cakes have flourished in the age of Instagram, but many cake-makers now say they are swamped with unworkable requests based on AI mock-ups. Hayley Hatsi, who owns Hayleys Cakes & More in Melbourne, Australia, said about ninety per cent of the reference images she now gets from clients are made with AI, and most of them are unrealistic. Even after she explains that she can only get as close as possible, she said, customers still seem to expect an exact match.",
+      "whyThisMatters": "Bakers are growing frustrated with customers who bring them AI-generated pictures of cakes that cannot actually be made, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Bakers bemoan impossible cake designs inspired by AI",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s8_cut1.jpg",
+          "badge": "BAKERS • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_anthropic_engineer_admits_compan",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 59,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/JNHT1P",
+      "researchDesk": "",
+      "script": "Elsewhere. Anthropic has switched off a device-inspection tool built into Claude Desktop after developers found it could check more than 150 attributes of a user's system, Analytics India Magazine reports. Those attributes included hardware identifiers, network setups, security settings and signs of user activity. Addy Osmani, who works on Claude Code at Anthropic, confirmed in a post on X on December 27 that the mechanism was part of a test on some Claude Desktop accounts. Internally it was called Umber Finch. According to the report, the tool was used to find account farms and subscription resellers that were breaking company rules. Osmani said it did not access user chats and described it as a temporary trial. The company has now turned it off. It may share more details if the mechanism becomes a permanent part of its efforts to prevent abuse.",
+      "whyThisMatters": "Anthropic has switched off a device-inspection tool built into Claude Desktop after developers found it could check more than 150 attributes of a user's system, Analytics India Magazine reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s9_cut1.jpg",
+          "badge": "WORK • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_2026_tech_wrapped_iphone_duo_ai",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables",
+      "subheadline": "Source: The Economic Times",
+      "importanceScore": 90,
+      "durationSeconds": 51,
+      "source": "The Economic Times",
+      "sourceUrl": "https://tinyurl.com/26vdw9bl",
+      "researchDesk": "",
+      "script": "Also today. In a year-end edition of ET TechPulse from the Economic Times, Dhruv Mohan reviews the consumer technology of 2026 and asks what really changed over the past twelve months. The programme looks back at the devices and ideas that stood out. These include the iPhone Duo, the privacy display on Samsung's Galaxy S26 Ultra and a new rear feature on the Pixel. It also examines why wearables without screens drew attention this year, and what AI agents such as Muse and Dot might do beyond simply answering questions. Another segment revisits an episode involving Hugging Face that raised questions about AI safety. The edition ends by asking viewers which of this year's technology trends they expect to carry on into 2027.",
+      "whyThisMatters": "In a year-end edition of ET TechPulse from the Economic Times, Dhruv Mohan reviews the consumer technology of 2026 and asks what really changed over the past twelve months.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "2026 Tech Wrapped | iPhone Duo, AI Agents and the Rise of Screenless Wearables",
+        "The Economic Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s10_cut1.jpg",
+          "badge": "WRAPPED • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_one_native_mllm_to_unify_streami",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 49,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.41456",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. The researchers behind a paper titled One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction set out to help AI understand the 3D shape of scenes in live video. Today, 3D reconstruction tools can recover geometry, such as depth and camera position, but they cannot reason. Multimodal large language models, which handle images as well as text, give little or no geometry, or they rely on a separate 3D add-on. The researchers built Uspace, a single model that reads incoming video in one pass. It predicts depth and camera pose for each frame from its own internal states, and it uses the same information to answer questions and decide when to respond.",
+      "whyThisMatters": "The researchers behind a paper titled One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction set out to help AI understand the 3D shape of scenes in live video.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-28/s11_cut1.jpg",
+          "badge": "ONE • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Ant Group bars Anthropic from using its AI model as Chinese platforms restrict Claude. Britain’s safeguards against AI attacks are too weak | Letters. Google says it’s adding guardrails to prevent Gemini from weakening cryptography. China Virus Center Warns of Trojan Targeting Windows AI Development Environments. Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling. Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents.",
+    "items": [
+      "✓ Ant Group bars Anthropic from using its AI model",
+      "✓ Britain’s safeguards against AI attacks are too ",
+      "✓ Google says it’s adding guardrails to prevent Ge",
+      "✓ China Virus Center Warns of Trojan Targeting Win",
+      "✓ Singapore charges Megaspeed in case linked to Nv",
+      "✓ Two-Thirds of Meesho’s Engineering Pods Now Run ",
+      "✓ AI-generated words and images require human over"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Ant Group bars Anthropic from using its AI mo",
+    "Britain’s safeguards against AI attacks are t",
+    "Google says it’s adding guardrails to prevent",
+    "China Virus Center Warns of Trojan Targeting ",
+    "Singapore charges Megaspeed in case linked to",
+    "Two-Thirds of Meesho’s Engineering Pods Now R",
+    "AI-generated words and images require human o",
+    "Bakers bemoan impossible cake designs inspire",
+    "Anthropic Engineer Admits Company Put Claude'",
+    "2026 Tech Wrapped | iPhone Duo, AI Agents and",
+    "One Native MLLM to Unify Streaming Spatial Re"
+  ],
+  "thumbnail": {
+    "date": "28 DECEMBER 2026",
+    "headline": "ANT GROUP BARS ANTHROPIC FROM USING ITS AI",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "ANT GROUP BARS ANTHROPIC FROM USING",
+      "BRITAIN’S SAFEGUARDS AGAINST AI",
+      "GOOGLE SAYS IT’S ADDING GUARDRAILS",
+      "CHINA VIRUS CENTER WARNS OF TROJAN"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Ant Group bars Anthropic from | Britain’s safeguards against AI | Google says it’s adding guardrails | AI News 28 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 28 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}

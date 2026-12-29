@@ -1,0 +1,138 @@
+{
+  "weekly": false,
+  "date": "2026-12-26",
+  "formattedDate": "26 December 2026",
+  "title": "1,885 Sign-Ups Show What | ACE Robotics Unveils XiaoMan, | AI News 26 December 2026",
+  "intro": {
+    "durationSeconds": 20,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 26 December 2026. First, today's top headlines: 1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026. ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture. And now, the news in brief.",
+    "headlines": [
+      "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+      "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_1_885_sign_ups_show_what_develop",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 99,
+      "durationSeconds": 50,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/YOsX0E",
+      "researchDesk": "",
+      "script": "Our lead story today. Most of the events AIM runs for brands are small and private. They are open, publicly listed and built to fill a room with people who write code, which makes them the one part of AIM 's custom events business where the numbers can be reported in full. In 2026, AIM ran a series of developer-facing events for technology brands, listed on aim.media . The year opened with a hardware developer meetup in Bengaluru in January and a data-platform masterclass there a few weeks later. It continued with a run of day-long build workshops for an AI services firm in Chennai, Hyderabad, and Kolkata, and two GenAI meetups for a hardware partner in Hyderabad and Mumbai.",
+      "whyThisMatters": "Most of the events AIM runs for brands are small and private.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-26/s1_cut1.jpg",
+          "badge": "INDIA • SPECIAL REPORT",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_ace_robotics_unveils_xiaoman_xia",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 95,
+      "durationSeconds": 52,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/eX1cVd",
+      "researchDesk": "",
+      "script": "In China. ACE Robotics showed three robots for on-demand retail, hotel laundry and open-environment operations, trained with a general model and its Kairos 3.2 world model. ACE Robotics, a Shanghai embodied AI company, held a launch event on December 25 and showed three robots trained with its dual-brain architecture, which combines a general model with its Kairos 3.2 world model, China Youth Daily reported. The three robots are XiaoMan, XiaoXin and XiaoTu, aimed at on-demand retail, hotel laundry services and autonomous operations in open environments. The report said ACE Robotics has completed adaptation with Huawei Cloud. Under the dual-brain architecture, the general model handles task understanding, planning and tool orchestration, while the Kairos world model handles understanding of the physical environment, prediction, execution and feedback.",
+      "whyThisMatters": "ACE Robotics showed three robots for on-demand retail, hotel laundry and open-environment operations, trained with a general model and its Kairos 3.2 world model.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Arch",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-26/s2_cut1.jpg",
+          "badge": "CHINA • SPECIAL REPORT",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. 1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026. ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture.",
+    "items": [
+      "✓ 1,885 Sign-Ups Show What Developers Wanted From ",
+      "✓ ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "1,885 Sign-Ups Show What Developers Wanted Fr",
+    "ACE Robotics Unveils XiaoMan, XiaoXin and Xia"
+  ],
+  "thumbnail": {
+    "date": "26 DECEMBER 2026",
+    "headline": "1,885 SIGN-UPS SHOW WHAT DEVELOPERS WANTED",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "1,885 SIGN-UPS SHOW WHAT DEVELOPERS",
+      "ACE ROBOTICS UNVEILS XIAOMAN,"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "1,885 Sign-Ups Show What | ACE Robotics Unveils XiaoMan, | AI News 26 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 26 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "weekly": false,
+  "date": "2026-12-29",
+  "formattedDate": "29 December 2026",
+  "title": "Cyber Losses at Indian Banks, | Moore Threads unveils new AI | How robots earn their keep, from | AI News 29 December 2026",
+  "intro": {
+    "durationSeconds": 60,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 29 December 2026. First, today's top headlines: Cyber Losses at Indian Banks, NBFCs Surge 5.5x to 419 crore rupees in 2026. Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster. How robots earn their keep, from takeout runs to security patrols. AI Infrastructure Boom Pushes US Trade Deficit to All-Time High. Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking. Kuka and Heyi unveil mobile robotic workstation for finishing metal castings. Ant Group’s robotics startup Robbyant raises nearly 900 million dollars in Series A funding. AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities. Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study. Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts. And now, the news in brief.",
+    "headlines": [
+      "Cyber Losses at Indian Banks, NBFCs Surge 5.5x to 419 crore rupees in 2026",
+      "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+      "How robots earn their keep, from takeout runs to security patrols",
+      "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+      "Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking",
+      "Kuka and Heyi unveil mobile robotic workstation for finishing metal castings",
+      "Ant Group’s robotics startup Robbyant raises nearly 900 million dollars in Series A funding",
+      "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities",
+      "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study",
+      "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_cyber_losses_at_indian_banks_nbf",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Cyber Losses at Indian Banks, NBFCs Surge 5.5x to 419 crore rupees in 2026",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 99,
+      "durationSeconds": 51,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/XlqDLP",
+      "researchDesk": "",
+      "script": "Our lead story today. The banking and financial sector in India is currently facing a cybersecurity challenge amid rampant adoption of digital banking, AI, and third-party tools. The number of cybersecurity incidents reported by entities regulated by the Reserve Bank of India (RBI) more than doubled to 384 in 2026, as of December 21, compared to 181 incidents recorded in the whole of 2025, according to data shared by the government in the Rajya Sabha. Financial losses from these incidents surged nearly 5.5x to 419.23 crore rupees in 2026, up from 76.08 crore rupees the previous year. Minister of State for Finance Pankaj Chaudhary, in a written response, clarified that the actual financial losses could be lower once the recoveries are completed.",
+      "whyThisMatters": "The banking and financial sector in India is currently facing a cybersecurity challenge amid rampant adoption of digital banking, AI, and third-party tools.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Cyber Losses at Indian Banks, NBFCs Surge 5.5x to 419 crore rupees in 2026",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s1_cut1.jpg",
+          "badge": "TENCENT • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_moore_threads_unveils_new_ai_tra",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 95,
+      "durationSeconds": 54,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/6DyjoO",
+      "researchDesk": "",
+      "script": "In China. Chinese GPU maker Moore Threads unveiled its new flagship MTT S6000 training processor and MTT T1000 inference chip at its annual developer conference on Tuesday, alongside a supercomputing architecture designed to accommodate 100,000 GPUs. The S6000 supports native FP4 computation and higher-bandwidth connections between GPUs. Moore Threads also introduced the SGX6000H server, which combines 16 S6000 processors and 2.3TB of memory. The company claims the server delivers roughly five times the large-model training performance of its previous S5000 platform. The T1000 targets inference workloads ranging from large language models and video generation to search and recommendation systems. Moore Threads has also developed a 32-GPU configuration for the chip, while its larger Ku’e 3.0 computing cluster is designed to support AI models with more than 10 trillion parameters.",
+      "whyThisMatters": "Chinese GPU maker Moore Threads unveiled its new flagship MTT S6000 training processor and MTT T1000 inference chip at its annual developer conference on Tuesday, alongside a supercomputing architecture designed to accom",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU ",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s2_cut1.jpg",
+          "badge": "CEREBRAS • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_how_robots_earn_their_keep_from",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "How robots earn their keep, from takeout runs to security patrols",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/VZn56R",
+      "researchDesk": "",
+      "script": "In Asia. If you’ve ever spent the last ten minutes before dinner watching a little dot inch across a map, you know how slowly a takeout order can move. When a robot is bringing the food, someone else may be watching it, too. South Korean startup NEUBILITY still relies on […]",
+      "whyThisMatters": "If you’ve ever spent the last ten minutes before dinner watching a little dot inch across a map, you know how slowly a takeout order can move.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "How robots earn their keep, from takeout runs to security patrols",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s3_cut1.jpg",
+          "badge": "KRASIA • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_ai_infrastructure_boom_pushes_us",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/uE3vyz",
+      "researchDesk": "",
+      "script": "Turning to India. The US goods trade deficit widened 8.7% to a record 162.7 billion dollars in November, data from the Census Bureau showed on Monday.",
+      "whyThisMatters": "The US goods trade deficit widened 8.7% to a record $162.7 billion in November, data from the Census Bureau showed on Monday.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s4_cut1.jpg",
+          "badge": "MOORE THREADS • OFFICIAL LOGO",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_unitree_open_sources_robotic_han",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 51,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/EnR6bJ",
+      "researchDesk": "",
+      "script": "In China. Unitree Robotics has released open-source software that enables its Dex5-S robotic hand to spin a pen and replicate human finger movements in real time using an ordinary camera. The company’s pen-spinning system uses reinforcement learning and a predictive world model to simulate how a pen moves and interacts with individual fingers. Unitree trains the robotic hand in parallel GPU simulations before transferring the learned movements to physical hardware, where a depth camera tracks the pen without requiring visual markers. The separate vision-based teleoperation system allows users to control all 22 degrees of freedom of the robotic hand without wearing motion-tracking gloves. The Dex5-S, introduced in September, weighs around 620 grams and starts at RMB 39,900 (5,950 dollars ) per hand.",
+      "whyThisMatters": "Unitree Robotics has released open-source software that enables its Dex5-S robotic hand to spin a pen and replicate human finger movements in real time using an ordinary camera.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Unitree open-sources robotic hand controls for pen spinning and camera-based mot",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s5_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_kuka_and_heyi_unveil_mobile_robo",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Kuka and Heyi unveil mobile robotic workstation for finishing metal castings",
+      "subheadline": "Source: KrASIA",
+      "importanceScore": 90,
+      "durationSeconds": 54,
+      "source": "KrASIA",
+      "sourceUrl": "https://is.gd/uJq2CC",
+      "researchDesk": "",
+      "script": "Also today. Kuka and Chinese robotics company Heyi Precision Intelligent Manufacturing (HYM) have unveiled a mobile workstation that can scan metal castings, generate toolpaths for a robotic arm, and begin processing without requiring operators to program each new part. Designed for foundries that produce a wide variety of parts in small batches, the modular workstation combines a heavy-duty Kuka robot with HYM’s autonomous adaptable robotics system (AARS), which uses artificial intelligence to plan robotic movements. The companies said the system is designed for rapid deployment and can be upgraded to support additional operations. As small-batch production becomes more common in discrete manufacturing, frequent changeovers expose a costly limitation of conventional automation. Changes in a part’s dimensions can require operators to teach a robot its movements again or program it offline.",
+      "whyThisMatters": "Kuka and Chinese robotics company Heyi Precision Intelligent Manufacturing (HYM) have unveiled a mobile workstation that can scan metal castings, generate toolpaths for a robotic arm, and begin processing without requiri",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Kuka and Heyi unveil mobile robotic workstation for finishing metal castings",
+        "KrASIA"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s6_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_ant_group_s_robotics_startup_rob",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Ant Group’s robotics startup Robbyant raises nearly 900 million dollars in Series A funding",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 25,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/VWyHvL",
+      "researchDesk": "",
+      "script": "In other news. Robbyant, the embodied AI company backed by Ant Group, announced Tuesday that it has raised RMB 6 billion (896 million dollars ) in a Series A funding round involving more than 20 institutional and strategic investors. Participants included China Telecom’s AI investment fund, Shenzhen Capital Group, Legend Capital, Primavera Capital and Cathay Capital, alongside industrial investors and […]",
+      "whyThisMatters": "Robbyant, the embodied AI company backed by Ant Group, announced Tuesday that it has raised RMB 6 billion ($896 million) in a Series A funding round involving more than 20 institutional and strategic investors.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Ant Group’s robotics startup Robbyant raises nearly 900 million dollars in Serie",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s7_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_agibot_debuts_nora_humanoid_robo",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/QX6r1K",
+      "researchDesk": "",
+      "script": "Next. Humanoid robots are gradually expanding into new application areas. Chinese robotics startup AgiBot today unveiled NORA, a highly anthropomorphic humanoid robot making its first public appearance in concept form. Described by the company as the world’s first embodied idol, NORA can perform dances, backbends, and runway walks, while supporting facial expressions and multimodal interactions.",
+      "whyThisMatters": "Humanoid robots are gradually expanding into new application areas.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s8_cut1.jpg",
+          "badge": "SHENZHEN • TENCENT SEAFRONT TOWERS",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_fewer_young_workers_are_getting",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/6tH7L0",
+      "researchDesk": "",
+      "script": "Turning to India. A study of 294 occupations found that younger workers were losing ground in AI-exposed jobs even before ChatGPT's launch, raising concerns about entry-level",
+      "whyThisMatters": "A study of 294 occupations found that younger workers were losing ground in AI-exposed jobs even before ChatGPT's launch, raising concerns about entry-level",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s9_cut1.jpg",
+          "badge": "INDIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_coforge_combines_nexa_and_nuuron",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/kI5ksI",
+      "researchDesk": "",
+      "script": "Also today. Coforge's new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster.",
+      "whyThisMatters": "Coforge's new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-29/s10_cut1.jpg",
+          "badge": "MISINFORMATION • CONTEXTUAL REPORTING",
+          "panDirection": "zoomOut"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Cyber Losses at Indian Banks, NBFCs Surge 5.5x to 419 crore rupees in 2026. Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster. How robots earn their keep, from takeout runs to security patrols. AI Infrastructure Boom Pushes US Trade Deficit to All-Time High. Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking. Kuka and Heyi unveil mobile robotic workstation for finishing metal castings.",
+    "items": [
+      "✓ Cyber Losses at Indian Banks, NBFCs Surge 5.5x t",
+      "✓ Moore Threads unveils new AI training and infere",
+      "✓ How robots earn their keep, from takeout runs to",
+      "✓ AI Infrastructure Boom Pushes US Trade Deficit t",
+      "✓ Unitree open-sources robotic hand controls for p",
+      "✓ Kuka and Heyi unveil mobile robotic workstation ",
+      "✓ Ant Group’s robotics startup Robbyant raises nea"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Cyber Losses at Indian Banks, NBFCs Surge 5.5",
+    "Moore Threads unveils new AI training and inf",
+    "How robots earn their keep, from takeout runs",
+    "AI Infrastructure Boom Pushes US Trade Defici",
+    "Unitree open-sources robotic hand controls fo",
+    "Kuka and Heyi unveil mobile robotic workstati",
+    "Ant Group’s robotics startup Robbyant raises ",
+    "AgiBot debuts NORA humanoid robot with human-",
+    "Fewer Young Workers Are Getting Hired, but Do",
+    "Coforge Combines NEXA and Nuuron to Bring AI "
+  ],
+  "thumbnail": {
+    "date": "29 DECEMBER 2026",
+    "headline": "CYBER LOSSES AT INDIAN BANKS, NBFCS SURGE",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "CYBER LOSSES AT INDIAN BANKS, NBFCS",
+      "MOORE THREADS UNVEILS NEW AI",
+      "HOW ROBOTS EARN THEIR KEEP, FROM",
+      "AI INFRASTRUCTURE BOOM PUSHES US"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Cyber Losses at Indian Banks, | Moore Threads unveils new AI | How robots earn their keep, from | AI News 29 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 29 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}

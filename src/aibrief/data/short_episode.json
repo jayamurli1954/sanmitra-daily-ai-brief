@@ -1,144 +1,189 @@
 {
-  "date": "2026-12-23",
-  "dateLabel": "23 DECEMBER 2026",
+  "date": "2026-12-28",
+  "dateLabel": "28 DECEMBER 2026",
   "kicker": "BREAKING",
-  "headline": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
+  "headline": "Ant Group bars Anthropic from using its AI model as Chinese platforms restrict Claude",
   "subhead": "",
-  "source": "Source: Analytics India Magazine",
-  "audioFile": "audio/aibrief/short_2026-12-23_lead.mp3",
-  "voiceFrames": 1161,
+  "source": "Source: TechNode",
+  "audioFile": "audio/aibrief/short_2026-12-28_lead.mp3",
+  "voiceFrames": 1645,
   "endCardFrames": 75,
   "images": [
     {
-      "src": "aibrief/assets/editorial/2026-12-23/s1_cut1.jpg",
-      "label": "SAP"
+      "src": "aibrief/assets/editorial/2026-12-28/s1_cut1.jpg",
+      "label": "ANTHROPIC • OFFICIAL LOGO"
     }
   ],
   "cues": [
     {
-      "text": "SAP has opened exclusive",
+      "text": "Ant Group's AI research",
       "start": 0,
-      "end": 49
+      "end": 39
     },
     {
-      "text": "talks to buy Pigment,",
-      "start": 49,
-      "end": 83
+      "text": "team, inclusionAI, has",
+      "start": 39,
+      "end": 106
     },
     {
-      "text": "a French enterprise",
-      "start": 97,
-      "end": 123
+      "text": "changed the licence for",
+      "start": 106,
+      "end": 143
     },
     {
-      "text": "software startup, as the",
-      "start": 123,
-      "end": 179
+      "text": "its RefineICL-2 model to",
+      "start": 143,
+      "end": 197
     },
     {
-      "text": "German company deepens its",
-      "start": 179,
-      "end": 221
+      "text": "explicitly bar Anthropic",
+      "start": 197,
+      "end": 244
     },
     {
-      "text": "effort to apply artificial",
-      "start": 221,
-      "end": 257
+      "text": "and its affiliates from",
+      "start": 244,
+      "end": 275
     },
     {
-      "text": "intelligence to business",
-      "start": 257,
-      "end": 299
+      "text": "using it, TechNode",
+      "start": 275,
+      "end": 311
     },
     {
-      "text": "planning and",
-      "start": 299,
-      "end": 321
+      "text": "reports.",
+      "start": 311,
+      "end": 320
     },
     {
-      "text": "decision-making, Analytics",
-      "start": 321,
-      "end": 365
+      "text": "The new licence,",
+      "start": 358,
+      "end": 382
     },
     {
-      "text": "India Magazine reports.",
-      "start": 365,
-      "end": 407
+      "text": "labelled MIT plus NO",
+      "start": 382,
+      "end": 436
     },
     {
-      "text": "The deal is reportedly",
-      "start": 443,
-      "end": 470
+      "text": "CLAUDE, forbids using the",
+      "start": 436,
+      "end": 486
     },
     {
-      "text": "worth about 3.2 billion",
-      "start": 470,
-      "end": 526
+      "text": "model and related",
+      "start": 486,
+      "end": 510
     },
     {
-      "text": "dollars , though the two",
-      "start": 526,
-      "end": 569
+      "text": "materials to train or",
+      "start": 510,
+      "end": 554
     },
     {
-      "text": "companies, which announced",
-      "start": 569,
-      "end": 604
+      "text": "evaluate AI systems.",
+      "start": 554,
+      "end": 596
     },
     {
-      "text": "the talks on December 22,",
-      "start": 604,
-      "end": 647
+      "text": "It covers the original",
+      "start": 631,
+      "end": 659
     },
     {
-      "text": "did not reveal financial",
-      "start": 668,
-      "end": 701
+      "text": "source code, two sets of",
+      "start": 659,
+      "end": 714
     },
     {
-      "text": "terms.",
-      "start": 701,
-      "end": 716
+      "text": "model weights, technical",
+      "start": 714,
+      "end": 750
     },
     {
-      "text": "The purchase still",
-      "start": 741,
-      "end": 775
+      "text": "reports and documentation.",
+      "start": 750,
+      "end": 790
     },
     {
-      "text": "requires consultation with",
-      "start": 775,
-      "end": 821
+      "text": "Independent developers can",
+      "start": 826,
+      "end": 875
     },
     {
-      "text": "Pigment's works council",
-      "start": 821,
-      "end": 854
+      "text": "still pick whatever AI",
+      "start": 875,
+      "end": 914
     },
     {
-      "text": "and regulatory clearance,",
-      "start": 854,
-      "end": 895
+      "text": "tools they like for",
+      "start": 914,
+      "end": 948
     },
     {
-      "text": "and is expected to close",
-      "start": 895,
-      "end": 949
+      "text": "personal projects.",
+      "start": 948,
+      "end": 976
     },
     {
-      "text": "in the first half of 2027.",
-      "start": 949,
-      "end": 1010
+      "text": "Separately, the Chinese",
+      "start": 1008,
+      "end": 1052
+    },
+    {
+      "text": "podcast hosting platform",
+      "start": 1052,
+      "end": 1098
+    },
+    {
+      "text": "WavPub has limited access",
+      "start": 1098,
+      "end": 1147
+    },
+    {
+      "text": "for Claude's web crawlers.",
+      "start": 1147,
+      "end": 1190
+    },
+    {
+      "text": "Over the past year it",
+      "start": 1214,
+      "end": 1255
+    },
+    {
+      "text": "logged 11,857 automated",
+      "start": 1255,
+      "end": 1337
+    },
+    {
+      "text": "audio requests from the",
+      "start": 1337,
+      "end": 1382
+    },
+    {
+      "text": "crawlers, against only 96",
+      "start": 1382,
+      "end": 1447
+    },
+    {
+      "text": "requests from Claude",
+      "start": 1447,
+      "end": 1481
+    },
+    {
+      "text": "users.",
+      "start": 1481,
+      "end": 1488
     },
     {
       "text": "Watch the full episode on",
-      "start": 1030,
-      "end": 1082
+      "start": 1523,
+      "end": 1566
     },
     {
       "text": "SanMitra AI News Wire.",
-      "start": 1082,
-      "end": 1129
+      "start": 1566,
+      "end": 1613
     }
   ],
   "ctaTitle": "Full episode on YouTube",
