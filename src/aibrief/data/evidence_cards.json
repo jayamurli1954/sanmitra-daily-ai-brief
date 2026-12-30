@@ -1,137 +1,80 @@
 {
-  "s1_ant_group_bars_anthropic_from_us": [
+  "s1_cyber_losses_at_indian_banks_nbf": [
     {
-      "type": "stat",
-      "shown": "11,857",
-      "label": "automated audio requests from the crawlers",
-      "start": 39.5,
-      "end": 45.0
+      "type": "reported",
+      "text": "Entities regulated by the Reserve Bank of India reported 384 cybersecurity incidents in 2026 as of December 21.",
+      "highlight": "384 cybersecurity incidents in 2026 as of December 21",
+      "source": "Analytics India Magazine",
+      "start": 12.88,
+      "end": 18.38
     },
     {
       "type": "stat",
-      "shown": "7,567",
-      "label": "episodes across 207 podcasts",
-      "start": 49.94,
-      "end": 55.44
+      "shown": "181",
+      "label": "incidents logged across all of 2025",
+      "start": 23.88,
+      "end": 29.38
     }
   ],
-  "s2_britain_s_safeguards_against_ai": [
+  "s2_moore_threads_unveils_new_ai_tra": [
     {
-      "type": "reported",
-      "text": "This included a December 18 report on a leading Google AI researcher who resigned, warned of an AI Chernobyl and called for a slowdown.",
-      "highlight": "an AI Chernobyl and called for a slowdown",
-      "source": "The Guardian",
-      "start": 15.7,
-      "end": 21.2
+      "type": "stat",
+      "shown": "5×",
+      "label": "faster than its earlier S5000 platform",
+      "start": 51.34,
+      "end": 56.84
     }
   ],
-  "s3_google_says_it_s_adding_guardrai": [
+  "s3_how_robots_earn_their_keep_from": [],
+  "s4_ai_infrastructure_boom_pushes_us": [
     {
       "type": "reported",
-      "text": "Google says it is adding new safeguards to stop its latest Gemini AI models from being used to break widely used cryptographic schemes, TechCrunch reports.",
-      "highlight": "it is adding new safeguards to stop its latest Gemini AI models from being used to break widely used cryptographic schemes, TechCrunch reports",
-      "source": "TechCrunch",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "reported",
-      "text": "It urged tech companies to work with the government to upgrade digital infrastructure and cybersecurity quickly.",
-      "highlight": "tech companies to work with the government to upgrade digital infrastructure and cybersecurity quickly",
-      "source": "TechCrunch",
-      "start": 22.7,
-      "end": 28.2
-    }
-  ],
-  "s4_china_virus_center_warns_of_troj": [
-    {
-      "type": "reported",
-      "text": "China's National Computer Virus Emergency Response Center, known as CVERC, has warned that a trojan aimed at Windows computers used for artificial intelligence development has been found in the country.",
-      "highlight": "a trojan aimed at Windows computers used for artificial intelligence development has been found in the country",
-      "source": "Pandaily",
-      "start": 2.0,
-      "end": 7.5
-    }
-  ],
-  "s5_singapore_charges_megaspeed_in_c": [
-    {
-      "type": "name",
-      "name": "JENSEN HUANG",
-      "role": "Chief executive, Nvidia",
-      "start": 22.48,
-      "end": 26.48
-    },
-    {
-      "type": "reported",
-      "text": "Officials said last week that Singapore has been investigating Megaspeed and several other firms since February 2025 over suspected false declarations linked to buying computer servers.",
-      "highlight": "Singapore has been investigating Megaspeed and several other firms since February 2025 over suspected false declarations linked to buying computer servers",
-      "source": "The Guardian",
-      "start": 24.22,
-      "end": 29.72
-    }
-  ],
-  "s6_two_thirds_of_meesho_s_engineeri": [
-    {
-      "type": "reported",
-      "text": "The company said the time needed to approve code changes fell by 41 percent, even though three times as many changes needed review.",
-      "highlight": "the time needed to approve code changes fell by 41 percent, even though three times as many changes needed review",
+      "text": "The US goods trade deficit grew 8.7% in November to a record 162.7 billion dollars , Census Bureau data released on Monday showed, according to Analytics India Magazine.",
+      "highlight": "Monday showed, according to Analytics India Magazine",
       "source": "Analytics India Magazine",
       "start": 2.0,
       "end": 7.5
     }
   ],
-  "s7_ai_generated_words_and_images_re": [
+  "s5_unitree_open_sources_robotic_han": [],
+  "s6_kuka_and_heyi_unveil_mobile_robo": [
     {
       "type": "reported",
-      "text": "Polished prose is not the same as good writing, according to a letter published in the Guardian.",
-      "highlight": "in the Guardian",
-      "source": "The Guardian",
-      "start": 2.0,
-      "end": 7.5
-    },
-    {
-      "type": "reported",
-      "text": "In her editing work, Rothwell says she increasingly meets the belief that smooth writing must be good writing.",
-      "highlight": "smooth writing must be good writing",
-      "source": "The Guardian",
-      "start": 29.32,
-      "end": 34.82
+      "text": "The two companies said the system can be set up quickly and upgraded later to take on more operations.",
+      "highlight": "the system can be set up quickly and upgraded later to take on more operations",
+      "source": "KrASIA",
+      "start": 38.72,
+      "end": 44.22
     }
   ],
-  "s8_bakers_bemoan_impossible_cake_de": [
-    {
-      "type": "dateline",
-      "place": "MELBOURNE",
-      "date": null,
-      "start": 0.4,
-      "end": 4.5
-    },
-    {
-      "type": "reported",
-      "text": "Hayley Hatsi, who owns Hayleys Cakes & More in Melbourne, Australia, said about ninety per cent of the reference images she now gets from clients are made with AI, and most of them are unrealistic.",
-      "highlight": "about ninety per cent of the reference images she now gets from clients are made with AI",
-      "source": "The Guardian",
-      "start": 18.25,
-      "end": 23.75
-    }
-  ],
-  "s9_anthropic_engineer_admits_compan": [
+  "s7_ant_group_s_robotics_startup_rob": [
     {
       "type": "stat",
-      "shown": "150+",
-      "label": "attributes of a user's system",
-      "start": 7.82,
-      "end": 13.32
-    },
-    {
-      "type": "reported",
-      "text": "Osmani said it did not access user chats and described it as a temporary trial.",
-      "highlight": "it did not access user chats and described it as a temporary trial",
-      "source": "Analytics India Magazine",
-      "start": 42.74,
-      "end": 48.24
+      "shown": "$896 MILLION",
+      "label": "in a Series A round, TechNode reports",
+      "start": 7.7,
+      "end": 13.2
     }
   ],
-  "s10_2026_tech_wrapped_iphone_duo_ai": [],
-  "s11_one_native_mllm_to_unify_streami": []
+  "s8_agibot_debuts_nora_humanoid_robo": [],
+  "s9_fewer_young_workers_are_getting": [
+    {
+      "type": "stat",
+      "shown": "294",
+      "label": "occupations",
+      "start": 4.52,
+      "end": 10.02
+    }
+  ],
+  "s10_coforge_combines_nexa_and_nuuron": [],
+  "s11_llada3_0_live_listening_speaking": [
+    {
+      "type": "reported",
+      "text": "Researchers have released an open-source voice model in a paper titled LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex.",
+      "highlight": "an open-source voice model in a paper titled LLaDA3.0-Live: Listening, Speaking",
+      "source": "arXiv Pre-print",
+      "start": 2.02,
+      "end": 7.52
+    }
+  ]
 }

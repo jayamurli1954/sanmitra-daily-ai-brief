@@ -1,16 +1,16 @@
 {
   "winning_variant": "Variant A (Breaking Red)",
-  "winning_score": 61.97,
+  "winning_score": 61.71,
   "primary_output": "out/aibrief/thumbnail_primary.png",
-  "date_alias_output": "out/aibrief/thumbnail_2026-12-28.png",
+  "date_alias_output": "out/aibrief/thumbnail_2026-12-29.png",
   "rankings": [
     {
       "variant": "Variant A (Breaking Red)",
       "path": "out/aibrief/thumb_A.png",
       "exists": true,
-      "total_score": 61.97,
-      "contrast_score": 13.82,
-      "vibrancy_score": 19.15,
+      "total_score": 61.71,
+      "contrast_score": 13.62,
+      "vibrancy_score": 19.09,
       "mobile_acuity_score": 25.0,
       "hero_prominence_score": 4.0
     },
@@ -18,9 +18,9 @@
       "variant": "Variant B (Exclusive Cyan)",
       "path": "out/aibrief/thumb_B.png",
       "exists": true,
-      "total_score": 60.73,
-      "contrast_score": 13.67,
-      "vibrancy_score": 18.06,
+      "total_score": 60.45,
+      "contrast_score": 13.46,
+      "vibrancy_score": 17.99,
       "mobile_acuity_score": 25.0,
       "hero_prominence_score": 4.0
     },
@@ -28,9 +28,9 @@
       "variant": "Variant C (Critical Emerald)",
       "path": "out/aibrief/thumb_C.png",
       "exists": true,
-      "total_score": 57.67,
-      "contrast_score": 13.68,
-      "vibrancy_score": 14.99,
+      "total_score": 57.38,
+      "contrast_score": 13.48,
+      "vibrancy_score": 14.9,
       "mobile_acuity_score": 25.0,
       "hero_prominence_score": 4.0
     }

@@ -1,6 +1,156 @@
 {
   "history": [
     {
+      "date": "2026-12-30",
+      "count": 18,
+      "assets": [
+        {
+          "date": "2026-12-30",
+          "filename": "s1_cut1.jpg",
+          "url": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png#logo",
+          "badge": "OPENAI • OFFICIAL LOGO",
+          "phash": "c6d2396d6771309a",
+          "category": "boardroom"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s2_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HuaweiShenzhen.jpg/1920px-HuaweiShenzhen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "badge": "HUAWEI",
+          "phash": "b6b66c2469694b69",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s3_cut1.jpg",
+          "url": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "phash": "local_fallback",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s4_cut1.jpg",
+          "url": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "phash": "local_fallback",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s5_cut1.jpg",
+          "url": "aibrief/assets/fallbacks/default_ai_brain_ai.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "phash": "local_fallback",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s6_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Phase_4_of_Alibaba_Xixi_Park_20200913.jpg/1280px-Phase_4_of_Alibaba_Xixi_Park_20200913.jpg",
+          "badge": "HANGZHOU • ALIBABA CLOUD XIXI CAMPUS",
+          "phash": "828a9f1cb1e76c4d",
+          "category": "boardroom"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s7_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/AGIBOT-X2-_by_JxFile_MWC26.jpg/1280px-AGIBOT-X2-_by_JxFile_MWC26.jpg",
+          "badge": "AGIBOT • CONTEXTUAL REPORTING",
+          "phash": "94f4c81e77c1bd03",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s8_cut1.jpg",
+          "url": "https://www.mthreads.com/favicon/logo.png",
+          "badge": "MOORE THREADS • OFFICIAL IMAGE",
+          "phash": "f0e70f080f8ff0f0",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s9_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Microsoft_logo_%281980%29.svg/1280px-Microsoft_logo_%281980%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "MICROSOFT • OFFICIAL LOGO",
+          "phash": "c6c739389e7461c3",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s10_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Google_AI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled#logo",
+          "badge": "GOOGLE • OFFICIAL LOGO",
+          "phash": "c6c63939666c299b",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s11_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Google_Gemini_logo.svg/1280px-Google_Gemini_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "GEMINI • OFFICIAL LOGO",
+          "phash": "c6c63839716d6c96",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s12_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Antarctic_iceberg%2C_2001_-2.jpg/1280px-Antarctic_iceberg%2C_2001_-2.jpg",
+          "badge": "COLD • CONTEXTUAL REPORTING",
+          "phash": "c0bf6d9f30c47035",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s13_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Gigs_Vertical.png/1280px-Gigs_Vertical.png",
+          "badge": "GIGS • CONTEXTUAL REPORTING",
+          "phash": "d1e46a18ac1fb1b9",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s14_cut1.jpg",
+          "url": "aibrief/assets/fallbacks/default_ai_network.jpg",
+          "badge": "WORLD • AI INTELLIGENCE WIRE",
+          "phash": "local_fallback",
+          "category": "researcher"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s15_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Kimi_K2_chatbot_example_screenshot.webp/1280px-Kimi_K2_chatbot_example_screenshot.webp",
+          "badge": "KIMI",
+          "phash": "d57f3f3f6a6a0000",
+          "category": "product_demo"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s16_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Lenovo_Logo.svg/1280px-Lenovo_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "LENOVO • OFFICIAL LOGO",
+          "phash": "92966d6d31386cc7",
+          "category": "government"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s17_cut1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/1280px-1515_Third_Street.jpg",
+          "badge": "MISSION BAY • OPENAI HEADQUARTERS",
+          "phash": "e9e516c5069c58eb",
+          "category": "boardroom"
+        },
+        {
+          "date": "2026-12-30",
+          "filename": "s18_cut1.jpg",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Qwen_Logo.svg/1280px-Qwen_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
+          "badge": "QWEN • OFFICIAL LOGO",
+          "phash": "92926d6d6c3c3993",
+          "category": "government"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "count": 11,
       "assets": [
@@ -1129,100 +1279,6 @@
       ]
     },
     {
-      "date": "2026-12-15",
-      "count": 11,
-      "assets": [
-        {
-          "date": "2026-12-15",
-          "filename": "s1_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cloudflare_textlogo.svg/1280px-Cloudflare_textlogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "CLOUDFLARE • OFFICIAL LOGO",
-          "phash": "c3c37c3c346969c6",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s2_cut1.jpg",
-          "url": "https://www.anthropic.com/images/icons/apple-touch-icon.png#logo",
-          "badge": "ANTHROPIC • OFFICIAL LOGO",
-          "phash": "93d36c6c663131ce",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s3_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Apple_Intelligence.svg/1280px-Apple_Intelligence.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "APPLE INTELLIGENCE • OFFICIAL LOGO",
-          "phash": "c6c63939666c6cc6",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s4_cut1.jpg",
-          "url": "https://a.storyblok.com/f/291263560142177/232278/e67c9db370/23-07-web-anglesfororacle-yoast-1200.png",
-          "badge": "NOETIX • OFFICIAL IMAGE",
-          "phash": "d59d6291b52ca56a",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s5_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Unesco_Memory_of_the_World_Logo_%28English%29.png/1280px-Unesco_Memory_of_the_World_Logo_%28English%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "MEMORY • OFFICIAL LOGO",
-          "phash": "93936c6ccc6c3993",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s6_cut1.jpg",
-          "url": "aibrief/assets/fallbacks/default_ai_network.jpg",
-          "badge": "WORLD • AI INTELLIGENCE WIRE",
-          "phash": "local_fallback",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s7_cut1.jpg",
-          "url": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png#logo",
-          "badge": "OPENAI • OFFICIAL LOGO",
-          "phash": "c6d2396d6771309a",
-          "category": "boardroom"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s8_cut1.jpg",
-          "url": "https://frontend-cdn.perplexity.ai/_agi_assets/og/perplexity-default-v1.jpg",
-          "badge": "PERPLEXITY AI • OFFICIAL IMAGE",
-          "phash": "8b67359a43b52956",
-          "category": "government"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s9_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NVIDIA_logo.svg/1280px-NVIDIA_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "NVIDIA • OFFICIAL LOGO",
-          "phash": "c6c739396464659b",
-          "category": "semiconductor"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s10_cut1.jpg",
-          "url": "aibrief/assets/fallbacks/default_ai_network.jpg",
-          "badge": "CHINA • AI INTELLIGENCE WIRE",
-          "phash": "local_fallback",
-          "category": "researcher"
-        },
-        {
-          "date": "2026-12-15",
-          "filename": "s11_cut1.jpg",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/WikiProject_Physics_Logo_%28Deus_WikiProjects%29.svg/1280px-WikiProject_Physics_Logo_%28Deus_WikiProjects%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail#logo",
-          "badge": "PHYSICS • OFFICIAL LOGO",
-          "phash": "93936c6c72346dc6",
-          "category": "government"
-        }
-      ]
-    },
-    {
       "date": "2026-12-19",
       "count": 10,
       "assets": [
@@ -1317,5 +1373,5 @@
     "gov_white_house.jpg",
     "us_china_talks.png"
   ],
-  "last_updated": "2026-12-29"
+  "last_updated": "2026-12-30"
 }
