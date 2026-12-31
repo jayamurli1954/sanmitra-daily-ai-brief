@@ -1,247 +1,7 @@
 {
   "version": "2.1.1",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stories": [
-    {
-      "story_id": "story_20261216_fingpt_v3_flash_preview_released_as",
-      "story_chain_id": "chain_global_fingpt_v3_flash_prev",
-      "headline": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/fingpt-v3-flash-preview-financial-foundation-model-quantitative-research"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 89
-    },
-    {
-      "story_id": "story_20261216_bytedance_unveils_doubao_world_mode",
-      "story_chain_id": "chain_global_bytedance_unveils_do",
-      "headline": "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/bytedance-doubao-world-model-seed-world-1-0-preview-interactive-scenes"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 89
-    },
-    {
-      "story_id": "story_20261216_inspur_linked_firms_shipped_4_billi",
-      "story_chain_id": "chain_global_inspur_linked_firms_",
-      "headline": "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261216_mettle_capital_launches_335_million",
-      "story_chain_id": "chain_global_mettle_capital_launc",
-      "headline": "Mettle Capital Launches $335 Million Fund to Back Indian Startups",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/growthcap-launches-new-1000-crore-fund-ii-to-back-deeptech-ai-startups"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 83
-    },
-    {
-      "story_id": "story_20261216_meituan_launches_tabbit_2_0_ai_brow",
-      "story_chain_id": "chain_global_meituan_launches_tab",
-      "headline": "Meituan Launches Tabbit 2.0 AI Browser With Local Task Mode, App Builder and Linux Client",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 77
-    },
-    {
-      "story_id": "story_20261216_action_intelligence_launches_duet_a",
-      "story_chain_id": "chain_global_action_intelligence_",
-      "headline": "Action Intelligence Launches Duet, a Human-Robot Shared Deployment System Tested in a Hotel",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 77
-    },
-    {
-      "story_id": "story_20261216_national_supercomputing_internet_la",
-      "story_chain_id": "chain_global_national_supercomput",
-      "headline": "National Supercomputing Internet Launches SCNet Scientific Agent for AI-Assisted Research",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://pandaily.com/national-supercomputing-internet-scnet-scientific-agent"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 77
-    },
-    {
-      "story_id": "story_20261216_deepfake_among_100_new_ai_terms_dev",
-      "story_chain_id": "chain_global_deepfake_among_100_n",
-      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 73
-    },
-    {
-      "story_id": "story_20261216_goodfire_one_of_openai_s_safety_aud",
-      "story_chain_id": "chain_global_goodfire_one_of_open",
-      "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261216_a_new_kind_of_cyberattack_is_target",
-      "story_chain_id": "chain_global_a_new_kind_of_cybera",
-      "headline": "A new kind of cyberattack is targeting coding agents",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 72
-    },
-    {
-      "story_id": "story_20261216_bengaluru_startup_general_autonomy_",
-      "story_chain_id": "chain_global_bengaluru_startup_ge",
-      "headline": "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 71
-    },
-    {
-      "story_id": "story_20261216_alibaba_s_latest_ai_release_adds_to",
-      "story_chain_id": "chain_global_alibaba_s_latest_ai_",
-      "headline": "Alibaba’s latest AI release adds to the global race for world models",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://technode.com/2026/12/16/alibabas-latest-ai-release-adds-to-the-global-race-for-world-models/"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 66
-    },
-    {
-      "story_id": "story_20261216_goodfire_one_of_openai_s_safety_aud",
-      "story_chain_id": "chain_global_goodfire_one_of_open",
-      "headline": "Goodfire, one of OpenAI’s safety auditors, raises 200 million dollars at 2.1 billion dollars valuation",
-      "companies": [],
-      "topics": [],
-      "country": "USA",
-      "source_urls": [
-        "https://is.gd/4E36b9"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 95
-    },
-    {
-      "story_id": "story_20261216_mettle_capital_launches_335_million",
-      "story_chain_id": "chain_global_mettle_capital_launc",
-      "headline": "Mettle Capital Launches 335 million dollars Fund to Back Indian Startups",
-      "companies": [],
-      "topics": [],
-      "country": "INDIA",
-      "source_urls": [
-        "https://is.gd/I9LhkV"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261216_inspur_linked_firms_shipped_4_billi",
-      "story_chain_id": "chain_global_inspur_linked_firms_",
-      "headline": "Inspur-linked firms shipped 4 billion dollars in servers to ByteDance after US blacklist, records show",
-      "companies": [],
-      "topics": [],
-      "country": "CHINA",
-      "source_urls": [
-        "https://economictimes.indiatimes.com/articleshow/136776676.cms"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
-    {
-      "story_id": "story_20261216_360_jepa_latent_prediction_is_all_y",
-      "story_chain_id": "chain_global_360_jepa_latent_pred",
-      "headline": "360°-JEPA: Latent Prediction Is All You Need",
-      "companies": [],
-      "topics": [],
-      "country": "WORLD",
-      "source_urls": [
-        "https://arxiv.org/abs/2612.22573"
-      ],
-      "first_covered": "2026-12-16",
-      "last_major_update": "2026-12-16",
-      "update_phase": "initial_break",
-      "impact_score": 90
-    },
     {
       "story_id": "story_20261217_x_square_robot_releases_xrzero_g1_f",
       "story_chain_id": "chain_global_x_square_robot_relea",
@@ -2909,6 +2669,201 @@
       ],
       "first_covered": "2026-12-30",
       "last_major_update": "2026-12-30",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261231_ant_group_s_inclusionai_open_source",
+      "story_chain_id": "chain_global_ant_group_s_inclusio",
+      "headline": "Ant Group's inclusionAI Open-Sources LLaDA3.0-Air-Preview Vision-Language Model",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 96
+    },
+    {
+      "story_id": "story_20261231_vitai_robotics_launches_vt_tacglove",
+      "story_chain_id": "chain_global_vitai_robotics_launc",
+      "headline": "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/vitai-robotics-vt-tacglove-visuotactile-data-collection-glove"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 78
+    },
+    {
+      "story_id": "story_20261231_amap_releases_abot_sim_0_embodied_s",
+      "story_chain_id": "chain_global_amap_releases_abot_s",
+      "headline": "Amap Releases ABot-Sim 0 Embodied Simulation Platform With Open 3D Asset Library",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://pandaily.com/amap-abot-sim-0-embodied-simulation-platform-3d-assets"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 78
+    },
+    {
+      "story_id": "story_20261231_infosys_cybersecurity_business_coul",
+      "story_chain_id": "chain_global_infosys_cybersecurit",
+      "headline": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261231_spacex_tried_to_train_grok_on_1_mn_",
+      "story_chain_id": "chain_global_spacex_tried_to_trai",
+      "headline": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 71
+    },
+    {
+      "story_id": "story_20261231_zte_s_newly_independent_handset_uni",
+      "story_chain_id": "chain_global_zte_s_newly_independ",
+      "headline": "ZTE’s newly independent handset unit is working on more Doubao-powered devices",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/31/ztes-newly-independent-handset-unit-is-working-on-more-doubao-powered-devices/"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 67
+    },
+    {
+      "story_id": "story_20261231_xiaomi_to_open_source_robotics_mode",
+      "story_chain_id": "chain_global_xiaomi_to_open_sourc",
+      "headline": "Xiaomi to open-source robotics model that handled over 200 tasks in unfamiliar settings",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/31/xiaomi-to-open-source-robotics-model-that-handled-over-200-tasks-in-unfamiliar-settings/"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 67
+    },
+    {
+      "story_id": "story_20261231_timekettle_previews_ai_translation_",
+      "story_chain_id": "chain_global_timekettle_previews_",
+      "headline": "Timekettle previews AI translation feature that remembers names and terminology across conversations",
+      "companies": [],
+      "topics": [],
+      "country": "CHINA",
+      "source_urls": [
+        "https://technode.com/2026/12/31/timekettle-previews-ai-translation-feature-that-remembers-names-and-terminology-across-conversations/"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 67
+    },
+    {
+      "story_id": "story_20261231_google_says_the_gemini_hack_was_mat",
+      "story_chain_id": "chain_global_google_says_the_gemi",
+      "headline": "Google says the Gemini hack was material. It hasn’t said why",
+      "companies": [],
+      "topics": [],
+      "country": "USA",
+      "source_urls": [
+        "https://is.gd/cy5DDn"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 95
+    },
+    {
+      "story_id": "story_20261231_korea_courts_foreign_data_center_in",
+      "story_chain_id": "chain_global_korea_courts_foreign",
+      "headline": "Korea courts foreign data center investment, appeal remains limited",
+      "companies": [],
+      "topics": [],
+      "country": "ASIA",
+      "source_urls": [
+        "https://is.gd/PkDeJi"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261231_infosys_cybersecurity_business_coul",
+      "story_chain_id": "chain_global_infosys_cybersecurit",
+      "headline": "Infosys' Cybersecurity Business Could Reach 1.5 billion dollars as AI Risks Grow",
+      "companies": [],
+      "topics": [],
+      "country": "INDIA",
+      "source_urls": [
+        "https://is.gd/IdfX4Q"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261231_meta_ai_chief_apologizes_for_saying",
+      "story_chain_id": "chain_global_meta_ai_chief_apolog",
+      "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://is.gd/kPQhKc"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
+      "update_phase": "initial_break",
+      "impact_score": 90
+    },
+    {
+      "story_id": "story_20261231_worv_0_native_robot_control_with_me",
+      "story_chain_id": "chain_global_worv_0_native_robot_",
+      "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "companies": [],
+      "topics": [],
+      "country": "WORLD",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.47164"
+      ],
+      "first_covered": "2026-12-31",
+      "last_major_update": "2026-12-31",
       "update_phase": "initial_break",
       "impact_score": 90
     }

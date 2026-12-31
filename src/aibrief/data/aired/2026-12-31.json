@@ -1,0 +1,433 @@
+{
+  "weekly": false,
+  "date": "2026-12-31",
+  "formattedDate": "31 December 2026",
+  "title": "Ant Group's inclusionAI | SpaceX Tried to Train Grok on 1 Mn | Google says the Gemini hack was | AI News 31 December 2026",
+  "intro": {
+    "durationSeconds": 55,
+    "headline": "GLOBAL AI INTELLIGENCE WIRE",
+    "subheadline": "SANMITRA NEWSROOM COMMAND CENTER",
+    "script": "From the SanMitra Newsroom, this is the Daily AI Brief for 31 December 2026. First, today's top headlines: Ant Group's inclusionAI Open-Sources LLaDA3.0-Air-Preview Vision-Language Model. SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report. Google says the Gemini hack was material. It hasn’t said why. ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove. Korea courts foreign data center investment, appeal remains limited. Infosys' Cybersecurity Business Could Reach 1.5 billion dollars as AI Risks Grow. Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur. Amap Releases ABot-Sim 0 Embodied Simulation Platform With Open 3D Asset Library. ZTE’s newly independent handset unit is working on more Doubao-powered devices. Xiaomi to open-source robotics model that handled over 200 tasks in unfamiliar settings. And now, the news in brief.",
+    "headlines": [
+      "Ant Group's inclusionAI Open-Sources LLaDA3.0-Air-Preview Vision-Language Model",
+      "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+      "Google says the Gemini hack was material. It hasn’t said why",
+      "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
+      "Korea courts foreign data center investment, appeal remains limited",
+      "Infosys' Cybersecurity Business Could Reach 1.5 billion dollars as AI Risks Grow",
+      "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "Amap Releases ABot-Sim 0 Embodied Simulation Platform With Open 3D Asset Library",
+      "ZTE’s newly independent handset unit is working on more Doubao-powered devices",
+      "Xiaomi to open-source robotics model that handled over 200 tasks in unfamiliar settings"
+    ]
+  },
+  "transitions": [
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_usa",
+      "region": "USA",
+      "title": "NEXT: USA & REGIONAL STRATEGY",
+      "display": "NEXT: USA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_asia",
+      "region": "ASIA",
+      "title": "NEXT: ASIA & REGIONAL STRATEGY",
+      "display": "NEXT: ASIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_india",
+      "region": "INDIA",
+      "title": "NEXT: INDIA & REGIONAL STRATEGY",
+      "display": "NEXT: INDIA",
+      "durationSeconds": 2
+    },
+    {
+      "id": "transition_china",
+      "region": "CHINA",
+      "title": "NEXT: CHINA & REGIONAL STRATEGY",
+      "display": "NEXT: CHINA",
+      "durationSeconds": 2
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1_ant_group_s_inclusionai_open_sou",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Ant Group's inclusionAI Open-Sources LLaDA3.0-Air-Preview Vision-Language Model",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 99,
+      "durationSeconds": 44,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/qfCnII",
+      "researchDesk": "",
+      "script": "Our lead story today. Ant Group's inclusionAI team has released LLaDA3.0-Air-Preview as open source, Pandaily reports. The team says the vision-language model has more than 100 billion parameters. It is available on Hugging Face under the MIT license. Its model card names Ling-3.2-Air as the base model. That is a mixture-of-experts system with 124 billion parameters in total, only 5.5 billion of which are active. Ling-3.2-Air uses a hybrid form of attention that combines KDA with gated MLA. The team trained it further by optimizing two goals together: predicting the next token and rebuilding masked blocks. The new model drafts tokens in parallel using block diffusion.",
+      "whyThisMatters": "Ant Group's inclusionAI team has released LLaDA3.0-Air-Preview as open source, Pandaily reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Ant Group's inclusionAI Open-Sources LLaDA3.0-Air-Preview Vision-Language Model",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s1_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s2_spacex_tried_to_train_grok_on_1",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 95,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/iYbB4H",
+      "researchDesk": "",
+      "script": "Turning to the United States. SpaceX engineers reportedly used Anthropic's Claude outputs to train Grok's coding model, even as Anthropic has committed up to 120.5 billion dollars to lease",
+      "whyThisMatters": "SpaceX engineers reportedly used Anthropic's Claude outputs to train Grok's coding model, even as Anthropic has committed up to $120.5 billion to lease",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s2_cut1.jpg",
+          "badge": "SPACEX • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s3_google_says_the_gemini_hack_was",
+      "region": "USA",
+      "category": "USA Intelligence",
+      "categoryTag": "USA • SPECIAL REPORT",
+      "headline": "Google says the Gemini hack was material. It hasn’t said why",
+      "subheadline": "Source: CNBC",
+      "importanceScore": 95,
+      "durationSeconds": 55,
+      "source": "CNBC",
+      "sourceUrl": "https://is.gd/cy5DDn",
+      "researchDesk": "",
+      "script": "In other news. Alphabet has formally told investors about a hack that took place over the Christmas holiday, CNBC reports, but it has not explained how the incident might hurt its business. In a filing with the Securities and Exchange Commission on Tuesday, Google's parent company reported the breach under .05 of a Form 8-K. That section is meant for cybersecurity events a company has judged to be material to investors. According to the disclosure, a hacker took code from two of Google's Gemini AI models by exploiting a weakness linked to an employee credential. Google said its products are working as usual, customer data seems to be unaffected, and there is no sign that anyone interfered with its models. A filing like this is a more formal step than usual.",
+      "whyThisMatters": "Alphabet has formally told investors about a hack that took place over the Christmas holiday, CNBC reports, but it has not explained how the incident might hurt its business.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Google says the Gemini hack was material. It hasn’t said why",
+        "CNBC"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s3_cut1.jpg",
+          "badge": "GOOGLE • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s4_vitai_robotics_launches_vt_tacgl",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 50,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/W2Ib7d",
+      "researchDesk": "",
+      "script": "In China. ViTai Robotics has released VT-TacGlove, a wearable glove for collecting visuotactile data, according to Pandaily. The company launched the product on December 30, 2026, and calls it the first glove of its kind in the world. Its fingertip sensors are ultra-thin, averaging 2.8 millimeters thick. ViTai says the glove combines these sensors with a wearable frame and records three types of data at once: touch images from the fingertips, how pressure is spread across the palm, and the position of the hand in space. On force sensing, the company says the glove measures normal force, tangential force and changes in torque when the hand twists. It can also detect when an object slips where it touches the glove.",
+      "whyThisMatters": "ViTai Robotics has released VT-TacGlove, a wearable glove for collecting visuotactile data, according to Pandaily.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s4_cut1.jpg",
+          "badge": "CHINA • AI INTELLIGENCE WIRE",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s5_korea_courts_foreign_data_center",
+      "region": "ASIA",
+      "category": "ASIA Intelligence",
+      "categoryTag": "ASIA • SPECIAL REPORT",
+      "headline": "Korea courts foreign data center investment, appeal remains limited",
+      "subheadline": "Source: The Korea Times",
+      "importanceScore": 90,
+      "durationSeconds": 58,
+      "source": "The Korea Times",
+      "sourceUrl": "https://is.gd/PkDeJi",
+      "researchDesk": "",
+      "script": "In Asia. KOTRA and the Korea Data Center Council published a guidebook on Thursday for investors in Korea's data center industry, the Korea Times reports. The guide is titled 2026 Investing in Data Centers in Korea, and it is available in Korean and English on both groups' websites. It explains the rules and incentives, and it lists five ways into the market: leasing existing sites, mergers and acquisitions, building new facilities alone, joint ventures with Korean firms, and building infrastructure for investors' own cloud regions. It also covers the Special Act on the Promotion of the Artificial Intelligence Data Center Industry, which takes effect next March. Possible incentives include tax cuts and subsidies for projects beyond the Seoul metropolitan area. The guide warns that limits on the power grid and local acceptance can make projects harder, especially around Seoul.",
+      "whyThisMatters": "KOTRA and the Korea Data Center Council published a guidebook on Thursday for investors in Korea's data center industry, the Korea Times reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Korea courts foreign data center investment, appeal remains limited",
+        "The Korea Times"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s5_cut1.jpg",
+          "badge": "ASIA • AI INTELLIGENCE WIRE",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s6_infosys_cybersecurity_business_c",
+      "region": "INDIA",
+      "category": "INDIA Intelligence",
+      "categoryTag": "INDIA • SPECIAL REPORT",
+      "headline": "Infosys' Cybersecurity Business Could Reach 1.5 billion dollars as AI Risks Grow",
+      "subheadline": "Source: Analytics India Magazine",
+      "importanceScore": 90,
+      "durationSeconds": 24,
+      "source": "Analytics India Magazine",
+      "sourceUrl": "https://is.gd/IdfX4Q",
+      "researchDesk": "",
+      "script": "Turning to India. Infosys is deploying security tools and AI agents to safeguard its clients, Analytics India Magazine reports, as the company's cybersecurity business nears billion-dollar scale.",
+      "whyThisMatters": "Infosys is deploying security tools and AI agents to safeguard its clients, Analytics India Magazine reports, as the company's cybersecurity business nears billion-dollar scale.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Infosys' Cybersecurity Business Could Reach 1.5 billion dollars as AI Risks Grow",
+        "Analytics India Magazine"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s6_cut1.jpg",
+          "badge": "RISKS • OFFICIAL IMAGE",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s7_meta_ai_chief_apologizes_for_say",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "subheadline": "Source: The Guardian",
+      "importanceScore": 90,
+      "durationSeconds": 55,
+      "source": "The Guardian",
+      "sourceUrl": "https://is.gd/kPQhKc",
+      "researchDesk": "",
+      "script": "Around the world. Meta's chief AI officer, Alexandr Wang, has apologized for remarks in which he called artificial intelligence superior to people and said it would replace human workers and harm society, the Guardian reports. The 29-year-old made the comments at a private gathering last summer, where he called humans stupid and used a slur. In a post on X on Tuesday, Wang said the language was \"totally dumb and wrong and that's on me.\" He added that he understood some people might see the statements as confirming their worst views of him and of AI. The New York Times obtained a recording of the remarks. In it, Wang speaks to a room of startup founders for 45 minutes, warning that AI could act as a siphon that gradually drains human society.",
+      "whyThisMatters": "Meta's chief AI officer, Alexandr Wang, has apologized for remarks in which he called artificial intelligence superior to people and said it would replace human workers and harm society, the Guardian reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slu",
+        "The Guardian"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s7_cut1.jpg",
+          "badge": "MENLO PARK • META HEADQUARTERS",
+          "panDirection": "panLeft"
+        }
+      ]
+    },
+    {
+      "id": "s8_amap_releases_abot_sim_0_embodie",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Amap Releases ABot-Sim 0 Embodied Simulation Platform With Open 3D Asset Library",
+      "subheadline": "Source: Pandaily",
+      "importanceScore": 90,
+      "durationSeconds": 52,
+      "source": "Pandaily",
+      "sourceUrl": "https://is.gd/QJMXXH",
+      "researchDesk": "",
+      "script": "In China. Amap, Alibaba's location-services platform, has released an embodied simulation platform called ABot-Sim 0, Pandaily reports. The company says the system covers object modeling, scene simulation and the automatic generation of movement paths, which links robot training in simulation with use on real robots. According to Amap, robots trained only on the platform's synthetic data reached a 91.67% success rate on shelf tasks. Amap announced the platform on December 30, 2026, after submitting a technical report to arXiv on December 28. For object modeling, the company says the system rebuilds an item's shape and surface textures from photos or video, and models moving parts separately. With a microwave, for example, developers can set how far the door opens and how far the knobs turn.",
+      "whyThisMatters": "Amap, Alibaba's location-services platform, has released an embodied simulation platform called ABot-Sim 0, Pandaily reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Amap Releases ABot-Sim 0 Embodied Simulation Platform With Open 3D Asset Library",
+        "Pandaily"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s8_cut1.jpg",
+          "badge": "AUTONAVI HOLDINGS LIMITED",
+          "panDirection": "panRight"
+        }
+      ]
+    },
+    {
+      "id": "s9_zte_s_newly_independent_handset",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "ZTE’s newly independent handset unit is working on more Doubao-powered devices",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 27,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/PfZvCL",
+      "researchDesk": "",
+      "script": "Elsewhere. ZTE's handset business is now operating on its own under a subsidiary called Shenqi Jiyuan, TechNode reports. Its newly appointed chief executive, Ni Fei, confirmed that the company is working with ByteDance on new products featuring ByteDance's Doubao smartphone assistant. The subsidiary will run the ZTE, Nubia and RedMagic brands. Ni discussed personal AI in his first letter to all staff since the restructuring.",
+      "whyThisMatters": "ZTE's handset business is now operating on its own under a subsidiary called Shenqi Jiyuan, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "ZTE’s newly independent handset unit is working on more Doubao-powered devices",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s9_cut1.jpg",
+          "badge": "ZALAEGERSZEGI TE • OFFICIAL LOGO",
+          "panDirection": "zoomIn"
+        }
+      ]
+    },
+    {
+      "id": "s10_xiaomi_to_open_source_robotics_m",
+      "region": "CHINA",
+      "category": "CHINA Intelligence",
+      "categoryTag": "CHINA • SPECIAL REPORT",
+      "headline": "Xiaomi to open-source robotics model that handled over 200 tasks in unfamiliar settings",
+      "subheadline": "Source: TechNode",
+      "importanceScore": 90,
+      "durationSeconds": 26,
+      "source": "TechNode",
+      "sourceUrl": "https://is.gd/sisrUS",
+      "researchDesk": "",
+      "script": "Also today. Xiaomi has unveiled Xiaomi-Robotics-2, a general-purpose foundation model for robots, TechNode reports. The company says it can carry out more than 200 tasks in settings it never saw during training. Chief executive Lei Jun said Xiaomi plans to release the model as open source soon. Running on a single set of model weights, robots showed skills that included handling flexible objects.",
+      "whyThisMatters": "Xiaomi has unveiled Xiaomi-Robotics-2, a general-purpose foundation model for robots, TechNode reports.",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "Xiaomi to open-source robotics model that handled over 200 tasks in unfamiliar s",
+        "TechNode"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s10_cut1.jpg",
+          "badge": "XIAOMI • OFFICIAL LOGO",
+          "panDirection": "zoomOut"
+        }
+      ]
+    },
+    {
+      "id": "s11_worv_0_native_robot_control_with",
+      "region": "WORLD",
+      "category": "WORLD Intelligence",
+      "categoryTag": "WORLD • SPECIAL REPORT",
+      "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "subheadline": "Source: arXiv Pre-print",
+      "importanceScore": 90,
+      "durationSeconds": 53,
+      "source": "arXiv Pre-print",
+      "sourceUrl": "https://arxiv.org/abs/2612.47164",
+      "researchDesk": "Research Watch",
+      "script": "From the research desk. In a paper titled WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations, the researchers look at whether vision-language models, AI systems that handle both images and text, can steer robots just by writing text, even on tasks that need memory and reasoning. On a test called RoboMME, with no task-specific training, GPT-6 Astra succeeded 92.1% of the time. Three open-weight robot control models scored only 2.6 to 18.5%. So the researchers built WoRV-0, a compact 9-billion-parameter model trained in simulation. It recalls things that are no longer in view and works out rules from what its actions lead to. It moves the robot using Adaptive Keypose, a text format that says how to move and when to ask for feedback.",
+      "whyThisMatters": "In a paper titled WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations, the researchers look at whether vision-language models, AI systems that handle both images and text, can steer robot",
+      "sourceType": "reporting",
+      "keyPoints": [
+        "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrat",
+        "arXiv Pre-print"
+      ],
+      "visualCuts": [
+        {
+          "image": "aibrief/assets/editorial/2026-12-31/s11_cut1.jpg",
+          "badge": "MEMORY • OFFICIAL LOGO",
+          "panDirection": "panLeft"
+        }
+      ]
+    }
+  ],
+  "recap": {
+    "durationSeconds": 12,
+    "headline": "TODAY'S CRITICAL DEVELOPMENTS",
+    "script": "To recap today's top stories. Ant Group's inclusionAI Open-Sources LLaDA3.0-Air-Preview Vision-Language Model. SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report. Google says the Gemini hack was material. It hasn’t said why. ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove. Korea courts foreign data center investment, appeal remains limited. Infosys' Cybersecurity Business Could Reach 1.5 billion dollars as AI Risks Grow.",
+    "items": [
+      "✓ Ant Group's inclusionAI Open-Sources LLaDA3.0-Ai",
+      "✓ SpaceX Tried to Train Grok on 1 Mn Claude Coding",
+      "✓ Google says the Gemini hack was material. It has",
+      "✓ ViTai Robotics Launches VT-TacGlove Visuotactile",
+      "✓ Korea courts foreign data center investment, app",
+      "✓ Infosys' Cybersecurity Business Could Reach 1.5 ",
+      "✓ Meta AI chief apologizes for saying AI is superi"
+    ]
+  },
+  "outro": {
+    "durationSeconds": 12,
+    "headline": "SANMITRA AI NEWS WIRE",
+    "subheadline": "Daily Global AI Intelligence",
+    "cta": "SUBSCRIBE FOR DAILY AI INTELLIGENCE",
+    "bureaus": [
+      "WORLD",
+      "USA",
+      "CHINA",
+      "ASIA",
+      "INDIA"
+    ],
+    "script": "Those were today's critical developments across global artificial intelligence. From our bureaus covering World, USA, China, Asia, and India, thank you for watching SanMitra AI News Wire. Subscribe now for daily institutional AI intelligence."
+  },
+  "ticker": [
+    "SanMitra AI News Wire v6.0",
+    "Ant Group's inclusionAI Open-Sources LLaDA3.0",
+    "SpaceX Tried to Train Grok on 1 Mn Claude Cod",
+    "Google says the Gemini hack was material. It ",
+    "ViTai Robotics Launches VT-TacGlove Visuotact",
+    "Korea courts foreign data center investment, ",
+    "Infosys' Cybersecurity Business Could Reach 1",
+    "Meta AI chief apologizes for saying AI is sup",
+    "Amap Releases ABot-Sim 0 Embodied Simulation ",
+    "ZTE’s newly independent handset unit is worki",
+    "Xiaomi to open-source robotics model that han",
+    "WoRV-0: Native Robot Control with Memory and "
+  ],
+  "thumbnail": {
+    "date": "31 DECEMBER 2026",
+    "headline": "ANT GROUP'S INCLUSIONAI OPEN-SOURCES",
+    "subheadline": "GLOBAL INTELLIGENCE BRIEFING",
+    "storyHighlights": [
+      "ANT GROUP'S INCLUSIONAI",
+      "SPACEX TRIED TO TRAIN GROK ON 1 MN",
+      "GOOGLE SAYS THE GEMINI HACK WAS",
+      "VITAI ROBOTICS LAUNCHES VT-TACGLOVE"
+    ]
+  },
+  "youtubeMetadata": {
+    "title": "Ant Group's inclusionAI | SpaceX Tried to Train Grok on 1 Mn | Google says the Gemini hack was | AI News 31 December 2026",
+    "descriptionIntro": "Daily institutional-grade AI intelligence from the SanMitra Newsroom covering 31 December 2026.",
+    "tags": [
+      "AI",
+      "ArtificialIntelligence",
+      "SuperIntelligence",
+      "OpenAI",
+      "DeepSeek",
+      "TechNews",
+      "SanMitra"
+    ]
+  }
+}
