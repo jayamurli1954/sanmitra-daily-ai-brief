@@ -275,8 +275,9 @@ def _add_research_of_the_week(prompt_path, target_date, warnings):
     _append_research_story(prompt_path, target_date, feature, True, warnings, "Research of the Week")
 
 
-def run_autonomous_crew(target_date=None, force_visuals=False):
-    """Returns the built episode dict, or None if no trustworthy 8+ story episode could be made."""
+def run_autonomous_crew(target_date=None, force_visuals=False, visuals=True):
+    """Returns the built episode dict, or None if no trustworthy 8+ story episode could be made.
+    visuals=False (LinkedIn-only runs) skips the editorial stills."""
     if not target_date:
         target_date = datetime.now(IST).strftime("%Y-%m-%d")
 
@@ -332,23 +333,24 @@ def run_autonomous_crew(target_date=None, force_visuals=False):
     if not episode:
         return None
 
-    # The downloader reads active_episode.json, so it runs after the first build;
-    # the second build attaches the freshly downloaded stills to each story.
-    downloader_args = ["download_daily_editorial_visuals.py", "--date", target_date]
-    if force_visuals:
-        downloader_args.append("--force")
-    if not _run(downloader_args, "Downloading editorial visuals"):
-        warnings.append("Editorial visual download failed; stories use fallback stills.")
-    episode = _build_episode(prompt_path, target_date)
-    if not episode:
-        return None
+    if visuals:
+        # The downloader reads active_episode.json, so it runs after the first build;
+        # the second build attaches the freshly downloaded stills to each story.
+        downloader_args = ["download_daily_editorial_visuals.py", "--date", target_date]
+        if force_visuals:
+            downloader_args.append("--force")
+        if not _run(downloader_args, "Downloading editorial visuals"):
+            warnings.append("Editorial visual download failed; stories use fallback stills.")
+        episode = _build_episode(prompt_path, target_date)
+        if not episode:
+            return None
 
-    missing_cuts = sum(
-        1 for s in episode.get("stories", []) for c in s.get("visualCuts", [])
-        if f"/editorial/{target_date}/" not in c.get("image", "")
-    )
-    if missing_cuts:
-        warnings.append(f"{missing_cuts} visual cuts use fallback library stills instead of today's downloads.")
+        missing_cuts = sum(
+            1 for s in episode.get("stories", []) for c in s.get("visualCuts", [])
+            if f"/editorial/{target_date}/" not in c.get("image", "")
+        )
+        if missing_cuts:
+            warnings.append(f"{missing_cuts} visual cuts use fallback library stills instead of today's downloads.")
 
     write_qa_summary(target_date, episode, prompt_origin, rejections, warnings)
 

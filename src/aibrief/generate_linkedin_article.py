@@ -120,7 +120,7 @@ def build_linkedin_article(
         (f"Weekly AI Round-up — {today_formatted} (IST)" if weekly else f"AI Brief — {today_formatted} (IST)"),
         # The Sunday round-up is the week's stories that did not air in the daily episodes (weekly_roundup.py).
         (f"Important AI stories from {(dt - timedelta(days=6)).strftime('%d %B')} to {yesterday_dt.strftime('%d %B %Y')} "
-         "that did not make the daily episodes" if weekly else f"Covering {yesterday_formatted}"),
+         f"that did not make the daily {'episodes' if video_url else 'briefs'}" if weekly else f"Covering {yesterday_formatted}"),
         "",
         generate_macro_intro(stories, weekly),
         ""
@@ -165,7 +165,10 @@ def build_linkedin_article(
 
     lines.append(generate_key_takeaways(stories, weekly))
     lines.append("")
-    lines.append(f"🔔 Get the daily AI brief every evening at 9:30 PM IST. Subscribe on YouTube: {CHANNEL_URL}")
+    if video_url:
+        lines.append(f"🔔 Get the daily AI brief every evening at 9:30 PM IST. Subscribe on YouTube: {CHANNEL_URL}")
+    else:
+        lines.append("🔔 Follow us here on LinkedIn for the AI brief every day.")
     lines.append("")
     lines.append("#AI #ArtificialIntelligence #AIGovernance #AISafety #AIInfrastructure #ChinaAI #IndiaAI #SanMitraAINewsWire #OfficeMitraAIInsights")
 

@@ -1,5 +1,8 @@
 # Antigravity AI News Production Guidelines & Permanent Rules
 
+> **Since 1 January 2027 the nightly run writes the LinkedIn article only** (`run_autonomous_brief.py --article-only`).
+> No daily YouTube video or Short is made. The video rules below apply when a video is produced by hand.
+
 These rules are permanently enforced across all future SanMitra AI News Wire and YouTube video creation workflows in this workspace.
 
 ---

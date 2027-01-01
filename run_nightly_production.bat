@@ -1,6 +1,8 @@
 @echo off
 REM ==============================================================================
 REM SanMitra AI News Wire - 7:00 PM IST evening production on this PC
+REM SINCE 1 JAN 2027 THIS WRITES THE LINKEDIN ARTICLE ONLY (--article-only in step 2).
+REM No video is made or uploaded; the video and publish-time notes below are history.
 REM Collects the day's AI news, builds today's episode (8-10 stories, topping up
 REM fact-checked stories), renders it, and uploads it to YouTube as PRIVATE with
 REM a scheduled publish at 21:30 IST. YouTube makes it public; the PC can be off.
@@ -37,7 +39,7 @@ for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd_HHmm
 set LOG=out\aibrief\logs\nightly_%RUNSTAMP%.log
 
 echo ====================================================================== >> "%LOG%"
-echo PRODUCTION for %EPISODE_DATE% at %PUBLISH_AT% IST - started %DATE% %TIME% >> "%LOG%"
+echo LINKEDIN ARTICLE for %EPISODE_DATE% - started %DATE% %TIME% >> "%LOG%"
 echo ====================================================================== >> "%LOG%"
 
 REM Sync with GitHub, then see who holds %EPISODE_DATE%. Claims and releases are
@@ -96,8 +98,10 @@ REM No unaired stories this week: fall back to the day's news.
 if not exist "prompts\%EPISODE_DATE%.md" python nightly_brief_collector.py --date %EPISODE_DATE% >> "%LOG%" 2>&1
 :produce
 
-REM 2. Build, fact-check, voice, render and upload (private until %PUBLISH_AT% IST).
-python run_autonomous_brief.py --date %EPISODE_DATE% --privacy private --publish-at-ist %PUBLISH_AT% >> "%LOG%" 2>&1
+REM 2. Build, fact-check and write the LinkedIn article. No video: the daily YouTube
+REM    video was retired on 1 Jan 2027 (to bring it back, replace
+REM    --article-only with --privacy private --publish-at-ist %PUBLISH_AT%).
+python run_autonomous_brief.py --date %EPISODE_DATE% --article-only >> "%LOG%" 2>&1
 set RC=%ERRORLEVEL%
 
 REM 3. Monday's "AI for Accountants" LinkedIn post from the week's episodes

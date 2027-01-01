@@ -14,7 +14,7 @@ on:
         type: string
         default: ''
       dry_run:
-        description: 'Build and render but do not upload, claim or commit (for testing)'
+        description: 'Build the article but do not record, claim or commit (for testing)'
         type: boolean
         default: true
       force:
@@ -157,8 +157,8 @@ jobs:
           if [ -n "$CLIENT_SECRET_JSON" ]; then echo "$CLIENT_SECRET_JSON" > client_secret.json; fi
 
       # Same order as run_nightly_production.bat: editor brief, then Sunday's
-      # round-up or the day's collection, then build, voice, render and upload.
-      - name: Collect, Build, Render and Upload
+      # round-up or the day's collection, then build the LinkedIn article.
+      - name: Collect the News and Write the LinkedIn Article
         if: steps.claim.outputs.produce == 'true'
         env:
           TODAY: ${{ steps.claim.outputs.today }}
@@ -175,21 +175,12 @@ jobs:
           fi
 
           if [ "$DRY_RUN" = "true" ]; then
-            python run_autonomous_brief.py --date "$TODAY" --no-upload
+            python run_autonomous_brief.py --date "$TODAY" --article-only --no-upload
             exit 0
           fi
 
-          # 21:30 IST if there is still time to set it, otherwise 23:59 IST. An upload
-          # that finishes after the chosen time is published by YouTube on arrival.
-          NOW=$(TZ=Asia/Kolkata date +%H%M)
-          WALL_DATE=$(TZ=Asia/Kolkata date +%Y-%m-%d)
-          if [ "$TODAY" = "$WALL_DATE" ]; then
-            if [ "$NOW" -lt 2125 ]; then PUBLISH_AT=21:30; else PUBLISH_AT=23:59; fi
-            python run_autonomous_brief.py --date "$TODAY" --privacy private --publish-at-ist "$PUBLISH_AT"
-          else
-            # Back-producing a missed episode from yesterday: upload directly without a future schedule
-            python run_autonomous_brief.py --date "$TODAY" --privacy private
-          fi
+          # LinkedIn article only: the daily YouTube video was retired on 1 Jan 2027.
+          python run_autonomous_brief.py --date "$TODAY" --article-only
 
       # Without this the next run (PC or cloud) forgets the 14-day visual memory
       # and the story ledger, and the no-repeat rules cannot work.

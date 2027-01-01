@@ -38,8 +38,26 @@ def run_step(cmd, description):
     return True
 
 
+def finish_article_only(date_str, active_file, record=True):
+    """End a LinkedIn-only run: check the article exists, record its stories, back it up.
+    record=False (--no-upload) is a test run that leaves the story memory and Drive alone."""
+    article = os.path.join("out", "aibrief", f"linkedin_article_{date_str}.md")
+    if not os.path.exists(article):
+        print(f"[X] {article} was not written. Nothing recorded.")
+        sys.exit(1)
+    if record:
+        from src.aibrief.crew.crew_orchestrator import record_aired_stories, save_aired_episode
+        save_aired_episode(date_str, active_file)
+        record_aired_stories(date_str)
+        gdrive_folder = os.environ.get("GDRIVE_FOLDER_ID", "")
+        if gdrive_folder and os.path.exists("upload_to_gdrive.py"):
+            run_step(f"python upload_to_gdrive.py --date {date_str} --folder-id {gdrive_folder} --article-only",
+                     "Backing up the LinkedIn article to Google Drive")
+    print(f"\n[+] LinkedIn article ready: {article} (no video: article-only run)")
+
+
 def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_video=True, force_visuals=False,
-                 publish_at=None):
+                 publish_at=None, article_only=False):
     if not date_str:
         ist = timezone(timedelta(hours=5, minutes=30))
         date_str = datetime.now(ist).strftime("%Y-%m-%d")
@@ -52,7 +70,7 @@ def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_v
 
     # 1. Multi-Agent Intelligence Gathering & Editorial Assembly
     from src.aibrief.crew import run_autonomous_crew
-    ep = run_autonomous_crew(target_date=date_str, force_visuals=force_visuals)
+    ep = run_autonomous_crew(target_date=date_str, force_visuals=force_visuals, visuals=not article_only)
     if not ep:
         print("[X] Agent crew failed to assemble episode. Aborting pipeline.")
         sys.exit(1)
@@ -65,6 +83,13 @@ def run_pipeline(date_str=None, privacy="private", upload_youtube=True, render_v
         if not ok_trace:
             print("[X] Source traceability validation failed. Halting before voice and video rendering.")
             sys.exit(1)
+
+    # The daily video was retired on 1 Jan 2027: the nightly run writes the LinkedIn
+    # article only. The stories are still recorded, or the next days would repeat
+    # them and Sunday's round-up would have nothing to compare against.
+    if article_only:
+        finish_article_only(date_str, active_file, record=upload_youtube)
+        return
 
     # 3. Audio Bed Verification
     if not os.path.exists("public/audio/aibrief_theme.wav"):
@@ -221,6 +246,9 @@ if __name__ == "__main__":
     parser.add_argument("--privacy", type=str, default="private", choices=["private", "unlisted", "public"], help="YouTube visibility")
     parser.add_argument("--no-video", action="store_true", help="Skip video rendering")
     parser.add_argument("--no-upload", action="store_true", help="Skip YouTube upload")
+    parser.add_argument("--article-only", action="store_true",
+                        help="Write the LinkedIn article and record its stories; no voice, video or YouTube "
+                             "(add --no-upload to test without recording)")
     parser.add_argument("--force-visuals", action="store_true", help="Force redownload of editorial visual stills")
     parser.add_argument("--publish-at-ist", type=str, metavar="HH:MM",
                         help="Upload as private and let YouTube make it public at this IST time on the broadcast date")
@@ -244,4 +272,5 @@ if __name__ == "__main__":
         render_video=not args.no_video,
         force_visuals=args.force_visuals,
         publish_at=publish_at,
+        article_only=args.article_only,
     )
