@@ -84,6 +84,42 @@ class LinkedInArticleTest(unittest.TestCase):
         self.assertEqual(lines[4], "▶️ Watch today's video brief: https://youtu.be/abc123")
         self.assertIn("youtube.com/@SanMitraTechSolutions", lines[-2])
 
+    def test_without_a_video_the_article_does_not_promise_one(self):
+        with tempfile.TemporaryDirectory() as d:
+            paths = dict(output_article_path=os.path.join(d, "a.md"), output_post_path=os.path.join(d, "p.txt"))
+            daily = build_linkedin_article(episode=EPISODE, **paths)
+            weekly = build_linkedin_article(episode=dict(EPISODE, date="2026-10-18", weekly=True), **paths)
+        for text in (daily, weekly):
+            self.assertNotIn("9:30 PM", text)
+            self.assertNotIn("youtube.com", text)
+            self.assertIn("Follow us here on LinkedIn", text)
+        self.assertIn("that did not make the daily briefs", weekly)
+
+    def test_article_only_run_records_stories_without_making_a_video(self):
+        from unittest import mock
+        import run_autonomous_brief as rab
+        for record in (True, False):
+            cwd = os.getcwd()
+            with tempfile.TemporaryDirectory() as d:
+                os.chdir(d)
+                try:
+                    os.makedirs(os.path.join("out", "aibrief"))
+                    open(os.path.join("out", "aibrief", "linkedin_article_2026-10-13.md"), "w").close()
+                    with mock.patch("src.aibrief.crew.run_autonomous_crew", return_value=EPISODE) as crew, \
+                            mock.patch.object(rab, "run_step") as step, \
+                            mock.patch.object(rab.subprocess, "run") as sub, \
+                            mock.patch.dict(os.environ, {"GDRIVE_FOLDER_ID": ""}), \
+                            mock.patch("src.aibrief.crew.crew_orchestrator.save_aired_episode") as save, \
+                            mock.patch("src.aibrief.crew.crew_orchestrator.record_aired_stories") as ledger:
+                        rab.run_pipeline("2026-10-13", article_only=True, upload_youtube=record)
+                finally:
+                    os.chdir(cwd)
+            self.assertFalse(crew.call_args.kwargs["visuals"])
+            step.assert_not_called()
+            sub.assert_not_called()
+            self.assertEqual(save.called, record)
+            self.assertEqual(ledger.called, record)
+
     def test_crew_writer_has_no_fixed_paragraphs(self):
         from src.aibrief.crew.linkedin_publisher import LinkedInPublisher
         cwd = os.getcwd()

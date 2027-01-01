@@ -179,6 +179,8 @@ def main():
     parser.add_argument("--folder-name", type=str, default=DEFAULT_FOLDER_NAME, help="Google Drive destination folder name")
     parser.add_argument("--folder-id", type=str, help="Google Drive destination folder ID (optional)")
     parser.add_argument("--auth", action="store_true", help="Run interactive authorization only")
+    parser.add_argument("--article-only", action="store_true",
+                        help="Only the LinkedIn article and the brief (the undated thumbnail on disk may be an old episode's)")
     args = parser.parse_args()
 
     service = get_drive_service(interactive=args.auth)
@@ -203,6 +205,8 @@ def main():
         f"out/aibrief/captions_{date_str}.srt",
         f"prompts/{date_str}.md"
     ]
+    if args.article_only:
+        files = [f"out/aibrief/linkedin_article_{date_str}.md", f"prompts/{date_str}.md"]
 
     print("=" * 75)
     print(f"☁️  SYNCING DELIVERABLES TO GOOGLE DRIVE FOLDER: '{args.folder_name}'")
