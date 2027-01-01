@@ -45,6 +45,21 @@ def finish_article_only(date_str, active_file, record=True):
     if not os.path.exists(article):
         print(f"[X] {article} was not written. Nothing recorded.")
         sys.exit(1)
+    # The crew wrote the plain version; this replaces it with the article in the
+    # editor's published format. If Claude cannot run, the plain one stays.
+    try:
+        from src.aibrief.write_linkedin_article import write_article
+        with open(active_file, "r", encoding="utf-8") as f:
+            notes = write_article(json.load(f))
+        print("[+] LinkedIn article written in the published format.")
+    except Exception as e:
+        notes = [f"The LinkedIn article is the PLAIN version: Claude could not write the full one ({e})."]
+    for note in notes:
+        print(f"[!] {note}")
+    qa_path = os.path.join("out", "aibrief", f"qa_summary_{date_str}.md")
+    if notes and os.path.exists(qa_path):
+        with open(qa_path, "a", encoding="utf-8") as f:
+            f.write("\n## LinkedIn article\n" + "".join(f"- {n}\n" for n in notes))
     if record:
         from src.aibrief.crew.crew_orchestrator import record_aired_stories, save_aired_episode
         save_aired_episode(date_str, active_file)

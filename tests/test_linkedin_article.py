@@ -98,23 +98,29 @@ class LinkedInArticleTest(unittest.TestCase):
     def test_article_only_run_records_stories_without_making_a_video(self):
         from unittest import mock
         import run_autonomous_brief as rab
-        for record in (True, False):
+        # A failed write keeps the plain article and does not stop the run.
+        for record, write in ((True, [[]]), (False, RuntimeError("signed out"))):
             cwd = os.getcwd()
             with tempfile.TemporaryDirectory() as d:
                 os.chdir(d)
                 try:
                     os.makedirs(os.path.join("out", "aibrief"))
                     open(os.path.join("out", "aibrief", "linkedin_article_2026-10-13.md"), "w").close()
+                    os.makedirs(os.path.join("src", "aibrief", "data"))
+                    with open(os.path.join("src", "aibrief", "data", "active_episode.json"), "w") as f:
+                        json.dump(EPISODE, f)
                     with mock.patch("src.aibrief.crew.run_autonomous_crew", return_value=EPISODE) as crew, \
                             mock.patch.object(rab, "run_step") as step, \
                             mock.patch.object(rab.subprocess, "run") as sub, \
                             mock.patch.dict(os.environ, {"GDRIVE_FOLDER_ID": ""}), \
+                            mock.patch("src.aibrief.write_linkedin_article.write_article", side_effect=write) as writer, \
                             mock.patch("src.aibrief.crew.crew_orchestrator.save_aired_episode") as save, \
                             mock.patch("src.aibrief.crew.crew_orchestrator.record_aired_stories") as ledger:
                         rab.run_pipeline("2026-10-13", article_only=True, upload_youtube=record)
                 finally:
                     os.chdir(cwd)
             self.assertFalse(crew.call_args.kwargs["visuals"])
+            writer.assert_called_once()
             step.assert_not_called()
             sub.assert_not_called()
             self.assertEqual(save.called, record)

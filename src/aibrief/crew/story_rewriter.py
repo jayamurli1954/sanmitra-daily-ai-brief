@@ -97,12 +97,12 @@ def story_bodies(lines):
     return [s for s in stories if s["body"]]
 
 
-def _claude_command():
+def _claude_command(system=SYSTEM, schema=SCHEMA):
     exe = shutil.which("claude") or os.path.join(os.path.expanduser("~"), ".local", "bin", "claude.exe")
     # No tools, MCP servers, project settings or saved session: a plain text-in, JSON-out call.
     return [exe, "-p", "--model", MODEL, "--effort", "medium", "--tools", "", "--strict-mcp-config",
             "--setting-sources", "", "--no-session-persistence", "--output-format", "json",
-            "--system-prompt", SYSTEM, "--json-schema", json.dumps(SCHEMA)]
+            "--system-prompt", system, "--json-schema", json.dumps(schema)]
 
 
 def _ask_claude(items, run=subprocess.run):

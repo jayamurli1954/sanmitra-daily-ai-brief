@@ -32,6 +32,30 @@ def third_person(text):
     return text
 
 
+def main_article_text(html, extracted):
+    """The page's own article when the extractor returned something else.
+
+    The Register's pages hold a dozen <article> blocks, and trafilatura returned the
+    lists of other headlines: on 1 Jan 2027 "alt AI accelerators" went out with a
+    summary of unrelated stories. The block with the most paragraph text is the
+    article; if the extracted text has almost none of its paragraphs, use the block."""
+    from bs4 import BeautifulSoup
+    flat = lambda s: re.sub(r"\W+", " ", s).strip().lower()
+    best = []
+    for block in BeautifulSoup(html, "html.parser").find_all("article"):
+        # A teaser nested inside the article is its own block, not part of it.
+        paragraphs = [re.sub(r"\s+", " ", p.get_text(" ")).strip() for p in block.find_all("p")
+                      if p.find_parent("article") is block]
+        paragraphs = [p for p in paragraphs if len(p) > 80]
+        if sum(map(len, paragraphs)) > sum(map(len, best)):
+            best = paragraphs
+    if len(best) < 3:
+        return extracted
+    have = flat(extracted)
+    found = sum(flat(p)[:60] in have for p in best)
+    return extracted if found * 2 >= len(best) else "\n".join(best)
+
+
 _SECTION_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\.?\s+|Appendix\s)\S.{0,70}$")
 _CONCLUSION_HEADING = re.compile(r"^\d+\.?\s+(?:Conclusions?|Discussion|Summary)\b", re.IGNORECASE)
 _SPEAKABLE_JUNK = re.compile(r"\\|[{}_^]|\b(?:Fig|Figure|Table|Eq|Sec|Section|Appendix)\b\.?\s*\d|�|https?://")
@@ -262,6 +286,7 @@ class NewsHarvester:
         text, published = "", ""
         try:
             text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
+            text = main_article_text(html, text)
             meta = trafilatura.extract_metadata(html)
             if meta is not None and getattr(meta, "date", None):
                 published = meta.date
