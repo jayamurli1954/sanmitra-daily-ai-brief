@@ -206,7 +206,7 @@ def main():
         f"prompts/{date_str}.md"
     ]
     if args.article_only:
-        files = [f"out/aibrief/linkedin_article_{date_str}.md", f"prompts/{date_str}.md"]
+        files = [f"out/aibrief/linkedin_article_{date_str}.md", f"out/aibrief/linkedin_cover_{date_str}.png", f"prompts/{date_str}.md"]
 
     print("=" * 75)
     print(f"☁️  SYNCING DELIVERABLES TO GOOGLE DRIVE FOLDER: '{args.folder_name}'")

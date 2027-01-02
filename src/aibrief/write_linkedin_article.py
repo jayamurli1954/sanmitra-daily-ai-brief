@@ -121,9 +121,9 @@ def read_sources(stories, fetch):
         return list(pool.map(one, stories))
 
 
-def _ask_claude(prompt, run=subprocess.run):
+def _ask_claude(prompt, run=subprocess.run, system=SYSTEM, schema=SCHEMA):
     env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
-    done = run(_claude_command(SYSTEM, SCHEMA), input=prompt, capture_output=True, text=True, encoding="utf-8",
+    done = run(_claude_command(system, schema), input=prompt, capture_output=True, text=True, encoding="utf-8",
                timeout=900, env=env, cwd=tempfile.gettempdir())
     try:
         result = json.loads(done.stdout)
@@ -134,30 +134,30 @@ def _ask_claude(prompt, run=subprocess.run):
     return result.get("structured_output") or json.loads(result["result"])
 
 
-def _ask_api(prompt):
+def _ask_api(prompt, system=SYSTEM, schema=SCHEMA):
     import anthropic
     with anthropic.Anthropic().beta.messages.stream(
-        model=MODEL, max_tokens=32000, system=SYSTEM,
+        model=MODEL, max_tokens=32000, system=system,
         betas=["server-side-fallback-2026-07-01"], extra_body={"fallbacks": "default"},
-        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
+        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": schema}},
         messages=[{"role": "user", "content": prompt}],
     ) as stream:
         msg = stream.get_final_message()
     if msg.stop_reason != "end_turn":
-        raise RuntimeError(f"article stopped early ({msg.stop_reason})")
+        raise RuntimeError(f"Claude stopped early ({msg.stop_reason})")
     return json.loads(next(b.text for b in msg.content if b.type == "text"))
 
 
-def _ask(prompt, run, api, notes):
+def _ask(prompt, run, api, notes, what="LinkedIn article", **kind):
     try:
-        return _ask_claude(prompt, run)
+        return _ask_claude(prompt, run, **kind)
     except Exception as e:
         if not os.environ.get("ANTHROPIC_API_KEY"):
             raise
-        note = f"LinkedIn article written with the API key, not the Claude subscription ({e})."
+        note = f"{what} written with the API key, not the Claude subscription ({e})."
         if note not in notes:
             notes.append(note)
-        return api(prompt)
+        return api(prompt, **kind)
 
 
 def find_problems(a, evidence):
