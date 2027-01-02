@@ -114,6 +114,7 @@ class LinkedInArticleTest(unittest.TestCase):
                             mock.patch.object(rab.subprocess, "run") as sub, \
                             mock.patch.dict(os.environ, {"GDRIVE_FOLDER_ID": ""}), \
                             mock.patch("src.aibrief.write_linkedin_article.write_article", side_effect=write) as writer, \
+                            mock.patch("src.aibrief.write_linkedin_cover.write_cover", side_effect=RuntimeError("no browser")) as cover, \
                             mock.patch("src.aibrief.crew.crew_orchestrator.save_aired_episode") as save, \
                             mock.patch("src.aibrief.crew.crew_orchestrator.record_aired_stories") as ledger:
                         rab.run_pipeline("2026-10-13", article_only=True, upload_youtube=record)
@@ -121,6 +122,8 @@ class LinkedInArticleTest(unittest.TestCase):
                     os.chdir(cwd)
             self.assertFalse(crew.call_args.kwargs["visuals"])
             writer.assert_called_once()
+            # No cover for a plain article, and a failed cover does not stop the run.
+            self.assertEqual(cover.call_count, 1 if record else 0)
             step.assert_not_called()
             sub.assert_not_called()
             self.assertEqual(save.called, record)

@@ -1,0 +1,546 @@
+{
+ "art": {
+  "checklist": {
+   "box": [
+    36,
+    0,
+    160,
+    210
+   ],
+   "use": "checks, audits, rules, tests",
+   "svg": "<rect x=\"40\" y=\"22\" width=\"150\" height=\"172\" rx=\"12\" fill=\"#f3f9ff\"/><rect x=\"80\" y=\"10\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#2b8fe6\"/><g stroke=\"#9db8d6\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M90 66h78M90 102h78M90 138h78M90 172h50\"/></g><g fill=\"none\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M56 66l7 8 13-16M56 102l7 8 13-16M56 172l7 8 13-16\" stroke=\"#1ea54c\"/><path d=\"M57 130l16 16M73 130l-16 16\" stroke=\"#e0202a\"/></g><path d=\"M290 14L362 40V104Q362 164 290 198Q218 164 218 104V40Z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"7\"/><rect x=\"262\" y=\"92\" width=\"56\" height=\"46\" rx=\"8\" fill=\"#fff\"/><path d=\"M272 92V76a18 18 0 0 1 36 0V92\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"290\" cy=\"112\" r=\"6\" fill=\"#0b4fc4\"/>"
+  },
+  "shield_lock": {
+   "box": [
+    211,
+    0,
+    158,
+    210
+   ],
+   "use": "security, data protection",
+   "svg": "<rect x=\"40\" y=\"22\" width=\"150\" height=\"172\" rx=\"12\" fill=\"#f3f9ff\"/><rect x=\"80\" y=\"10\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#2b8fe6\"/><g stroke=\"#9db8d6\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M90 66h78M90 102h78M90 138h78M90 172h50\"/></g><g fill=\"none\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M56 66l7 8 13-16M56 102l7 8 13-16M56 172l7 8 13-16\" stroke=\"#1ea54c\"/><path d=\"M57 130l16 16M73 130l-16 16\" stroke=\"#e0202a\"/></g><path d=\"M290 14L362 40V104Q362 164 290 198Q218 164 218 104V40Z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"7\"/><rect x=\"262\" y=\"92\" width=\"56\" height=\"46\" rx=\"8\" fill=\"#fff\"/><path d=\"M272 92V76a18 18 0 0 1 36 0V92\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"290\" cy=\"112\" r=\"6\" fill=\"#0b4fc4\"/>"
+  },
+  "licence_refused": {
+   "box": [
+    39,
+    0,
+    151,
+    210
+   ],
+   "use": "licences, bans, blocked access",
+   "svg": "<path d=\"M44 14H150l36 36V196H44z\" fill=\"#f3f9ff\"/><path d=\"M150 14v36h36z\" fill=\"#9cc6ec\"/><text x=\"62\" y=\"62\" font-family=\"Segoe UI Black\" font-size=\"21\" fill=\"#0b2a6b\">LICENCE</text><g stroke=\"#9db8d6\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M64 84h100M64 104h80\"/></g><circle cx=\"116\" cy=\"150\" r=\"32\" fill=\"none\" stroke=\"#e0202a\" stroke-width=\"10\"/><path d=\"M94 172l44-44\" stroke=\"#e0202a\" stroke-width=\"10\"/>\n<rect x=\"218\" y=\"34\" width=\"152\" height=\"108\" rx=\"10\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M294 142v26M250 176h88\" stroke=\"#d8f3ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><g stroke=\"#ff4a4a\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M274 76l-20-12M272 92h-24M274 106l-20 14M314 76l20-12M316 92h24M314 106l20 14\"/></g><ellipse cx=\"294\" cy=\"94\" rx=\"20\" ry=\"27\" fill=\"#ff4a4a\"/><circle cx=\"294\" cy=\"64\" r=\"12\" fill=\"#ff4a4a\"/><path d=\"M294 70v48\" stroke=\"#7a0d0d\" stroke-width=\"4\"/>"
+  },
+  "bug_on_screen": {
+   "box": [
+    211,
+    0,
+    166,
+    210
+   ],
+   "use": "malware, software flaws, hacking",
+   "svg": "<path d=\"M44 14H150l36 36V196H44z\" fill=\"#f3f9ff\"/><path d=\"M150 14v36h36z\" fill=\"#9cc6ec\"/><text x=\"62\" y=\"62\" font-family=\"Segoe UI Black\" font-size=\"21\" fill=\"#0b2a6b\">LICENCE</text><g stroke=\"#9db8d6\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M64 84h100M64 104h80\"/></g><circle cx=\"116\" cy=\"150\" r=\"32\" fill=\"none\" stroke=\"#e0202a\" stroke-width=\"10\"/><path d=\"M94 172l44-44\" stroke=\"#e0202a\" stroke-width=\"10\"/>\n<rect x=\"218\" y=\"34\" width=\"152\" height=\"108\" rx=\"10\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M294 142v26M250 176h88\" stroke=\"#d8f3ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><g stroke=\"#ff4a4a\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M274 76l-20-12M272 92h-24M274 106l-20 14M314 76l20-12M316 92h24M314 106l20 14\"/></g><ellipse cx=\"294\" cy=\"94\" rx=\"20\" ry=\"27\" fill=\"#ff4a4a\"/><circle cx=\"294\" cy=\"64\" r=\"12\" fill=\"#ff4a4a\"/><path d=\"M294 70v48\" stroke=\"#7a0d0d\" stroke-width=\"4\"/>"
+  },
+  "laptop_watched": {
+   "box": [
+    12,
+    0,
+    238,
+    210
+   ],
+   "use": "privacy, monitoring, surveillance",
+   "svg": "<rect x=\"36\" y=\"30\" width=\"190\" height=\"124\" rx=\"10\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M16 166H246l-14 18H30z\" fill=\"url(#m)\"/><g stroke=\"#69a9e6\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M58 60h80M58 84h56M58 108h72M58 132h48\"/></g><circle cx=\"174\" cy=\"96\" r=\"36\" fill=\"#0d2f78\" stroke=\"#ffe11a\" stroke-width=\"8\"/><path d=\"M200 122l26 26\" stroke=\"#ffe11a\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"174\" cy=\"96\" r=\"12\" fill=\"#2bd0ff\"/><path d=\"M150 96q24-26 48 0q-24 26-48 0z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/>\n<path d=\"M318 18L378 40V98Q378 154 318 186Q258 154 258 98V40Z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><circle cx=\"318\" cy=\"82\" r=\"19\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\"/><path d=\"M318 101v46M318 124h16M318 143h20\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\"/>"
+  },
+  "shield_key": {
+   "box": [
+    252,
+    0,
+    132,
+    210
+   ],
+   "use": "encryption, access control",
+   "svg": "<rect x=\"36\" y=\"30\" width=\"190\" height=\"124\" rx=\"10\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M16 166H246l-14 18H30z\" fill=\"url(#m)\"/><g stroke=\"#69a9e6\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M58 60h80M58 84h56M58 108h72M58 132h48\"/></g><circle cx=\"174\" cy=\"96\" r=\"36\" fill=\"#0d2f78\" stroke=\"#ffe11a\" stroke-width=\"8\"/><path d=\"M200 122l26 26\" stroke=\"#ffe11a\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"174\" cy=\"96\" r=\"12\" fill=\"#2bd0ff\"/><path d=\"M150 96q24-26 48 0q-24 26-48 0z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/>\n<path d=\"M318 18L378 40V98Q378 154 318 186Q258 154 258 98V40Z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><circle cx=\"318\" cy=\"82\" r=\"19\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\"/><path d=\"M318 101v46M318 124h16M318 143h20\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\"/>"
+  },
+  "person_with_agents": {
+   "box": [
+    240,
+    0,
+    192,
+    210
+   ],
+   "use": "one person supervising AI agents",
+   "svg": "<rect x=\"30\" y=\"52\" width=\"124\" height=\"38\" rx=\"7\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"71\" r=\"6\" fill=\"#ffe11a\"/><path d=\"M72 71h62\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"30\" y=\"98\" width=\"124\" height=\"38\" rx=\"7\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"117\" r=\"6\" fill=\"#ffe11a\"/><path d=\"M72 117h62\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"30\" y=\"144\" width=\"124\" height=\"38\" rx=\"7\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"163\" r=\"6\" fill=\"#ffe11a\"/><path d=\"M72 163h62\" stroke=\"#fff\" stroke-width=\"5\"/><g transform=\"translate(0 12) rotate(-24 176 50)\"><rect x=\"142\" y=\"26\" width=\"58\" height=\"34\" rx=\"6\" fill=\"#ffc21a\"/><rect x=\"198\" y=\"38\" width=\"54\" height=\"11\" rx=\"5\" fill=\"#d59a55\"/></g><g stroke=\"#7fd4ff\" stroke-width=\"4\" stroke-dasharray=\"7 6\"><path d=\"M336 120L276 104M336 120L396 104M336 120V62\"/></g><circle cx=\"336\" cy=\"126\" r=\"21\" fill=\"#ffd9b0\"/><path d=\"M314 122q2-24 22-24t22 24q-10-10-22-10t-22 10z\" fill=\"#1b1b2e\"/><path d=\"M296 196q0-44 40-44t40 44z\" fill=\"#ffc21a\"/><g transform=\"translate(246 78)\"><path d=\"M22 0v-8\" stroke=\"#2bd0ff\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#2bd0ff\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#2bd0ff\"/></g><g transform=\"translate(384 78)\"><path d=\"M22 0v-8\" stroke=\"#2bd0ff\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#2bd0ff\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#2bd0ff\"/></g><g transform=\"translate(314 30)\"><path d=\"M22 0v-8\" stroke=\"#2bd0ff\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#2bd0ff\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#2bd0ff\"/></g>"
+  },
+  "cargo_ship": {
+   "box": [
+    7,
+    0,
+    233,
+    210
+   ],
+   "use": "trade, exports, imports",
+   "svg": "<path d=\"M22 142H236L214 184H48Z\" fill=\"url(#m)\"/><g stroke=\"#071a48\" stroke-width=\"3\"><rect x=\"50\" y=\"106\" width=\"50\" height=\"34\" fill=\"#ffc21a\"/><rect x=\"104\" y=\"106\" width=\"50\" height=\"34\" fill=\"#2bd0ff\"/><rect x=\"158\" y=\"106\" width=\"50\" height=\"34\" fill=\"#ff6b6b\"/><rect x=\"76\" y=\"70\" width=\"50\" height=\"34\" fill=\"#2bd0ff\"/><rect x=\"130\" y=\"70\" width=\"50\" height=\"34\" fill=\"#ffc21a\"/></g><text x=\"86\" y=\"95\" font-family=\"Segoe UI Black\" font-size=\"22\" fill=\"#071a48\">AI</text><text x=\"141\" y=\"95\" font-family=\"Segoe UI Black\" font-size=\"22\" fill=\"#071a48\">AI</text><path d=\"M12 194q18-12 36 0t36 0 36 0 36 0 36 0 36 0\" fill=\"none\" stroke=\"#2bd0ff\" stroke-width=\"5\"/>\n<g fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"3\"><rect x=\"272\" y=\"140\" width=\"24\" height=\"46\"/><rect x=\"304\" y=\"112\" width=\"24\" height=\"74\"/><rect x=\"336\" y=\"78\" width=\"24\" height=\"108\"/></g><path d=\"M264 112L306 78 326 88 368 34\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M346 32l24 0 0 24\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "growth_chart": {
+   "box": [
+    259,
+    0,
+    121,
+    210
+   ],
+   "use": "growth, rising demand, funding",
+   "svg": "<path d=\"M22 142H236L214 184H48Z\" fill=\"url(#m)\"/><g stroke=\"#071a48\" stroke-width=\"3\"><rect x=\"50\" y=\"106\" width=\"50\" height=\"34\" fill=\"#ffc21a\"/><rect x=\"104\" y=\"106\" width=\"50\" height=\"34\" fill=\"#2bd0ff\"/><rect x=\"158\" y=\"106\" width=\"50\" height=\"34\" fill=\"#ff6b6b\"/><rect x=\"76\" y=\"70\" width=\"50\" height=\"34\" fill=\"#2bd0ff\"/><rect x=\"130\" y=\"70\" width=\"50\" height=\"34\" fill=\"#ffc21a\"/></g><text x=\"86\" y=\"95\" font-family=\"Segoe UI Black\" font-size=\"22\" fill=\"#071a48\">AI</text><text x=\"141\" y=\"95\" font-family=\"Segoe UI Black\" font-size=\"22\" fill=\"#071a48\">AI</text><path d=\"M12 194q18-12 36 0t36 0 36 0 36 0 36 0 36 0\" fill=\"none\" stroke=\"#2bd0ff\" stroke-width=\"5\"/>\n<g fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"3\"><rect x=\"272\" y=\"140\" width=\"24\" height=\"46\"/><rect x=\"304\" y=\"112\" width=\"24\" height=\"74\"/><rect x=\"336\" y=\"78\" width=\"24\" height=\"108\"/></g><path d=\"M264 112L306 78 326 88 368 34\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M346 32l24 0 0 24\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "chip": {
+   "box": [
+    29,
+    0,
+    156,
+    210
+   ],
+   "use": "AI chips, processors",
+   "svg": "<g stroke=\"#ffe11a\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M78 34v18M78 158v18\" /><path d=\"M36 68h18M160 68h18\"/><path d=\"M107 34v18M107 158v18\" /><path d=\"M36 97h18M160 97h18\"/><path d=\"M136 34v18M136 158v18\" /><path d=\"M36 126h18M160 126h18\"/></g><rect x=\"54\" y=\"52\" width=\"106\" height=\"106\" rx=\"10\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"74\" y=\"72\" width=\"66\" height=\"66\" rx=\"6\" fill=\"#071a48\"/><text x=\"107\" y=\"118\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"34\" fill=\"#33e0ff\">AI</text>\n<g><path d=\"M300 22v-12\" stroke=\"#2bd0ff\" stroke-width=\"5\"/><circle cx=\"300\" cy=\"10\" r=\"6\" fill=\"#ffe11a\"/><rect x=\"260\" y=\"22\" width=\"80\" height=\"58\" rx=\"20\" fill=\"url(#m)\"/><rect x=\"272\" y=\"38\" width=\"56\" height=\"26\" rx=\"13\" fill=\"#06153c\"/><circle cx=\"287\" cy=\"51\" r=\"6\" fill=\"#2bd0ff\"/><circle cx=\"313\" cy=\"51\" r=\"6\" fill=\"#2bd0ff\"/><rect x=\"262\" y=\"88\" width=\"76\" height=\"66\" rx=\"16\" fill=\"url(#m)\"/><circle cx=\"300\" cy=\"120\" r=\"12\" fill=\"#2bd0ff\"/><path d=\"M262 104L232 128 220 104M338 104L368 80 384 52M282 154V194M318 154V194\" fill=\"none\" stroke=\"#b8dcf8\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>"
+  },
+  "robot": {
+   "box": [
+    210,
+    0,
+    183,
+    210
+   ],
+   "use": "robots, humanoids, automation",
+   "svg": "<g stroke=\"#ffe11a\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M78 34v18M78 158v18\" /><path d=\"M36 68h18M160 68h18\"/><path d=\"M107 34v18M107 158v18\" /><path d=\"M36 97h18M160 97h18\"/><path d=\"M136 34v18M136 158v18\" /><path d=\"M36 126h18M160 126h18\"/></g><rect x=\"54\" y=\"52\" width=\"106\" height=\"106\" rx=\"10\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"74\" y=\"72\" width=\"66\" height=\"66\" rx=\"6\" fill=\"#071a48\"/><text x=\"107\" y=\"118\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"34\" fill=\"#33e0ff\">AI</text>\n<g><path d=\"M300 22v-12\" stroke=\"#2bd0ff\" stroke-width=\"5\"/><circle cx=\"300\" cy=\"10\" r=\"6\" fill=\"#ffe11a\"/><rect x=\"260\" y=\"22\" width=\"80\" height=\"58\" rx=\"20\" fill=\"url(#m)\"/><rect x=\"272\" y=\"38\" width=\"56\" height=\"26\" rx=\"13\" fill=\"#06153c\"/><circle cx=\"287\" cy=\"51\" r=\"6\" fill=\"#2bd0ff\"/><circle cx=\"313\" cy=\"51\" r=\"6\" fill=\"#2bd0ff\"/><rect x=\"262\" y=\"88\" width=\"76\" height=\"66\" rx=\"16\" fill=\"url(#m)\"/><circle cx=\"300\" cy=\"120\" r=\"12\" fill=\"#2bd0ff\"/><path d=\"M262 104L232 128 220 104M338 104L368 80 384 52M282 154V194M318 154V194\" fill=\"none\" stroke=\"#b8dcf8\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>"
+  },
+  "delivery_robot": {
+   "box": [
+    39,
+    0,
+    146,
+    210
+   ],
+   "use": "delivery or wheeled robots, self-driving",
+   "svg": "<path d=\"M112 46V20\" stroke=\"#ffc21a\" stroke-width=\"4\"/><path d=\"M112 18l28 10-28 10z\" fill=\"#ff6b6b\"/><rect x=\"44\" y=\"46\" width=\"136\" height=\"98\" rx=\"18\" fill=\"url(#m)\"/><path d=\"M44 78H180\" stroke=\"#5a93cc\" stroke-width=\"4\"/><rect x=\"76\" y=\"92\" width=\"72\" height=\"28\" rx=\"14\" fill=\"#06153c\"/><circle cx=\"96\" cy=\"106\" r=\"6\" fill=\"#2bd0ff\"/><circle cx=\"128\" cy=\"106\" r=\"6\" fill=\"#2bd0ff\"/><g fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"><circle cx=\"70\" cy=\"158\" r=\"20\"/><circle cx=\"112\" cy=\"158\" r=\"20\"/><circle cx=\"154\" cy=\"158\" r=\"20\"/></g>\n<path d=\"M300 20L364 44V104Q364 162 300 192Q236 162 236 104V44Z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M270 104l22 24 42-50\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "shield_check": {
+   "box": [
+    230,
+    0,
+    141,
+    210
+   ],
+   "use": "safety, safeguards, trust",
+   "svg": "<path d=\"M112 46V20\" stroke=\"#ffc21a\" stroke-width=\"4\"/><path d=\"M112 18l28 10-28 10z\" fill=\"#ff6b6b\"/><rect x=\"44\" y=\"46\" width=\"136\" height=\"98\" rx=\"18\" fill=\"url(#m)\"/><path d=\"M44 78H180\" stroke=\"#5a93cc\" stroke-width=\"4\"/><rect x=\"76\" y=\"92\" width=\"72\" height=\"28\" rx=\"14\" fill=\"#06153c\"/><circle cx=\"96\" cy=\"106\" r=\"6\" fill=\"#2bd0ff\"/><circle cx=\"128\" cy=\"106\" r=\"6\" fill=\"#2bd0ff\"/><g fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"><circle cx=\"70\" cy=\"158\" r=\"20\"/><circle cx=\"112\" cy=\"158\" r=\"20\"/><circle cx=\"154\" cy=\"158\" r=\"20\"/></g>\n<path d=\"M300 20L364 44V104Q364 162 300 192Q236 162 236 104V44Z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M270 104l22 24 42-50\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "bank": {
+   "box": [
+    24,
+    0,
+    188,
+    210
+   ],
+   "use": "banks, government, regulators, institutions",
+   "svg": "<path d=\"M30 74L118 24 206 74Z\" fill=\"url(#m)\"/><rect x=\"36\" y=\"78\" width=\"164\" height=\"12\" fill=\"#d8f3ff\"/><g fill=\"url(#m)\"><rect x=\"50\" y=\"94\" width=\"20\" height=\"70\"/><rect x=\"88\" y=\"94\" width=\"20\" height=\"70\"/><rect x=\"128\" y=\"94\" width=\"20\" height=\"70\"/><rect x=\"166\" y=\"94\" width=\"20\" height=\"70\"/></g><rect x=\"28\" y=\"168\" width=\"180\" height=\"16\" fill=\"#d8f3ff\"/><circle cx=\"118\" cy=\"56\" r=\"11\" fill=\"#0b4fc4\"/>\n<path d=\"M312 26L386 154H238Z\" fill=\"#ff4a4a\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M312 70v40\" stroke=\"#fff\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"312\" cy=\"133\" r=\"8\" fill=\"#fff\"/><text x=\"312\" y=\"194\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"32\" fill=\"#ffe11a\">₹419 crore</text>"
+  },
+  "warning": {
+   "box": [
+    229,
+    12,
+    167,
+    152
+   ],
+   "use": "risk, warnings, harm",
+   "svg": "<path d=\"M30 74L118 24 206 74Z\" fill=\"url(#m)\"/><rect x=\"36\" y=\"78\" width=\"164\" height=\"12\" fill=\"#d8f3ff\"/><g fill=\"url(#m)\"><rect x=\"50\" y=\"94\" width=\"20\" height=\"70\"/><rect x=\"88\" y=\"94\" width=\"20\" height=\"70\"/><rect x=\"128\" y=\"94\" width=\"20\" height=\"70\"/><rect x=\"166\" y=\"94\" width=\"20\" height=\"70\"/></g><rect x=\"28\" y=\"168\" width=\"180\" height=\"16\" fill=\"#d8f3ff\"/><circle cx=\"118\" cy=\"56\" r=\"11\" fill=\"#0b4fc4\"/>\n<path d=\"M312 26L386 154H238Z\" fill=\"#ff4a4a\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M312 70v40\" stroke=\"#fff\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"312\" cy=\"133\" r=\"8\" fill=\"#fff\"/><text x=\"312\" y=\"194\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"32\" fill=\"#ffe11a\">₹419 crore</text>"
+  },
+  "fake_news": {
+   "box": [
+    21,
+    0,
+    157,
+    210
+   ],
+   "use": "misinformation, deepfakes",
+   "svg": "<rect x=\"24\" y=\"24\" width=\"150\" height=\"160\" rx=\"12\" fill=\"#f3f9ff\"/><text x=\"40\" y=\"58\" font-family=\"Segoe UI Black\" font-size=\"25\" fill=\"#0b2a6b\">NEWS</text><rect x=\"40\" y=\"70\" width=\"118\" height=\"50\" rx=\"5\" fill=\"#9cc6ec\"/><path d=\"M40 136h118M40 154h84\" stroke=\"#9db8d6\" stroke-width=\"8\" stroke-linecap=\"round\"/><g transform=\"rotate(-14 99 110)\"><rect x=\"34\" y=\"88\" width=\"130\" height=\"46\" rx=\"7\" fill=\"#fff\" stroke=\"#e0202a\" stroke-width=\"7\"/><text x=\"99\" y=\"123\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"33\" fill=\"#e0202a\">FAKE?</text></g>\n<g stroke=\"#ff6b6b\" stroke-width=\"4\" stroke-dasharray=\"7 6\"><path d=\"M294 108L230 54M294 108L358 54M294 108L230 166M294 108L358 166\"/></g><circle cx=\"294\" cy=\"108\" r=\"24\" fill=\"#ff4a4a\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M294 96v14\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"294\" cy=\"119\" r=\"3.6\" fill=\"#fff\"/><g transform=\"translate(208 34)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g><g transform=\"translate(336 34)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g><g transform=\"translate(208 152)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g><g transform=\"translate(336 152)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g>"
+  },
+  "bot_network": {
+   "box": [
+    203,
+    0,
+    181,
+    210
+   ],
+   "use": "bot networks, coordinated attacks, many agents",
+   "svg": "<rect x=\"24\" y=\"24\" width=\"150\" height=\"160\" rx=\"12\" fill=\"#f3f9ff\"/><text x=\"40\" y=\"58\" font-family=\"Segoe UI Black\" font-size=\"25\" fill=\"#0b2a6b\">NEWS</text><rect x=\"40\" y=\"70\" width=\"118\" height=\"50\" rx=\"5\" fill=\"#9cc6ec\"/><path d=\"M40 136h118M40 154h84\" stroke=\"#9db8d6\" stroke-width=\"8\" stroke-linecap=\"round\"/><g transform=\"rotate(-14 99 110)\"><rect x=\"34\" y=\"88\" width=\"130\" height=\"46\" rx=\"7\" fill=\"#fff\" stroke=\"#e0202a\" stroke-width=\"7\"/><text x=\"99\" y=\"123\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"33\" fill=\"#e0202a\">FAKE?</text></g>\n<g stroke=\"#ff6b6b\" stroke-width=\"4\" stroke-dasharray=\"7 6\"><path d=\"M294 108L230 54M294 108L358 54M294 108L230 166M294 108L358 166\"/></g><circle cx=\"294\" cy=\"108\" r=\"24\" fill=\"#ff4a4a\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M294 96v14\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"294\" cy=\"119\" r=\"3.6\" fill=\"#fff\"/><g transform=\"translate(208 34)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g><g transform=\"translate(336 34)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g><g transform=\"translate(208 152)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g><g transform=\"translate(336 152)\"><path d=\"M22 0v-8\" stroke=\"#ff4a4a\" stroke-width=\"4\"/><rect width=\"44\" height=\"34\" rx=\"11\" fill=\"url(#m)\"/><rect x=\"7\" y=\"9\" width=\"30\" height=\"16\" rx=\"8\" fill=\"#06153c\"/><circle cx=\"16\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/><circle cx=\"28\" cy=\"17\" r=\"3.6\" fill=\"#ff4a4a\"/></g>"
+  },
+  "vr_worker": {
+   "box": [
+    55,
+    0,
+    139,
+    210
+   ],
+   "use": "training robots, virtual reality, new kinds of work",
+   "svg": "<circle cx=\"104\" cy=\"54\" r=\"27\" fill=\"#ffd9b0\"/><path d=\"M76 48q2-28 28-28t28 28z\" fill=\"#1b1b2e\"/><rect x=\"76\" y=\"44\" width=\"58\" height=\"23\" rx=\"9\" fill=\"#071a48\" stroke=\"#2bd0ff\" stroke-width=\"4\"/><path d=\"M58 192q0-94 46-94t46 94z\" fill=\"#ffc21a\"/><path d=\"M138 116L176 92 180 58\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"54\" r=\"10\" fill=\"#ffd9b0\"/>\n<path d=\"M200 118h28M217 106l13 12-13 12\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M300 24v-10\" stroke=\"#2bd0ff\" stroke-width=\"5\"/><rect x=\"264\" y=\"24\" width=\"72\" height=\"54\" rx=\"18\" fill=\"url(#m)\"/><rect x=\"274\" y=\"39\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#06153c\"/><circle cx=\"288\" cy=\"51\" r=\"5\" fill=\"#2bd0ff\"/><circle cx=\"312\" cy=\"51\" r=\"5\" fill=\"#2bd0ff\"/><rect x=\"266\" y=\"86\" width=\"68\" height=\"64\" rx=\"15\" fill=\"url(#m)\"/><circle cx=\"300\" cy=\"117\" r=\"11\" fill=\"#2bd0ff\"/><path d=\"M334 102L366 86 370 54M266 102L246 132M284 150V190M316 150V190\" fill=\"none\" stroke=\"#b8dcf8\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "cube_on_screen": {
+   "box": [
+    211,
+    0,
+    166,
+    210
+   ],
+   "use": "3D, simulation, models, software products",
+   "svg": "<g stroke=\"#ffe11a\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M78 34v18M78 158v18\"/><path d=\"M36 68h18M160 68h18\"/><path d=\"M107 34v18M107 158v18\"/><path d=\"M36 97h18M160 97h18\"/><path d=\"M136 34v18M136 158v18\"/><path d=\"M36 126h18M160 126h18\"/></g><rect x=\"54\" y=\"52\" width=\"106\" height=\"106\" rx=\"10\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"74\" y=\"72\" width=\"66\" height=\"66\" rx=\"6\" fill=\"#071a48\"/><text x=\"107\" y=\"118\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"34\" fill=\"#33e0ff\">AI</text>\n<rect x=\"216\" y=\"34\" width=\"160\" height=\"112\" rx=\"10\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M296 146v24M252 178h88\" stroke=\"#d8f3ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M296 52L340 74V112L296 134 252 112V74Z\" fill=\"url(#k)\"/><path d=\"M252 74L296 96L340 74M296 96V134M252 74L296 52L340 74V112L296 134L252 112Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\"/>"
+  },
+  "coins": {
+   "box": [
+    40,
+    44,
+    88,
+    156
+   ],
+   "use": "money, costs, funding",
+   "svg": "<ellipse cx=\"84\" cy=\"176\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"161\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"146\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"131\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"116\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"101\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"86\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"71\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"84\" cy=\"56\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"190\" cy=\"176\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"268\" cy=\"176\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><ellipse cx=\"346\" cy=\"176\" rx=\"34\" ry=\"11\" fill=\"#ffc21a\" stroke=\"#8a5a00\" stroke-width=\"3\"/><text x=\"84\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"29\" fill=\"#ffe11a\">80%</text><text x=\"268\" y=\"146\" text-anchor=\"middle\" font-family=\"Segoe UI Black\" font-size=\"29\" fill=\"#fff\">ALL OTHERS</text><path d=\"M268 34l14 28 31 4-23 21 6 31-28-15-28 15 6-31-23-21 31-4z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"4\" stroke-linejoin=\"round\"/>"
+  },
+  "speaker": {
+   "box": [
+    31,
+    0,
+    149,
+    210
+   ],
+   "use": "an executive or official speaking",
+   "svg": "<circle cx=\"92\" cy=\"66\" r=\"30\" fill=\"#ffd9b0\"/><path d=\"M61 62q2-34 31-34t31 34q-14-14-31-14t-31 14z\" fill=\"#1b1b2e\"/><path d=\"M34 196q0-88 58-88t58 88z\" fill=\"#1c3f9c\"/><path d=\"M80 108l12 22 12-22z\" fill=\"#fff\"/><path d=\"M160 128l-26 60\" stroke=\"#d8f3ff\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"92\" width=\"24\" height=\"42\" rx=\"12\" fill=\"#9cc6ec\" transform=\"rotate(22 162 113)\"/><path d=\"M200 26h162a16 16 0 0 1 16 16v78a16 16 0 0 1-16 16H236l-34 28 6-28h-8a16 16 0 0 1-16-16V42a16 16 0 0 1 16-16z\" fill=\"#f3f9ff\"/><text x=\"281\" y=\"96\" font-family=\"Segoe UI Black\" text-anchor=\"middle\" font-size=\"42\" fill=\"#e0202a\">SORRY</text>"
+  },
+  "code_window": {
+   "box": [
+    16,
+    0,
+    216,
+    210
+   ],
+   "use": "coding, software, open source",
+   "svg": "<rect x=\"22\" y=\"30\" width=\"206\" height=\"150\" rx=\"12\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M22 62h206\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"46\" r=\"5\" fill=\"#ff5a5a\"/><circle cx=\"60\" cy=\"46\" r=\"5\" fill=\"#ffe11a\"/><path d=\"M72 88L48 112 72 136M116 88L92 142M136 88l24 24-24 24\" fill=\"none\" stroke=\"#33e0ff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 160h70\" stroke=\"#5f86c4\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M262 104V72a37 37 0 0 1 72-12\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"15\" stroke-linecap=\"round\"/><rect x=\"236\" y=\"100\" width=\"126\" height=\"92\" rx=\"14\" fill=\"#ffc21a\"/><circle cx=\"299\" cy=\"138\" r=\"12\" fill=\"#071a48\"/><path d=\"M299 142v26\" stroke=\"#071a48\" stroke-width=\"10\" stroke-linecap=\"round\"/>"
+  },
+  "open_padlock": {
+   "box": [
+    233,
+    0,
+    133,
+    210
+   ],
+   "use": "leaks, theft, breaches, open access",
+   "svg": "<rect x=\"22\" y=\"30\" width=\"206\" height=\"150\" rx=\"12\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M22 62h206\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"46\" r=\"5\" fill=\"#ff5a5a\"/><circle cx=\"60\" cy=\"46\" r=\"5\" fill=\"#ffe11a\"/><path d=\"M72 88L48 112 72 136M116 88L92 142M136 88l24 24-24 24\" fill=\"none\" stroke=\"#33e0ff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 160h70\" stroke=\"#5f86c4\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M262 104V72a37 37 0 0 1 72-12\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"15\" stroke-linecap=\"round\"/><rect x=\"236\" y=\"100\" width=\"126\" height=\"92\" rx=\"14\" fill=\"#ffc21a\"/><circle cx=\"299\" cy=\"138\" r=\"12\" fill=\"#071a48\"/><path d=\"M299 142v26\" stroke=\"#071a48\" stroke-width=\"10\" stroke-linecap=\"round\"/>"
+  },
+  "servers": {
+   "box": [
+    23,
+    0,
+    179,
+    210
+   ],
+   "use": "data centres, cloud computing",
+   "svg": "<g transform=\"translate(28 24)\"><rect width=\"78\" height=\"166\" rx=\"9\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"11\" y=\"14\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"26\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 26h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"52\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"64\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 64h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"90\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"102\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 102h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"128\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"140\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 140h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/></g><g transform=\"translate(118 24)\"><rect width=\"78\" height=\"166\" rx=\"9\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"11\" y=\"14\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"26\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 26h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"52\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"64\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 64h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"90\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"102\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 102h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"128\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"140\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 140h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/></g><path d=\"M206 150h38\" stroke=\"#ffe11a\" stroke-width=\"8\" stroke-dasharray=\"10 8\"/><circle cx=\"310\" cy=\"107\" r=\"68\" fill=\"#0a2a6b\" stroke=\"#ffe11a\" stroke-width=\"7\"/><path d=\"M322 52L276 116h30l-12 48 50-68h-32z\" fill=\"#ffe11a\"/>"
+  },
+  "power": {
+   "box": [
+    232,
+    0,
+    158,
+    210
+   ],
+   "use": "electricity, energy, speed",
+   "svg": "<g transform=\"translate(28 24)\"><rect width=\"78\" height=\"166\" rx=\"9\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"11\" y=\"14\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"26\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 26h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"52\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"64\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 64h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"90\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"102\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 102h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"128\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"140\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 140h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/></g><g transform=\"translate(118 24)\"><rect width=\"78\" height=\"166\" rx=\"9\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"11\" y=\"14\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"26\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 26h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"52\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"64\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 64h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"90\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"102\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 102h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"128\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"140\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 140h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/></g><circle cx=\"310\" cy=\"107\" r=\"68\" fill=\"#0a2a6b\" stroke=\"#ffe11a\" stroke-width=\"7\"/><path d=\"M322 52L276 116h30l-12 48 50-68h-32z\" fill=\"#ffe11a\"/>"
+  },
+  "scales": {
+   "box": [
+    201,
+    0,
+    195,
+    210
+   ],
+   "use": "law, courts, regulation, balance",
+   "svg": "<g transform=\"translate(30 24)\"><rect width=\"78\" height=\"166\" rx=\"9\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"11\" y=\"14\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"26\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 26h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"52\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"64\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 64h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"90\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"102\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 102h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"128\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"140\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 140h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/></g><g transform=\"translate(120 24)\"><rect width=\"78\" height=\"166\" rx=\"9\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"11\" y=\"14\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"26\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 26h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"52\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"64\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 64h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"90\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"102\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 102h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><rect x=\"11\" y=\"128\" width=\"56\" height=\"25\" rx=\"4\" fill=\"url(#k)\"/><circle cx=\"22\" cy=\"140\" r=\"4\" fill=\"#ffe11a\"/><path d=\"M36 140h22\" stroke=\"#d8f3ff\" stroke-width=\"4\"/></g><path d=\"M298 34v140M250 184h96M236 62h124\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M236 62l-28 62h56zM360 62l-28 62h56z\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M206 126q30 34 60 0zM330 126q30 34 60 0z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"4\"/>"
+  },
+  "broken_padlock": {
+   "box": [
+    33,
+    0,
+    150,
+    210
+   ],
+   "use": "broken security, weak encryption",
+   "svg": "<path d=\"M62 96V70a46 46 0 0 1 92 0v26\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"15\"/><rect x=\"38\" y=\"94\" width=\"140\" height=\"98\" rx=\"14\" fill=\"#ffc21a\"/><path d=\"M112 94l-16 30 24 18-18 50\" fill=\"none\" stroke=\"#071a48\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"216\" y=\"44\" width=\"162\" height=\"106\" rx=\"12\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"216\" y=\"66\" width=\"162\" height=\"22\" fill=\"#071a48\"/><path d=\"M234 124h52\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"352\" cy=\"156\" r=\"33\" fill=\"#e0202a\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M352 138v20M352 172v1\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "bank_card_alert": {
+   "box": [
+    210,
+    0,
+    181,
+    210
+   ],
+   "use": "payments, bank access, fraud",
+   "svg": "<path d=\"M62 96V70a46 46 0 0 1 92 0v26\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"15\"/><rect x=\"38\" y=\"94\" width=\"140\" height=\"98\" rx=\"14\" fill=\"#ffc21a\"/><path d=\"M112 94l-16 30 24 18-18 50\" fill=\"none\" stroke=\"#071a48\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"216\" y=\"44\" width=\"162\" height=\"106\" rx=\"12\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><rect x=\"216\" y=\"66\" width=\"162\" height=\"22\" fill=\"#071a48\"/><path d=\"M234 124h52\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"352\" cy=\"156\" r=\"33\" fill=\"#e0202a\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M352 138v20M352 172v1\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "speed_gauge": {
+   "box": [
+    220,
+    0,
+    161,
+    210
+   ],
+   "use": "speed, performance, efficiency",
+   "svg": "<path d=\"M70 22v166M30 53h170\" stroke=\"#8fd8ff\" stroke-width=\"7\"/><path d=\"M94 22v166M30 77h170\" stroke=\"#8fd8ff\" stroke-width=\"7\"/><path d=\"M118 22v166M30 101h170\" stroke=\"#8fd8ff\" stroke-width=\"7\"/><path d=\"M142 22v166M30 125h170\" stroke=\"#8fd8ff\" stroke-width=\"7\"/><path d=\"M166 22v166M30 149h170\" stroke=\"#8fd8ff\" stroke-width=\"7\"/><rect x=\"48\" y=\"36\" width=\"138\" height=\"138\" rx=\"12\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><rect x=\"74\" y=\"62\" width=\"86\" height=\"86\" rx=\"8\" fill=\"url(#k)\"/><text x=\"117\" y=\"119\" font-family=\"Segoe UI Black\" text-anchor=\"middle\" font-size=\"40\" fill=\"#fff\">AI</text><path d=\"M232 158a68 68 0 1 1 136 0\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M342 108a68 68 0 0 1 26 50\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M300 158l38-40\" stroke=\"#ffe11a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"158\" r=\"12\" fill=\"#ffe11a\"/>"
+  },
+  "graph_screen": {
+   "box": [
+    23,
+    0,
+    234,
+    210
+   ],
+   "use": "research, maths, data, forecasts",
+   "svg": "<rect x=\"28\" y=\"24\" width=\"222\" height=\"164\" rx=\"12\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M56 158h168M70 172V44\" stroke=\"#5f86c4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 140c22-90 38-90 56-30s34 50 48-10 26-46 44-18\" fill=\"none\" stroke=\"#33e0ff\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"312\" cy=\"92\" r=\"46\" fill=\"#0a2a6b\" stroke=\"#ffe11a\" stroke-width=\"10\"/><path d=\"M346 128l34 40\" stroke=\"#ffe11a\" stroke-width=\"15\" stroke-linecap=\"round\"/><text x=\"312\" y=\"112\" font-family=\"Segoe UI Black\" text-anchor=\"middle\" font-size=\"58\" fill=\"#fff\">?</text>"
+  },
+  "question_lens": {
+   "box": [
+    256,
+    0,
+    137,
+    210
+   ],
+   "use": "unanswered questions, checking claims, search",
+   "svg": "<rect x=\"28\" y=\"24\" width=\"222\" height=\"164\" rx=\"12\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M56 158h168M70 172V44\" stroke=\"#5f86c4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 140c22-90 38-90 56-30s34 50 48-10 26-46 44-18\" fill=\"none\" stroke=\"#33e0ff\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"312\" cy=\"92\" r=\"46\" fill=\"#0a2a6b\" stroke=\"#ffe11a\" stroke-width=\"10\"/><path d=\"M346 128l34 40\" stroke=\"#ffe11a\" stroke-width=\"15\" stroke-linecap=\"round\"/><text x=\"312\" y=\"112\" font-family=\"Segoe UI Black\" text-anchor=\"middle\" font-size=\"58\" fill=\"#fff\">?</text>"
+  },
+  "robot_dog": {
+   "box": [
+    21,
+    0,
+    224,
+    210
+   ],
+   "use": "robot pets, four-legged robots",
+   "svg": "<path d=\"M62 120v62M92 126v56M150 126v56M180 120v62\" stroke=\"#b8dcf8\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"48\" y=\"84\" width=\"146\" height=\"54\" rx=\"25\" fill=\"url(#m)\"/><path d=\"M50 98Q24 84 30 56\" fill=\"none\" stroke=\"#b8dcf8\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"164\" y=\"34\" width=\"72\" height=\"58\" rx=\"20\" fill=\"url(#m)\"/><path d=\"M172 40l-12 34\" stroke=\"#2b7fd0\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"208\" cy=\"58\" r=\"6\" fill=\"#06153c\"/><circle cx=\"234\" cy=\"70\" r=\"7\" fill=\"#06153c\"/><circle cx=\"120\" cy=\"110\" r=\"10\" fill=\"#2bd0ff\"/><circle cx=\"318\" cy=\"107\" r=\"62\" fill=\"#0a2a6b\" stroke=\"#ffe11a\" stroke-width=\"7\"/><path d=\"M329 56l-42 58h28l-11 46 46-64h-30z\" fill=\"#ffe11a\"/>"
+  },
+  "person": {
+   "box": [
+    38,
+    0,
+    132,
+    210
+   ],
+   "use": "workers, experts, customers, jobs",
+   "svg": "<circle cx=\"104\" cy=\"66\" r=\"31\" fill=\"#ffd9b0\"/><path d=\"M72 62q2-36 32-36t32 36q-14-14-32-14t-32 14z\" fill=\"#1b1b2e\"/><path d=\"M42 192q0-84 62-84t62 84z\" fill=\"#1c3f9c\"/><path d=\"M92 109l12 24 12-24z\" fill=\"#fff\"/><rect x=\"214\" y=\"36\" width=\"140\" height=\"156\" rx=\"12\" fill=\"#f3f9ff\"/><rect x=\"254\" y=\"22\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#ffc21a\"/><path d=\"M234 82l10 10 18-22M234 122l10 10 18-22M234 162l10 10 18-22\" fill=\"none\" stroke=\"#12924a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M278 86h54M278 126h54M278 166h38\" stroke=\"#5f86c4\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "microphone": {
+   "box": [
+    29,
+    0,
+    129,
+    210
+   ],
+   "use": "voice AI, speech, podcasts",
+   "svg": "<rect x=\"62\" y=\"26\" width=\"64\" height=\"102\" rx=\"32\" fill=\"url(#m)\"/><path d=\"M40 92v8a54 54 0 0 0 108 0v-8M94 154v32M64 188h60\" fill=\"none\" stroke=\"#2bd0ff\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M192 90v34M218 62v90M244 82v50M270 40v134M296 72v70M322 56v102M348 90v34\" stroke=\"#ffe11a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "sound_wave": {
+   "box": [
+    181,
+    0,
+    178,
+    210
+   ],
+   "use": "audio, voice, conversation",
+   "svg": "<rect x=\"62\" y=\"26\" width=\"64\" height=\"102\" rx=\"32\" fill=\"url(#m)\"/><path d=\"M40 92v8a54 54 0 0 0 108 0v-8M94 154v32M64 188h60\" fill=\"none\" stroke=\"#2bd0ff\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M192 90v34M218 62v90M244 82v50M270 40v134M296 72v70M322 56v102M348 90v34\" stroke=\"#ffe11a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "phone_chat": {
+   "box": [
+    43,
+    0,
+    120,
+    210
+   ],
+   "use": "chatbots, messaging, mobile apps",
+   "svg": "<rect x=\"48\" y=\"18\" width=\"110\" height=\"176\" rx=\"18\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><rect x=\"64\" y=\"44\" width=\"62\" height=\"30\" rx=\"9\" fill=\"#f3f9ff\"/><rect x=\"80\" y=\"86\" width=\"62\" height=\"30\" rx=\"9\" fill=\"#25c46a\"/><rect x=\"64\" y=\"128\" width=\"62\" height=\"30\" rx=\"9\" fill=\"#f3f9ff\"/><path d=\"M180 106h40M206 90l18 16-18 16\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M252 76h98l-10 114h-78z\" fill=\"#1f9d57\" stroke=\"#d8f3ff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M242 70h118M284 66V52h34v14\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M276 132l18 18 34-40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "bin_cleared": {
+   "box": [
+    232,
+    0,
+    137,
+    210
+   ],
+   "use": "clean-up, closing down, removal",
+   "svg": "<rect x=\"48\" y=\"18\" width=\"110\" height=\"176\" rx=\"18\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><rect x=\"64\" y=\"44\" width=\"62\" height=\"30\" rx=\"9\" fill=\"#f3f9ff\"/><rect x=\"80\" y=\"86\" width=\"62\" height=\"30\" rx=\"9\" fill=\"#25c46a\"/><rect x=\"64\" y=\"128\" width=\"62\" height=\"30\" rx=\"9\" fill=\"#f3f9ff\"/><path d=\"M180 106h40M206 90l18 16-18 16\" fill=\"none\" stroke=\"#ffe11a\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M252 76h98l-10 114h-78z\" fill=\"#1f9d57\" stroke=\"#d8f3ff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M242 70h118M284 66V52h34v14\" fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M276 132l18 18 34-40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "hospital": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "health, medicine, care",
+   "svg": "<path d=\"M90 176C18 128 10 84 34 58q28-26 56 8 28-34 56-8 24 26-56 118z\" fill=\"#ff5a5a\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><path d=\"M90 84v52M64 110h52\" stroke=\"#fff\" stroke-width=\"16\" stroke-linecap=\"round\"/>"
+  },
+  "graduation_cap": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "education, training, skills, students",
+   "svg": "<path d=\"M50 104v40q40 30 80 0v-40\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><path d=\"M90 44l80 38-80 38-80-38z\" fill=\"#1c3f9c\" stroke=\"#d8f3ff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M156 90v52\" stroke=\"#ffc21a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"156\" cy=\"152\" r=\"10\" fill=\"#ffc21a\"/>"
+  },
+  "factory": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "factories, manufacturing, industry",
+   "svg": "<path d=\"M18 178V96l44 26V96l44 26V46h34v76h22v56z\" fill=\"url(#m)\" stroke=\"#d8f3ff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 140h20v18H36zM76 140h20v18H76zM116 140h20v18h-20z\" fill=\"#0b4fc4\"/><path d=\"M122 32q10-14 24-6 14-10 22 4\" fill=\"none\" stroke=\"#b8dcf8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "car": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "cars, transport, self-driving",
+   "svg": "<path d=\"M14 142v-28q2-12 16-14l18-4 20-32q4-6 12-6h40q8 0 12 6l18 34 10 4q8 4 8 14v26z\" fill=\"url(#k)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><path d=\"M62 94l14-22h16v22zM102 72h16l12 22h-28z\" fill=\"#071a48\"/><circle cx=\"50\" cy=\"146\" r=\"20\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><circle cx=\"130\" cy=\"146\" r=\"20\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/>"
+  },
+  "cloud": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "cloud services, online platforms, outages",
+   "svg": "<path d=\"M50 154a34 34 0 0 1-4-68 46 46 0 0 1 88-10 38 38 0 0 1 2 78z\" fill=\"url(#m)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><path d=\"M90 136V98M72 114l18-18 18 18\" fill=\"none\" stroke=\"#0b4fc4\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "rocket": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "launches, new products, start-ups, space",
+   "svg": "<path d=\"M60 128l-26 30 34-6zM120 128l26 30-34-6z\" fill=\"#ff5a5a\"/><path d=\"M90 22q40 40 34 112l-12 18H68l-12-18Q50 62 90 22z\" fill=\"url(#m)\" stroke=\"#d8f3ff\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"84\" r=\"15\" fill=\"#0b4fc4\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M76 158q14 46 28 0z\" fill=\"#ffc21a\"/>"
+  },
+  "shopping_bag": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "shopping, retail, consumer products",
+   "svg": "<path d=\"M34 76h112l12 110H22z\" fill=\"#ffc21a\" stroke=\"#fff3b0\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M62 92V62a28 28 0 0 1 56 0v30\" fill=\"none\" stroke=\"#7a4a00\" stroke-width=\"9\" stroke-linecap=\"round\"/>"
+  },
+  "calendar": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "deadlines, dates, schedules",
+   "svg": "<rect x=\"22\" y=\"40\" width=\"136\" height=\"136\" rx=\"14\" fill=\"#f3f9ff\"/><path d=\"M22 54a14 14 0 0 1 14-14h108a14 14 0 0 1 14 14v26H22z\" fill=\"#ff5a5a\"/><path d=\"M56 26v28M124 26v28\" stroke=\"#d8f3ff\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M44 102h20M80 102h20M116 102h20M44 132h20M80 132h20\" stroke=\"#5f86c4\" stroke-width=\"13\"/><path d=\"M110 146l12 12 22-28\" fill=\"none\" stroke=\"#12924a\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "document": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "laws, reports, contracts, guidance, papers",
+   "svg": "<path d=\"M30 24h82l38 38v124H30z\" fill=\"#f3f9ff\"/><path d=\"M112 24l38 38h-38z\" fill=\"#9cc8ee\"/><path d=\"M50 84h80M50 108h80M50 132h52\" stroke=\"#5f86c4\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"122\" cy=\"158\" r=\"17\" fill=\"#ffc21a\"/>"
+  },
+  "light_bulb": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "ideas, discoveries, innovation",
+   "svg": "<path d=\"M66 146q0-20-14-34a50 50 0 1 1 76 0q-14 14-14 34z\" fill=\"#ffe11a\" stroke=\"#fff3b0\" stroke-width=\"5\"/><path d=\"M78 142l-8-44 20 12 20-12-8 44\" fill=\"none\" stroke=\"#b27800\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M68 160h44M74 176h32\" stroke=\"#b8dcf8\" stroke-width=\"11\" stroke-linecap=\"round\"/>"
+  },
+  "handshake": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "partnerships, deals, agreements",
+   "svg": "<circle cx=\"46\" cy=\"54\" r=\"22\" fill=\"#ffd9b0\"/><circle cx=\"134\" cy=\"54\" r=\"22\" fill=\"#ffd9b0\"/><path d=\"M12 172v-44q0-40 34-40t34 40v44z\" fill=\"#1c3f9c\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><path d=\"M100 172v-44q0-40 34-40t34 40v44z\" fill=\"#12924a\" stroke=\"#d8f3ff\" stroke-width=\"4\"/><path d=\"M58 130h64\" stroke=\"#ffd9b0\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "globe": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "international rules, worldwide trends",
+   "svg": "<circle cx=\"90\" cy=\"106\" r=\"72\" fill=\"#1486e0\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><g fill=\"none\" stroke=\"#d8f3ff\" stroke-width=\"5\"><ellipse cx=\"90\" cy=\"106\" rx=\"30\" ry=\"72\"/><path d=\"M18 106h144M30 68h120M30 144h120\"/></g>"
+  },
+  "video_play": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "video, film, media, entertainment",
+   "svg": "<rect x=\"12\" y=\"46\" width=\"156\" height=\"116\" rx=\"18\" fill=\"#071a48\" stroke=\"#d8f3ff\" stroke-width=\"6\"/><path d=\"M72 74l52 30-52 30z\" fill=\"#ff5a5a\"/><path d=\"M28 146h124\" stroke=\"#5f86c4\" stroke-width=\"6\" stroke-linecap=\"round\"/>"
+  },
+  "speech_bubbles": {
+   "box": [
+    0,
+    0,
+    180,
+    210
+   ],
+   "use": "debate, opinions, warnings from experts",
+   "svg": "<path d=\"M14 36h110a12 12 0 0 1 12 12v50a12 12 0 0 1-12 12H58l-26 24v-24H14A12 12 0 0 1 4 98V48a12 12 0 0 1 10-12z\" fill=\"#f3f9ff\"/><path d=\"M26 62h84M26 84h54\" stroke=\"#5f86c4\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M72 122h90a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12h-4v18l-22-18H72a12 12 0 0 1-12-12v-34a12 12 0 0 1 12-12z\" fill=\"#25c46a\"/>"
+  }
+ },
+ "icons": {
+  "person_check": "<circle cx=\"45\" cy=\"33\" r=\"10\"/><path d=\"M26 66q0-18 19-18t19 18M54 64l5 6 11-14\"/>",
+  "shield": "<path d=\"M45 20L66 28V46Q66 62 45 71Q24 62 24 46V28Z\"/><path d=\"M45 34v14M45 58v1\"/>",
+  "robot": "<rect x=\"28\" y=\"32\" width=\"34\" height=\"28\" rx=\"7\"/><path d=\"M45 32v-9M38 45v1M52 45v1M22 42v10M68 42v10\"/>",
+  "growth": "<path d=\"M24 66V52M38 66V44M52 66V36M66 66V26M24 40L58 20\"/>",
+  "code": "<path d=\"M34 30L20 45L34 60M56 30L70 45L56 60M50 24L40 66\"/>",
+  "document": "<path d=\"M28 20H52L62 30V70H28ZM36 40h18M36 50h18M36 60h10\"/>",
+  "lock": "<rect x=\"28\" y=\"42\" width=\"34\" height=\"26\" rx=\"4\"/><path d=\"M35 42V33a10 10 0 0 1 20 0v9M45 52v6\"/>",
+  "eye": "<path d=\"M18 45Q45 18 72 45Q45 72 18 45Z\"/><circle cx=\"45\" cy=\"45\" r=\"8\"/>",
+  "chip": "<rect x=\"30\" y=\"30\" width=\"30\" height=\"30\" rx=\"4\"/><path d=\"M38 30v-9M52 30v-9M38 69v-9M52 69v-9M30 38h-9M30 52h-9M69 38h-9M69 52h-9\"/>",
+  "cube": "<path d=\"M45 20L68 32V58L45 70L22 58V32ZM22 32L45 44L68 32M45 44V70\"/>",
+  "chart_up": "<path d=\"M20 66H70M28 66V50M42 66V40M56 66V28M24 36L52 16M52 16H41M52 16V27\"/>",
+  "person": "<circle cx=\"45\" cy=\"33\" r=\"10\"/><path d=\"M25 68Q25 50 45 50T65 68\"/>",
+  "microphone": "<rect x=\"37\" y=\"18\" width=\"16\" height=\"30\" rx=\"8\"/><path d=\"M28 40a17 17 0 0 0 34 0M45 57V70M35 70H55\"/>",
+  "warning": "<path d=\"M45 20L72 67H18ZM45 38v13M45 59v1\"/>",
+  "pencil": "<path d=\"M24 66l4-15 28-28 11 11-28 28ZM50 29l11 11\"/>",
+  "power": "<path d=\"M49 19L29 49h15l-4 22 22-32H46z\"/>",
+  "search": "<circle cx=\"41\" cy=\"41\" r=\"16\"/><path d=\"M53 53L67 67\"/>",
+  "money": "<circle cx=\"45\" cy=\"45\" r=\"21\"/><path d=\"M52 37q-14-7-14 1 0 5 7 7 8 2 7 8-2 8-15 1M45 29v4M45 57v4\"/>",
+  "health": "<path d=\"M45 66C22 50 22 30 34 28q8-1 11 8 3-9 11-8c12 2 12 22-11 38z\"/>",
+  "law": "<path d=\"M45 24v42M33 66h24M28 32h34M28 32l-8 17h16zM62 32l-8 17h16z\"/>",
+  "calendar": "<rect x=\"25\" y=\"28\" width=\"40\" height=\"36\" rx=\"5\"/><path d=\"M25 40h40M35 22v10M55 22v10\"/>",
+  "globe": "<circle cx=\"45\" cy=\"45\" r=\"21\"/><ellipse cx=\"45\" cy=\"45\" rx=\"9\" ry=\"21\"/><path d=\"M24 45h42\"/>"
+ },
+ "flags": {
+  "WORLD": "<svg viewBox=\"0 0 60 60\"><circle cx=\"30\" cy=\"30\" r=\"27\" fill=\"#1486e0\" stroke=\"#fff\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"><ellipse cx=\"30\" cy=\"30\" rx=\"11\" ry=\"27\"/><path d=\"M3 30H57M8 16H52M8 44H52\"/></g></svg>",
+  "USA": "<svg viewBox=\"0 0 60 60\"><defs><clipPath id=\"c\"><circle cx=\"30\" cy=\"30\" r=\"29\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect width=\"60\" height=\"60\" fill=\"#fff\"/><rect y=\"0.0\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect y=\"9.2\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect y=\"18.4\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect y=\"27.599999999999998\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect y=\"36.8\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect y=\"46.0\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect y=\"55.199999999999996\" width=\"60\" height=\"4.6\" fill=\"#c8102e\"/><rect width=\"32\" height=\"32\" fill=\"#1c2f6e\"/><circle cx=\"6\" cy=\"6\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"6\" cy=\"13\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"6\" cy=\"20\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"6\" cy=\"27\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"13\" cy=\"13\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"13\" cy=\"20\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"13\" cy=\"27\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"20\" cy=\"6\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"20\" cy=\"13\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"20\" cy=\"20\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"20\" cy=\"27\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"27\" cy=\"6\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"27\" cy=\"13\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"27\" cy=\"20\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"27\" cy=\"27\" r=\"1.7\" fill=\"#fff\"/></g></svg>",
+  "CHINA": "<svg viewBox=\"0 0 60 60\"><circle cx=\"30\" cy=\"30\" r=\"29\" fill=\"#de2910\"/><path id=\"s\" d=\"M22 14l3.3 9.6h10l-8.1 6 3 9.7-8.2-5.9-8.2 5.9 3-9.7-8.1-6h10z\" fill=\"#ffde00\"/><g fill=\"#ffde00\"><circle cx=\"40\" cy=\"15\" r=\"2.6\"/><circle cx=\"46\" cy=\"22\" r=\"2.6\"/><circle cx=\"46\" cy=\"31\" r=\"2.6\"/><circle cx=\"40\" cy=\"38\" r=\"2.6\"/></g></svg>",
+  "ASIA": "<svg viewBox=\"0 0 60 60\"><circle cx=\"30\" cy=\"30\" r=\"27\" fill=\"#1486e0\" stroke=\"#fff\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"><ellipse cx=\"30\" cy=\"30\" rx=\"11\" ry=\"27\"/><path d=\"M3 30H57M8 16H52M8 44H52\"/></g></svg>",
+  "INDIA": "<svg viewBox=\"0 0 60 60\"><defs><clipPath id=\"d\"><circle cx=\"30\" cy=\"30\" r=\"29\"/></clipPath></defs><g clip-path=\"url(#d)\"><rect width=\"60\" height=\"20\" fill=\"#ff9933\"/><rect y=\"20\" width=\"60\" height=\"20\" fill=\"#fff\"/><rect y=\"40\" width=\"60\" height=\"20\" fill=\"#138808\"/></g><circle cx=\"30\" cy=\"30\" r=\"7.6\" fill=\"none\" stroke=\"#000080\" stroke-width=\"1.6\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(0 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(15 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(30 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(45 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(60 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(75 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(90 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(105 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(120 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(135 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(150 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(165 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(180 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(195 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(210 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(225 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(240 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(255 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(270 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(285 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(300 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(315 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(330 30 30)\"/><path d=\"M30 30V22.6\" stroke=\"#000080\" stroke-width=\".8\" transform=\"rotate(345 30 30)\"/></svg>",
+  "RESEARCH": "<svg viewBox=\"0 0 60 60\"><circle cx=\"25\" cy=\"25\" r=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M38 38L54 54\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+ }
+}

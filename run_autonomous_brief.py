@@ -50,10 +50,19 @@ def finish_article_only(date_str, active_file, record=True):
     try:
         from src.aibrief.write_linkedin_article import write_article
         with open(active_file, "r", encoding="utf-8") as f:
-            notes = write_article(json.load(f))
+            ep = json.load(f)
+        notes = write_article(ep)
         print("[+] LinkedIn article written in the published format.")
     except Exception as e:
+        ep = None
         notes = [f"The LinkedIn article is the PLAIN version: Claude could not write the full one ({e})."]
+    if ep:
+        try:
+            from src.aibrief.write_linkedin_cover import write_cover
+            notes += write_cover(date_str, weekly=bool(ep.get("weekly")))
+            print(f"[+] LinkedIn cover saved: {os.path.join('out', 'aibrief', f'linkedin_cover_{date_str}.png')}")
+        except Exception as e:
+            notes.append(f"There is NO COVER today: it could not be made ({e}).")
     for note in notes:
         print(f"[!] {note}")
     qa_path = os.path.join("out", "aibrief", f"qa_summary_{date_str}.md")
